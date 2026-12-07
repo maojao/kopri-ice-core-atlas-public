@@ -1107,7 +1107,7 @@ dialog::backdrop { background: #071e36aa; }
   <dialog id="data-preview" aria-labelledby="preview-title">
     <div id="preview-content"></div>
   </dialog>
-  <script src="./catalog.js?v=05764c14"></script>
+  <script src="./catalog.js?v=20261208-audit"></script>
 <script>
 function placeAtlasMapLabels(points, bounds, blocked) {
   const space = 5;
@@ -1859,14 +1859,16 @@ function dataCard(item, showSite = false) {
   const preview = previewButton(item);
   const action = item.action || { open: '원자료 보기', record: '공개 등록 정보 보기', results: '출간 자료 열기', report: '보고서 해당 쪽 열기' }[item.state];
   const linkGlyph = item.state === 'open' ? 'download' : styles[item.state].icon;
+  const links = (item.links || []).map(({url,label}) => external(url, escape(label), 'button')).join('');
   return '<article class="record"><div class="record-detail-row">' + statusTag(item.state)
     + (showSite ? siteLink(item.site) : '') + '</div><h3>' + escape(item.title) + '</h3>'
     + '<p>' + escape(item.scope) + ' · ' + escape(item.variables) + '</p>'
     + (item.repository ? '<p class="record-id">' + escape([item.repository, item.identifier].filter(Boolean).join(' · ')) + '</p>' : '')
     + (item.note ? '<p>' + escape(item.note) + '</p>' : '')
-    + (item.url || preview ? '<div class="record-actions">'
+    + (item.url || preview || links ? '<div class="record-actions">'
       + preview
-      + (item.url ? external(item.url, icon(linkGlyph) + escape(action || '자료 열기'), 'button') : '') + '</div>' : '')
+      + (item.url ? external(item.url, icon(linkGlyph) + escape(action || '자료 열기'), 'button') : '')
+      + links + '</div>' : '')
     + '</article>';
 }
 
@@ -2102,6 +2104,7 @@ function applyRoute() {
   const [route, site, tab] = location.hash.slice(1).split('/');
   if (route === 'main') return;
   const priorView = view;
+  const priorSite = selected;
   view = ['map', 'data', 'papers'].includes(route) ? route : 'map';
   if (view === 'map') {
     if (siteById.has(site)) selected = site;
@@ -2113,7 +2116,10 @@ function applyRoute() {
     else link.removeAttribute('aria-current');
   });
   if (view === 'map') {
-    if (siteById.has(site) && (priorView !== 'map' || firstRoute)) terrain.region(siteById.get(site).group);
+    const linkedSite = siteById.get(site);
+    const mapRegion = el('map-region').value;
+    const outsideRegion = linkedSite && priorSite !== selected && mapRegion !== 'all' && mapRegion !== linkedSite.group;
+    if (linkedSite && (priorView !== 'map' || firstRoute || outsideRegion)) terrain.region(linkedSite.group);
     else terrain.render();
     renderDetail();
     renderDirectory();

@@ -120,14 +120,19 @@ window.atlasCatalog = {
       "lat": -73.052272,
       "lon": 165.412722,
       "coordinates": "73.052272° S · 165.412722° E",
-      "fieldDetails": [],
+      "fieldDetails": [
+        [
+          "출간 연구 분석 깊이",
+          "상부 15 m · 1979–2015 CE 여름 기후 분석"
+        ]
+      ],
       "depth": "≈80",
       "elevation": "2,864",
       "drillDates": "2015.12.11–12.15",
       "chronology": "1979–2015",
       "chronologyUnit": "CE",
-      "ageLabel": "출간 분석 구간",
-      "summary": "Northern Victoria Land에서 회수한 약 80 m 코어입니다. Kim et al. (2025)은 1979–2015 CE의 여름 물안정동위원소 변동을 해빙과 대기 순환 자료와 함께 분석했습니다.",
+      "ageLabel": "기후 분석 기간",
+      "summary": "Northern Victoria Land에서 회수한 약 80 m 코어입니다. Kim et al. (2025)은 상부 15 m에서 연층을 구분하고 1979–2015 CE의 여름 동위원소 변동을 해빙·대기 순환과 비교했습니다.",
       "tags": [
         "물안정동위원소",
         "주요 이온",
@@ -213,6 +218,10 @@ window.atlasCatalog = {
         [
           "출간 연대 적용 깊이",
           "상부 98.5 m"
+        ],
+        [
+          "출간 연대 불확실성",
+          "분석 구간 하단에서 최대 ±8년 (Ro et al., 2025)"
         ]
       ],
       "depth": "210.5",
@@ -386,7 +395,9 @@ window.atlasCatalog = {
           ],
           "previewId": "styx-report-firn-observations"
         }
-      ]
+      ],
+      "ageLabel": "연대 (상부 98.5 m)",
+      "ageNote": "Ro et al. (2025)의 연층 연대는 1259–2014 CE입니다. 출판사 Table S3의 연간 적설량은 1259–2013 CE의 755개 연도를 수록합니다."
     },
     {
       "id": "tourmaline",
@@ -402,9 +413,9 @@ window.atlasCatalog = {
       "lon": 163.4516,
       "coordinates": "74.161933° S · 163.451600° E",
       "fieldDetails": [],
-      "depth": "≈60",
+      "depth": "62.58",
       "drillDates": "2018년 12월",
-      "summary": "Tourmaline Plateau의 약 60 m 천부 코어입니다. KPDC에서 물안정동위원소와 주요 이온의 등록 정보를 확인할 수 있습니다.",
+      "summary": "2018/19 하계 과제보고서에 누적 회수 길이 62.58 m로 기록된 천부 코어입니다. KPDC 등록 자료에는 약 60 m 코어로 표기됩니다.",
       "tags": [
         "물안정동위원소",
         "주요 이온"
@@ -692,7 +703,7 @@ window.atlasCatalog = {
       "coordinates": "76.253° S · 156.562° E",
       "fieldDetails": [],
       "depth": "10.14",
-      "drillDates": "2016.12.13–12.14 · EM-C·EM-D 공동 작업",
+      "drillDates": "2016.12.13 · EM-D",
       "summary": "Elephant Moraine Texas Bowl의 EM-D 코어입니다. Lee et al. (2022)에 CH₄와 CO₂ 비교 분석 결과가 수록되어 있습니다.",
       "tags": [
         "블루아이스",
@@ -708,7 +719,7 @@ window.atlasCatalog = {
           "url": "https://tc.copernicus.org/articles/16/2301/2022/#section2"
         },
         {
-          "label": "Jang et al. (2017) · Table 1, TF",
+          "label": "Jang et al. (2017) · Elephant Moraine 예비 조사",
           "url": "https://www.jgsk.or.kr/_common/do.php?a=full&aidx=11488&b=&bidx=866"
         }
       ],
@@ -785,7 +796,7 @@ window.atlasCatalog = {
       "fieldDetails": [
         [
           "출간 연구 분석 깊이",
-          "17.96–30.18 m"
+          "17.96–30.18 m · 화산층 대조 연대 약 1256–1617 CE"
         ]
       ],
       "depth": "30.18",
@@ -852,7 +863,8 @@ window.atlasCatalog = {
             ]
           ]
         }
-      ]
+      ],
+      "ageNote": "Ro et al. (2025)은 VK22의 17.96–30.18 m 구간에서 화산층을 다른 코어와 대조해 약 1256–1617 CE의 연대를 추정했습니다."
     },
     {
       "id": "cpsw",
@@ -873,10 +885,10 @@ window.atlasCatalog = {
           "USAP-DC 150 m · KPDC 시추일지 약 155 m"
         ]
       ],
-      "depth": "150",
+      "depth": "≈150",
       "drillDates": "2024.01.11–01.17",
       "fieldTeam": "한영철(현장조사책임), 문장일·장채원(KOPRI), Peter Neff·Julia Andreasen(University of Minnesota), Vikram Goel(NCPOR 레이더 탐사), 황석연(현장 안전)",
-      "summary": "서남극 Canisteo Peninsula의 남서쪽 RAICA 시추 지점입니다. USAP-DC에서 시추 좌표를, KPDC에서 시추일지와 분석자료의 등록 정보를 확인할 수 있습니다.",
+      "summary": "Canisteo Peninsula의 남서쪽 RAICA 시추 지점입니다. 현장 활동보고서와 USAP-DC는 약 150 m 코어를 기록하고, KPDC 시추일지는 시추 깊이를 약 155 m로 기재합니다.",
       "tags": [
         "RAICA",
         "공개 시추 좌표"
@@ -1070,7 +1082,7 @@ window.atlasCatalog = {
       "fieldDetails": [],
       "depth": "150",
       "drillDates": "2024.01.11–01.17",
-      "fieldTeam": "한영철(현장조사책임), 문장일·장채원(KOPRI), Peter Neff·Julia Andreasen(University of Minnesota), Vikram Goel(NCPOR 레이더 탐사), 황석연(현장 안전)",
+      "fieldTeam": "미국 시추팀 Etienne Gros(시추기 운용), Peter Neff·Julia Andreasen(University of Minnesota) · RAICA 공동 현장조사",
       "summary": "Canisteo Peninsula의 북동쪽 RAICA 코어입니다. 두 시추 지점의 좌표가 USAP-DC의 RAICA_IceCore_Locations.xlsx에 수록되어 있습니다.",
       "tags": [
         "RAICA",
@@ -1239,7 +1251,14 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.5194/esd-17-1799-2026",
       "repository": "KPDC",
       "identifier": "KOPRI-KPDC-00000654",
-      "action": "논문 열기"
+      "action": "논문 열기",
+      "links": [
+        {
+          "url": "https://kpdc.kopri.re.kr/search/333a3549-0a84-4d0f-90c3-af872bdce6ab",
+          "label": "KPDC 등록 정보 · 파일 이용 신청"
+        }
+      ],
+      "note": "논문은 1782–2013 CE의 연평균을 사용했습니다. KPDC 표시 기준으로 파일은 이용 신청 대상입니다."
     },
     {
       "id": "gv7-ions",
@@ -1247,11 +1266,12 @@ window.atlasCatalog = {
       "state": "record",
       "title": "주요 이온",
       "category": "주요 이온",
-      "scope": "GV7-C",
+      "scope": "GV7-C 상부 0–약 15 m",
       "variables": "주요 이온",
       "url": "https://kpdc.kopri.re.kr/search/60cf1393-5a1c-452f-9668-2627b4afd363",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00000663"
+      "identifier": "KOPRI-KPDC-00000663",
+      "note": "KPDC 등록 자료의 분석 범위입니다."
     },
     {
       "id": "gv7-ecm",
@@ -1283,12 +1303,19 @@ window.atlasCatalog = {
       "state": "results",
       "title": "물안정동위원소",
       "category": "물안정동위원소",
-      "scope": "1979–2015 CE",
+      "scope": "상부 15 m · 상세 분석 1979–2015 CE",
       "variables": "δ¹⁸O · δD · d-excess",
       "url": "https://doi.org/10.5194/tc-19-5655-2025",
       "repository": "KPDC",
       "identifier": "KOPRI-KPDC-00001225",
-      "action": "논문 열기"
+      "action": "논문 열기",
+      "links": [
+        {
+          "url": "https://kpdc.kopri.re.kr/search/7f898686-73d9-45e3-9698-27b4a8dcab1a",
+          "label": "KPDC 등록 정보 · 파일 이용 신청"
+        }
+      ],
+      "note": "KPDC 등록은 약 80 m 코어를 대상으로 합니다. KPDC 표시 기준으로 파일은 이용 신청 대상입니다."
     },
     {
       "id": "hercules-ions",
@@ -1313,7 +1340,13 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1016/j.scitotenv.2024.173319",
       "repository": "KPDC",
       "identifier": "KOPRI-KPDC-00001004",
-      "action": "논문 열기"
+      "action": "논문 열기",
+      "links": [
+        {
+          "url": "https://kpdc.kopri.re.kr/search/5f7d9b0a-48b1-4827-9ac7-4c150a9610c9",
+          "label": "KPDC 등록 정보 · 파일 이용 신청"
+        }
+      ]
     },
     {
       "id": "styx-ions",
@@ -1321,11 +1354,12 @@ window.atlasCatalog = {
       "state": "open",
       "title": "주요 이온",
       "category": "주요 이온",
-      "scope": "출간 보충자료",
-      "variables": "주요 이온",
+      "scope": "Styx-M 상부 약 98.5 m · Table S1",
+      "variables": "Na⁺ · Ca²⁺ · SO₄²⁻",
       "url": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/establishing-a-wellconstrained-chronology-of-an-ice-core-from-the-styx-glacier-northern-victoria-land-east-antarctica-to-reconstruct-longterm-snow-accumulation-variability/3503DB6F62336C32DBDDE9FEEA865EBC#supplementary-materials",
       "repository": "Journal of Glaciology",
-      "identifier": "Ro et al. (2025) · Table S1"
+      "identifier": "Ro et al. (2025) · Table S1",
+      "note": "출판사 표의 3,539개 깊이 구간을 사이트에서 볼 수 있습니다."
     },
     {
       "id": "styx-age",
@@ -1333,11 +1367,12 @@ window.atlasCatalog = {
       "state": "open",
       "title": "연대·적설량",
       "category": "연대·적설량",
-      "scope": "1259–2014 CE · 상부 98.5 m",
+      "scope": "연대 1259–2014 CE · 연간 적설량 표 1259–2013 CE",
       "variables": "연대 · 적설량",
       "url": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/establishing-a-wellconstrained-chronology-of-an-ice-core-from-the-styx-glacier-northern-victoria-land-east-antarctica-to-reconstruct-longterm-snow-accumulation-variability/3503DB6F62336C32DBDDE9FEEA865EBC#supplementary-materials",
       "repository": "Journal of Glaciology",
-      "identifier": "Ro et al. (2025) · Supplement"
+      "identifier": "Ro et al. (2025) · Table S3",
+      "note": "원본 Table S3에 수록된 연간 적설량 755개 값을 사이트에서 볼 수 있습니다."
     },
     {
       "id": "styx-thermometry",
@@ -1589,8 +1624,9 @@ window.atlasCatalog = {
       "variables": "CH₄ · CO₂",
       "url": "https://tc.copernicus.org/articles/16/2301/2022/#section2",
       "repository": "The Cryosphere",
-      "identifier": "Lee et al. (2022) · Supplement",
-      "action": "논문 열기"
+      "identifier": "Lee et al. (2022) · §2.4",
+      "action": "논문 열기",
+      "note": "논문 §2.4에서 비교 시료의 CH₄·CO₂ 분석을 확인할 수 있습니다. 미리보기는 시추 위치를 보여 주는 지도입니다."
     },
     {
       "id": "elephant-isotopes",
@@ -1613,9 +1649,9 @@ window.atlasCatalog = {
       "scope": "1458/59 CE 화산 유리",
       "variables": "주원소 조성",
       "url": "https://doi.pangaea.de/10.1594/PANGAEA.980746",
-      "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00002780",
-      "note": "Ro et al. (2025) · PANGAEA 980746"
+      "repository": "PANGAEA",
+      "identifier": "10.1594/PANGAEA.980746",
+      "note": "Ro et al. (2025) · 14개 유리 입자 · 질량 백분율(wt %)"
     },
     {
       "id": "vk22-particles",
@@ -1736,7 +1772,14 @@ window.atlasCatalog = {
       "scope": "2012–2016 CE",
       "variables": "주요 이온 · H₂O₂",
       "url": "https://doi.org/10.1080/00288306.2025.2510383",
-      "repository": "New Zealand Journal of Geology and Geophysics"
+      "repository": "New Zealand Journal of Geology and Geophysics",
+      "links": [
+        {
+          "url": "https://kpdc.kopri.re.kr/search/a5b595f8-1ccb-4cb8-aa12-ed1c769d2007",
+          "label": "KPDC 주요 이온 · 파일 이용 신청"
+        }
+      ],
+      "identifier": "10.1080/00288306.2025.2510383"
     },
     {
       "id": "gv7-report-traces",
@@ -2134,10 +2177,11 @@ window.atlasCatalog = {
       "state": "abstract",
       "year": 2025,
       "authors": "Neff & Han",
-      "title": "Shallow ice core recovery supported by RV ARAON: RAICA Canisteo Peninsula",
-      "url": "https://events.hifis.net/event/2629/book-of-abstracts.pdf#page=86",
+      "title": "Shallow ice core recovery supported by South Korean icebreaker RV ARAON: RAICA Canisteo Peninsula, West Antarctica",
+      "url": "https://events.hifis.net/event/2629/contributions/contributions.pdf#page=66",
       "relation": "same",
-      "journal": "9th International Symposium on Ice Drilling Technology"
+      "journal": "9th International Symposium on Ice Drilling Technology",
+      "publishedAt": "2025-09-15"
     },
     {
       "id": "moore-shin",
@@ -2467,7 +2511,7 @@ const atlasPublicData = {
       "credit": "Kim et al. (2025) · The Cryosphere",
       "source": "https://doi.org/10.5194/tc-19-5655-2025",
       "url": "https://tc.copernicus.org/articles/19/5655/2025/tc-19-5655-2025-f02.png",
-      "caption": "1979–2015 CE Hercules Névé 물안정동위원소의 출판 Figure 2입니다.",
+      "caption": "Figure 2의 물안정동위원소 프로파일은 1950–2016 CE를 표시합니다. 논문의 상세 기후 분석 범위인 1979–2015 CE는 그림에 음영으로 표시됩니다.",
       "license": "CC BY 4.0"
     }
   ],
@@ -2478,47 +2522,47 @@ const atlasPublicData = {
       "credit": "Ro et al. (2025) · Journal of Glaciology",
       "source": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/establishing-a-wellconstrained-chronology-of-an-ice-core-from-the-styx-glacier-northern-victoria-land-east-antarctica-to-reconstruct-longterm-snow-accumulation-variability/3503DB6F62336C32DBDDE9FEEA865EBC",
       "license": "CC BY 4.0",
-      "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0022143025100749/resource/name/S0022143025100749sup002.xlsx",
+      "url": "./data/styx-ro2025-ions.csv",
       "download": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0022143025100749/resource/name/S0022143025100749sup002.xlsx",
-      "name": "S0022143025100749sup002.xlsx",
-      "match": [
-        "table s1",
-        "ion",
-        "na"
-      ],
+      "name": "styx-ro2025-ions.csv",
       "files": [
+        {
+          "label": "미리보기 CSV",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/styx-ro2025-ions.csv"
+        },
         {
           "label": "논문 보충설명 (DOCX)",
           "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0022143025100749/resource/name/S0022143025100749sup001.docx"
         }
       ],
-      "caption": "Ro et al. (2025)의 출판사 보충파일입니다. 시트에서 이온 또는 적설량 자료를 선택할 수 있습니다."
+      "caption": "출판사 공개 Excel의 Table S1을 CSV로 변환했습니다. NaN은 원표의 결측값입니다.",
+      "x": 0,
+      "y": 2
     }
   ],
   "styx-age": [
     {
       "kind": "file",
-      "label": "연대·적설량 워크북",
+      "label": "Table S3 · 연간 적설량",
       "credit": "Ro et al. (2025) · Journal of Glaciology",
       "source": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/establishing-a-wellconstrained-chronology-of-an-ice-core-from-the-styx-glacier-northern-victoria-land-east-antarctica-to-reconstruct-longterm-snow-accumulation-variability/3503DB6F62336C32DBDDE9FEEA865EBC",
       "license": "CC BY 4.0",
-      "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0022143025100749/resource/name/S0022143025100749sup002.xlsx",
+      "url": "./data/styx-ro2025-accumulation.csv",
       "download": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0022143025100749/resource/name/S0022143025100749sup002.xlsx",
-      "name": "S0022143025100749sup002.xlsx",
-      "match": [
-        "accum",
-        "sar",
-        "annual",
-        "table s2",
-        "year"
-      ],
+      "name": "styx-ro2025-accumulation.csv",
       "files": [
+        {
+          "label": "미리보기 CSV",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/styx-ro2025-accumulation.csv"
+        },
         {
           "label": "논문 보충설명 (DOCX)",
           "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0022143025100749/resource/name/S0022143025100749sup001.docx"
         }
       ],
-      "caption": "Ro et al. (2025)의 출판사 보충파일입니다. 시트에서 이온 또는 적설량 자료를 선택할 수 있습니다."
+      "caption": "출판사 공개 Excel의 Table S3를 CSV로 변환했습니다. 표에 수록된 기간은 1259–2013 CE입니다.",
+      "x": 0,
+      "y": 1
     }
   ],
   "styx-thermometry": [
