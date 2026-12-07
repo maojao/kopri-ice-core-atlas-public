@@ -637,6 +637,11 @@ h1, h2, h3 { line-height: 1.2; }
 
 .sources { margin-top: 18px; }
 .sources h3 { font-size: .9375rem; }
+.field-records { margin-top: 1rem; }
+.field-records > h3 { font-size: .9375rem; margin: 0 0 .625rem; }
+.field-record h4 { font-size: 1rem; line-height: 1.35; margin: 0; }
+.field-record .field-list { margin: .75rem 0; }
+
 .sources ul { padding-left: 20px; margin: 6px 0 0; font-size: .875rem; }
 .sources a:hover { text-decoration: underline; }
 .empty-state { padding: 18px; border: 1px dashed #bbd1df; border-radius: 10px; color: var(--muted); background: #ffffff90; }
@@ -1889,6 +1894,21 @@ function overview(site) {
     + '<button type="button" class="button" data-section="field">현장기록 보기</button></div>';
 }
 
+function renderFieldRecords(site) {
+  const records = site.fieldRecords || [];
+  if (!records.length) return '';
+  return '<section class="field-records" aria-label="활동보고서 및 현장자료">'
+    + '<h3>활동보고서 및 현장자료</h3>'
+    + (site.fieldReportNote ? infoNote(site.fieldReportNote) : '')
+    + '<div class="detail-list">' + records.map((record) =>
+      '<article class="record field-record"><h4>' + escape(record.title) + '</h4>'
+      + '<p class="record-id">' + escape(record.source) + '</p>'
+      + fieldList(record.rows)
+      + '<div class="record-actions">'
+      + external(record.url, icon('book') + escape(record.linkText), 'button') + '</div></article>'
+    ).join('') + '</div></section>';
+}
+
 function renderDetail() {
   const site = siteById.get(selected);
   const status = el('core-head');
@@ -1930,6 +1950,7 @@ function renderDetail() {
         ['현장 시즌', site.season], ['시추 기간', site.drillDates], ['시추 위치', site.coordinates],
         ['현장 참여', site.fieldTeam], ...site.fieldDetails
       ]) + (site.coordinateNote ? '<div class="coord-note">' + infoNote(site.coordinateNote) + '</div>' : '')
+      + renderFieldRecords(site)
       + sourceList([site.coordinateSource, ...site.sources.filter(s => s.url !== site.coordinateSource?.url)].filter(s => s?.url));
     }
   }
