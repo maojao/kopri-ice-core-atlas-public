@@ -21,6 +21,7 @@
   --accent-strong: #005767;
   --soft: #e8f5f6;
   --firn: #85def0;
+  --sample-point: #dec4ff;
   --blue: #edb177;
   --radius: 18px;
   --panel-height: clamp(460px, calc(100svh - 152px), 620px);
@@ -203,6 +204,10 @@ h1, h2, h3 { line-height: 1.2; }
   box-shadow: 0 0 0 2px #e8f8ffb0, 0 2px 7px #001f3a60;
 }
 .pin-point.blue { background: var(--blue); }
+.pin-point.sample, .map-pin[aria-pressed="true"] .pin-point.sample {
+  background: var(--sample-point);
+  border-radius: 3px;
+}
 .pin-point.reference { width: 11px; height: 11px; border-radius: 2px; background: #e9eff2; transform: rotate(45deg); }
 .pin-point.station { border-radius: 2px; width: 11px; height: 11px; background: #e9eff2; }
 .map-pin[aria-pressed="true"] { z-index: 3; }
@@ -360,6 +365,7 @@ h1, h2, h3 { line-height: 1.2; }
   background: var(--firn);
 }
 .legend-dot.blue { background: var(--blue); }
+.legend-dot.sample { background: var(--sample-point); border-radius: 2px; }
 .legend-dot.reference { background: #e9eff2; border-radius: 1px; transform: rotate(45deg); }
 .map-source { display: grid; justify-items: end; gap: 6px; text-align: right; }
 .map-source a {
@@ -951,8 +957,8 @@ dialog::backdrop { background: #071e36aa; }
             <form id="map-search" class="map-search" role="search">
               <div class="search-box">
                 <span data-icon="search"></span>
-                <label class="sr-only" for="site-query">시추 지점 검색</label>
-                <input id="site-query" name="site-query" type="search" autocomplete="off" placeholder="시추 지점 검색" aria-controls="site-results" aria-expanded="false">
+                <label class="sr-only" for="site-query">지점·시료 검색</label>
+                <input id="site-query" name="site-query" type="search" autocomplete="off" placeholder="지점·시료 검색" aria-controls="site-results" aria-expanded="false">
               </div>
               <div id="site-results" class="search-results" hidden></div>
             </form>
@@ -975,6 +981,7 @@ dialog::backdrop { background: #071e36aa; }
                 <span><i class="legend-dot firn"></i> 적설 코어</span>
                 <span><i class="legend-dot blue"></i> 블루아이스</span>
                 <span><i class="legend-dot reference"></i> 참고 지점</span>
+                <span id="sample-legend" hidden><i class="legend-dot sample"></i> 시료 위치</span>
               </div>
               <div class="map-source">
                 <div id="scale-bar" class="scale-bar"><span></span></div>
@@ -1067,7 +1074,7 @@ dialog::backdrop { background: #071e36aa; }
   <dialog id="data-preview" aria-labelledby="preview-title">
     <div id="preview-content"></div>
   </dialog>
-  <script src="./catalog.js?v=20261208-compact"></script>
+  <script src="./catalog.js?v=20261208-firn"></script>
 <script>
 function placeAtlasMapLabels(points, bounds, blocked) {
   const space = 5;
@@ -1110,7 +1117,7 @@ function placeAtlasMapLabels(points, bounds, blocked) {
   return placed;
 }
 
-window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite, selectSite}) {
+window.createAtlasTerrain = function ({el, escape, sites, landmarks, samplePoints, currentSite, currentSample, selectSite, selectSample}) {
   const viewport=el('map-viewport');
   const surface=el('map-surface');
   const markerLayer=el('map-points');
@@ -1216,7 +1223,7 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite
     updateTerrainState();
   }
 
-  function pointEntries() {
+  function pointEntries(g) {
     const clusters=state.preset==='all'&&state.zoom<=1.3;
     const items=[];
     for(const group of ['victoria','west','east']){
@@ -1236,13 +1243,19 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite
     if(!clusters){
       for(const s of landmarks().filter(located))items.push({id:s.id,site:s,title:s.name,label:s.name+' 참고 지점',type:'reference',point:sitePoint(s),active:s.id===currentSite()});
     }
+    if (g.meters <= 65) {
+      for (const sample of samplePoints) {
+        items.push({id:sample.id,sample,title:sample.mapName || sample.name,label:sample.name+' 시료 위치',
+          type:'sample',point:sitePoint(sample),active:sample.id===currentSample()});
+      }
+    }
     return items;
   }
 
   function drawPins(g) {
     const visible = new Set();
     const points = [];
-    for (const item of pointEntries()) {
+    for (const item of pointEntries(g)) {
       const p = screen(item.point,g);
       if (p.x<9 || p.x>g.width-9 || p.y<9 || p.y>g.height-9) continue;
       visible.add(item.id);
@@ -1259,7 +1272,8 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite
           if (entry.item.group) {
             region(entry.item.group);
             viewport.focus({preventScroll:true});
-          } else selectSite(entry.item.id,'map');
+          } else if (entry.item.sample) selectSample(entry.item.sample.id);
+          else selectSite(entry.item.id,'map');
         });
         markerLayer.append(button);
       }
@@ -1277,6 +1291,7 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite
     for (const [id,entry] of markers) {
       if (!visible.has(id)) {entry.button.remove();markers.delete(id);}
     }
+    el('sample-legend').hidden = !points.some(({entry}) => entry.item.sample);
 
     // Read label sizes in one pass, then position them relative to the map.
     for (const point of points) {
@@ -1317,11 +1332,12 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite
     if(!g)return;
     drawTiles(g);
     drawPins(g);
-    const km=[1000,500,200,100,50,20,10,5].find(n=>n*1000/g.meters<=110)||1;
+    const distance=[1000000,500000,200000,100000,50000,20000,10000,5000,2000,1000,500,200,100,50,20,10]
+      .find(m=>m/g.meters<=110) || 10;
     const scale=el('scale-bar');
-    scale.style.width=km*1000/g.meters+'px';
-    scale.firstElementChild.textContent='≈'+km+' km';
-    el('zoom-in').disabled=state.zoom>=12;
+    scale.style.width=distance/g.meters+'px';
+    scale.firstElementChild.textContent='≈'+(distance>=1000 ? distance/1000+' km' : distance+' m');
+    el('zoom-in').disabled=state.zoom>=maxZoom(g);
     el('zoom-out').disabled=state.zoom<=.7;
   }
   function schedule() {
@@ -1338,10 +1354,17 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite
     state.y=clamp(g.y+dy*g.meters);
     schedule();
   }
+  const maxZoom=(g)=>Math.max(12, g.meters*state.zoom/2);
   function zoomBy(multiplier){
     const g=geometry();
     if(!g)return;
-    Object.assign(state,{x:g.x,y:g.y,zoom:Math.max(.7,Math.min(12,state.zoom*multiplier))});
+    Object.assign(state,{x:g.x,y:g.y,zoom:Math.max(.7,Math.min(maxZoom(g),state.zoom*multiplier))});
+    render();
+  }
+  function focusSample(sample) {
+    const g=geometry();
+    if(!g || !located(sample))return;
+    Object.assign(state,sitePoint(sample),{zoom:Math.max(state.zoom,g.meters*state.zoom/8)});
     render();
   }
   el('map-region').addEventListener('change',e=>region(e.target.value));
@@ -1374,7 +1397,7 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite
     else return;
     event.preventDefault();
   });
-  return {render,reset,region,project,focusSite(id){markers.get(id)?.button.focus({preventScroll:true});}};
+  return {render,reset,region,project,focusSample,focusSite(id){markers.get(id)?.button.focus({preventScroll:true});}};
 };
 </script>
 <script>
@@ -1748,6 +1771,8 @@ const siteById = new Map([...cores, ...landmarks].map((site) => [site.id, site])
 const datasetById = new Map(datasets.map((item) => [item.id, item]));
 const sampleById = new Map(cores.flatMap((site) =>
   (site.samples || []).map((sample) => [sample.id, { ...sample, site: site.id }])));
+const hasPosition = (sample) => Number.isFinite(sample?.lat) && Number.isFinite(sample?.lon);
+const samplePoints = [...sampleById.values()].filter((sample) => !sample.primary && hasPosition(sample));
 const coreTypes = { firn: '적설 코어', blue: '블루아이스' };
 const tabs = ['overview', 'data', 'papers', 'field'];
 const iconPaths = {
@@ -1903,12 +1928,16 @@ function overview(site) {
 }
 
 function sampleDetails(sample) {
+  const locate = hasPosition(sample) ? '<button type="button" class="button" data-locate-sample="'
+    + escape(sample.id) + '">' + icon('pin') + '지도에서 위치 보기</button>' : '';
+  const evidence = sample.source?.url ? external(sample.source.url, icon('book') + escape(sample.source.label), 'button') : '';
+  const coordinateEvidence = sample.locationSource?.url && sample.locationSource.url !== sample.source?.url
+    ? external(sample.locationSource.url, escape(sample.locationSource.label), 'button') : '';
   return '<section class="info-block"><h3>' + escape(sample.name) + '</h3>'
-    + fieldList([['시료 유형', sample.kind], ['채취 시즌', sample.season],
-      ['길이 또는 채취 깊이', sample.depth], ['시료 좌표', sample.coordinates]])
+    + fieldList([['시료 유형', sample.kind], ['채취 시즌', sample.season], ['채취일', sample.drillDate],
+      ['길이 또는 채취 깊이', sample.depth], ['시료 좌표', sample.coordinates], ['위치 설명', sample.locationNote]])
     + (sample.description ? '<p class="core-summary">' + escape(sample.description) + '</p>' : '')
-    + (sample.source?.url ? '<div class="record-actions">'
-      + external(sample.source.url, icon('book') + escape(sample.source.label), 'button') + '</div>' : '')
+    + (locate || evidence || coordinateEvidence ? '<div class="record-actions">' + locate + evidence + coordinateEvidence + '</div>' : '')
     + '</section>';
 }
 
@@ -1941,6 +1970,9 @@ function renderDetail(recordId = '') {
   const isCore = Boolean(site.class);
   const samples = site.samples || [];
   const sample = sampleById.get(selectedSample);
+  const displayedSeason = sample ? sample.season : site.season;
+  const displayedType = sample && !sample.primary ? sample.kind
+    : isCore ? coreTypes[site.class] + (site.code ? ' · ' + site.code : '') : '참고 지점';
   el('sample-filter').hidden = samples.length < 2;
   if (samples.length > 1) {
     const filter = el('core-sample');
@@ -1951,8 +1983,8 @@ function renderDetail(recordId = '') {
     filter.value = selectedSample;
   }
   el('core-tabs').hidden = !isCore;
-  status.innerHTML = '<div class="core-eyebrow"><span>' + escape(isCore ? coreTypes[site.class] + (site.code ? ' · ' + site.code : '') : '참고 지점') + '</span>'
-    + (site.season ? '<span class="core-season">' + escape(site.season) + '</span>' : '') + '</div>'
+  status.innerHTML = '<div class="core-eyebrow"><span>' + escape(displayedType) + '</span>'
+    + (displayedSeason ? '<span class="core-season">' + escape(displayedSeason) + '</span>' : '') + '</div>'
     + '<h2>' + escape(site.name) + '</h2>'
     + '<p class="core-region">' + icon('pin') + escape(site.region || site.coordinates) + '</p>';
 
@@ -2056,8 +2088,9 @@ function renderCatalog(kind) {
 ['paper-query', 'paper-site', 'paper-state'].forEach((id) => el(id).addEventListener('input', () => renderCatalog('papers')));
 
 const terrain = window.createAtlasTerrain({
-  el, escape, sites: () => cores, landmarks: () => landmarks,
-  currentSite: () => selected, selectSite
+  el, escape, sites: () => cores, landmarks: () => landmarks, samplePoints,
+  currentSite: () => hasPosition(sampleById.get(selectedSample)) ? null : selected,
+  currentSample: () => selectedSample, selectSite, selectSample
 });
 
 const query = el('site-query');
@@ -2065,9 +2098,12 @@ const searchResults = el('site-results');
 
 function updateSearch() {
   const items = [...cores, ...landmarks].filter((site) => matches(query.value, [site.name, site.aliases, site.code, site.region]));
-  searchResults.innerHTML = items.length
+  const samples = query.value.trim() ? samplePoints.filter((sample) => matches(query.value, [sample.name, sample.coordinates])) : [];
+  searchResults.innerHTML = items.length || samples.length
     ? items.map((site) => '<button type="button" data-select-site="' + site.id + '"><strong>' + escape(site.name)
       + '</strong><small>' + escape([site.season, site.region || '참고 지점'].filter(Boolean).join(' · ')) + '</small></button>').join('')
+      + samples.map((sample) => '<button type="button" data-select-sample="' + escape(sample.id) + '"><strong>' + escape(sample.name)
+        + '</strong><small>' + escape([sample.season, sample.depth].filter(Boolean).join(' · ')) + '</small></button>').join('')
     : '<p>검색 결과가 없습니다.</p>';
   searchResults.hidden = !query.value.trim();
   query.setAttribute('aria-expanded', String(!searchResults.hidden));
@@ -2084,7 +2120,7 @@ query.addEventListener('focus', updateSearch);
 el('map-search').addEventListener('submit', (event) => {
   event.preventDefault();
   const first = searchResults.querySelector('button');
-  if (first && !searchResults.hidden) selectSite(first.dataset.selectSite, 'search');
+  if (first && !searchResults.hidden) first.click();
 });
 el('map-search').addEventListener('keydown', (event) => {
   if (event.key === 'Escape') { query.focus(); closeSearch(); event.preventDefault(); return; }
@@ -2125,6 +2161,17 @@ function selectTab(tab, focus) {
   if (focus) el('tab-' + tab).focus();
 }
 
+function selectSample(id) {
+  const sample = sampleById.get(id);
+  if (!sample) return;
+  const target = siteRoute(sample.site, 'overview', '', sample.id);
+  if (location.hash !== target) history.pushState(null, '', target);
+  applyRoute();
+  closeSearch(true);
+  el('selection-status').textContent = sample.name + ' 선택됨';
+  if (!desktop.matches) scrollToPanel();
+}
+
 el('core-tabs').addEventListener('keydown', (event) => {
   const current = tabs.indexOf(selectedTab);
   let next;
@@ -2139,9 +2186,8 @@ el('core-tabs').addEventListener('keydown', (event) => {
 
 el('core-sample').addEventListener('change', ({target}) => {
   if (!selected) return;
-  selectedSample = target.value;
-  history.replaceState(null, '', siteRoute(selected, selectedTab, '', selectedSample));
-  renderDetail();
+  history.replaceState(null, '', siteRoute(selected, selectedTab, '', target.value));
+  applyRoute();
   const sample = sampleById.get(selectedSample);
   el('selection-status').textContent = (sample?.name || '전체 시료와 지점 기록') + ' 선택됨';
 });
@@ -2153,6 +2199,7 @@ function applyRoute() {
   if (route === 'main' && !firstRoute) return;
   const priorView = view;
   const priorSite = selected;
+  const priorSample = selectedSample;
   view = ['map', 'data', 'papers'].includes(route) ? route : 'map';
   const linkedSite = view === 'map' ? siteById.get(site) : undefined;
   if (view === 'map') {
@@ -2170,8 +2217,12 @@ function applyRoute() {
     renderDetail(recordId);
     const mapRegion = el('map-region').value;
     const outsideRegion = linkedSite && priorSite !== selected && mapRegion !== 'all' && mapRegion !== linkedSite.group;
-    if (!linkedSite || priorView !== 'map' || firstRoute || outsideRegion) terrain.region(linkedSite?.group || 'all');
-    else terrain.render();
+    const position = sampleById.get(selectedSample);
+    const leftSamplePosition = hasPosition(sampleById.get(priorSample)) && !hasPosition(position);
+    const resetRegion = !linkedSite || priorView !== 'map' || firstRoute || outsideRegion || leftSamplePosition;
+    if (resetRegion) terrain.region(linkedSite?.group || 'all');
+    if (hasPosition(position) && (resetRegion || priorSample !== selectedSample)) terrain.focusSample(position);
+    else if (!resetRegion) terrain.render();
     renderDirectory();
   } else {
     renderCatalog(view);
@@ -2208,6 +2259,15 @@ document.addEventListener('click', (event) => {
   const site = event.target.closest('[data-select-site]');
   if (site) {
     selectSite(site.dataset.selectSite, site.classList.contains('site-card') ? 'directory' : 'search');
+    return;
+  }
+  const sample = event.target.closest('[data-select-sample]');
+  if (sample) { selectSample(sample.dataset.selectSample); return; }
+  const locate = event.target.closest('[data-locate-sample]');
+  if (locate) {
+    terrain.focusSample(sampleById.get(locate.dataset.locateSample));
+    el('map-viewport').focus({preventScroll:true});
+    el('map-viewport').scrollIntoView({block:'nearest'});
     return;
   }
   const tab = event.target.closest('[data-section]');

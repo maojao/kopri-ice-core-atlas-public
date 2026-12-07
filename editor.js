@@ -24,7 +24,11 @@ const types = {
   ],
   sample: [
     ['name','시료 이름','text',true], ['kind','시료 유형','text',true], ['season','채취 시즌'],
-    ['depth','길이 또는 채취 깊이 및 단위'], ['coordinates','시료 좌표'], ['source.label','근거 자료명','text',true],
+    ['drillDate','채취일'], ['depth','길이 또는 채취 깊이 및 단위'],
+    ['lat','지도 위도 (남위는 음수)','number'], ['lon','지도 경도 (서경은 음수)','number'],
+    ['coordinates','시료 좌표 표기'], ['locationNote','위치 설명'],
+    ['locationSource.label','좌표 출처명'], ['locationSource.url','좌표 출처 URL','url'],
+    ['source.label','근거 자료명','text',true],
     ['source.url','근거 URL','url',true], ['description','시료 설명','textarea']
   ],
   dataset: [
@@ -209,7 +213,7 @@ function writeValues(item, definitions, formData) {
     if (kind === 'url' && value && !/^https?:\/\//i.test(value)) throw new Error('http 또는 https 형식의 URL을 입력하세요.');
     const [outer, inner] = key.split('.');
     if (inner) {
-      const fallbackLabel = outer === 'depthSource' ? '길이 근거' : '연대 근거';
+      const fallbackLabel = {depthSource:'길이 근거', chronologySource:'연대 근거', locationSource:'좌표 출처'}[outer];
       const source = item[outer] || {label: fallbackLabel};
       item[outer] = { ...source, [inner]: value };
       if (inner === 'url' && !value) delete item[outer];
@@ -230,6 +234,15 @@ function applyEntry(kind, site, old, formData) {
   if (kind === 'site') {
     if (old?.lat !== item.lat || old?.lon !== item.lon) item.coordinates = coordinates(item.lat, item.lon);
     if (!old) Object.assign(item, {tags: [], sources: [], fieldDetails: [], fieldRecords: [], samples: []});
+  } else if (kind === 'sample') {
+    const hasLat = Number.isFinite(item.lat), hasLon = Number.isFinite(item.lon);
+    if (hasLat !== hasLon) throw new Error('지도에 표시할 위도와 경도를 함께 입력하세요.');
+    const positionChanged = old?.lat !== item.lat || old?.lon !== item.lon;
+    if (hasLat && (!item.coordinates || (positionChanged && item.coordinates === old?.coordinates))) {
+      item.coordinates = coordinates(item.lat, item.lon);
+    } else if (!hasLat && positionChanged && item.coordinates === old?.coordinates) {
+      delete item.coordinates;
+    }
   } else if (kind === 'paper') {
     item.sites = formData.getAll('sites');
     if (!item.sites.length) throw new Error('연구 지점을 하나 이상 선택하세요.');

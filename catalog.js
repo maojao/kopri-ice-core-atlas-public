@@ -60,13 +60,34 @@ window.atlasCatalog = {
             [
               "동시 시료 채취",
               "GV7-A·B 등도 별도로 회수했으며, GV7 지점의 깊이 3 m Snow Pit에서 5 cm 간격으로 시료를 채취했습니다."
+            ],
+            [
+              "캠프 코어",
+              "보고서 p. 534는 GV7(A) 91.40 m, (B) 250.20 m, (C) 80.40 m, (D) 12.50 m, (E) 5.85 m, (F) 5.60 m, (G) 51.60 m, (H) 51.80 m의 현장 회수 길이를 기록합니다."
+            ],
+            [
+              "공동 트래버스",
+              "Talos Dome–GV7 및 GV7–GPR20에서 표층 코어를 채취했습니다. 논문 표 1과 대조해 비교 코어 7곳의 좌표를 연결했습니다."
             ]
           ],
           "id": "gv7-2013-14-drilling",
           "sampleIds": [
             "gv7-c",
             "gv7-b",
-            "gv7-caiazzo-samples"
+            "gv7-caiazzo-samples",
+            "gv7-a",
+            "gv7-d",
+            "gv7-e",
+            "gv7-f",
+            "gv7-g",
+            "gv7-h",
+            "gv7-traverse-td",
+            "gv7-traverse-10",
+            "gv7-traverse-9",
+            "gv7-traverse-gv7",
+            "gv7-traverse-8",
+            "gv7-traverse-7",
+            "gv7-traverse-6"
           ]
         }
       ],
@@ -153,6 +174,190 @@ window.atlasCatalog = {
             "label": "Caiazzo et al. (2017)",
             "url": "https://doi.org/10.1016/j.chemosphere.2017.02.115"
           }
+        },
+        {
+          "id": "gv7-a",
+          "name": "GV7 (A)",
+          "kind": "한·이탈리아 공동 중부 코어",
+          "season": "2013/14",
+          "depth": "91.40 m",
+          "source": {
+            "label": "2013/14 남극활동보고서 · p. 534 · GV7 시추 내역",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=544"
+          },
+          "locationNote": "GV7 공동시추 캠프. 보고서 p. 534에 캠프 좌표와 코어별 길이가 기재되어 있습니다."
+        },
+        {
+          "id": "gv7-d",
+          "name": "GV7 (D)",
+          "kind": "천부 코어",
+          "season": "2013/14",
+          "depth": "12.50 m",
+          "source": {
+            "label": "2013/14 남극활동보고서 · p. 534 · GV7 시추 내역",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=544"
+          },
+          "locationNote": "GV7 공동시추 캠프. 보고서 p. 534에 캠프 좌표와 코어별 길이가 기재되어 있습니다."
+        },
+        {
+          "id": "gv7-e",
+          "name": "GV7 (E)",
+          "kind": "펀코어",
+          "season": "2013/14",
+          "depth": "5.85 m",
+          "source": {
+            "label": "2013/14 남극활동보고서 · p. 534 · GV7 시추 내역",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=544"
+          },
+          "locationNote": "GV7 공동시추 캠프. 보고서 p. 534에 캠프 좌표와 코어별 길이가 기재되어 있습니다."
+        },
+        {
+          "id": "gv7-f",
+          "name": "GV7 (F)",
+          "kind": "펀코어",
+          "season": "2013/14",
+          "depth": "5.60 m",
+          "source": {
+            "label": "2013/14 남극활동보고서 · p. 534 · GV7 시추 내역",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=544"
+          },
+          "locationNote": "GV7 공동시추 캠프. 보고서 p. 534에 캠프 좌표와 코어별 길이가 기재되어 있습니다."
+        },
+        {
+          "id": "gv7-g",
+          "name": "GV7 (G)",
+          "kind": "천부 코어",
+          "season": "2013/14",
+          "depth": "51.60 m",
+          "source": {
+            "label": "2013/14 남극활동보고서 · p. 534 · GV7 시추 내역",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=544"
+          },
+          "locationNote": "GV7 공동시추 캠프. 보고서 p. 534에 캠프 좌표와 코어별 길이가 기재되어 있습니다."
+        },
+        {
+          "id": "gv7-h",
+          "name": "GV7 (H)",
+          "kind": "천부 코어",
+          "season": "2013/14",
+          "depth": "51.80 m",
+          "source": {
+            "label": "2013/14 남극활동보고서 · p. 534 · GV7 시추 내역",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=544"
+          },
+          "locationNote": "GV7 공동시추 캠프. 보고서 p. 534에 캠프 좌표와 코어별 길이가 기재되어 있습니다."
+        },
+        {
+          "id": "gv7-traverse-td",
+          "name": "GV7 트래버스 TD",
+          "kind": "공동 트래버스 비교 코어",
+          "mapName": "트래버스 TD",
+          "season": "2013/14",
+          "depth": "2.00 m",
+          "lat": -72.8,
+          "lon": 159.1,
+          "coordinates": "72°48′ S · 159°06′ E",
+          "source": {
+            "label": "Maffezzoli et al. (2017) · Table 1",
+            "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
+          },
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+        },
+        {
+          "id": "gv7-traverse-10",
+          "name": "GV7 트래버스 10",
+          "kind": "공동 트래버스 비교 코어",
+          "mapName": "트래버스 10",
+          "season": "2013/14",
+          "depth": "2.00 m",
+          "lat": -72.2,
+          "lon": 158.6833333,
+          "coordinates": "72°12′ S · 158°41′ E",
+          "source": {
+            "label": "Maffezzoli et al. (2017) · Table 1",
+            "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
+          },
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+        },
+        {
+          "id": "gv7-traverse-9",
+          "name": "GV7 트래버스 9",
+          "kind": "공동 트래버스 비교 코어",
+          "mapName": "트래버스 9",
+          "season": "2013/14",
+          "depth": "2.00 m",
+          "lat": -71.35,
+          "lon": 158.3833333,
+          "coordinates": "71°21′ S · 158°23′ E",
+          "source": {
+            "label": "Maffezzoli et al. (2017) · Table 1",
+            "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
+          },
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+        },
+        {
+          "id": "gv7-traverse-gv7",
+          "name": "GV7 트래버스 GV7",
+          "kind": "공동 트래버스 비교 코어",
+          "mapName": "트래버스 GV7",
+          "season": "2013/14",
+          "depth": "2.50 m",
+          "lat": -70.6833333,
+          "lon": 158.85,
+          "coordinates": "70°41′ S · 158°51′ E",
+          "source": {
+            "label": "Maffezzoli et al. (2017) · Table 1",
+            "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
+          },
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+        },
+        {
+          "id": "gv7-traverse-8",
+          "name": "GV7 트래버스 8",
+          "kind": "공동 트래버스 비교 코어",
+          "mapName": "트래버스 8",
+          "season": "2013/14",
+          "depth": "2.00 m",
+          "lat": -70.6,
+          "lon": 158.5833333,
+          "coordinates": "70°36′ S · 158°35′ E",
+          "source": {
+            "label": "Maffezzoli et al. (2017) · Table 1",
+            "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
+          },
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+        },
+        {
+          "id": "gv7-traverse-7",
+          "name": "GV7 트래버스 7",
+          "kind": "공동 트래버스 비교 코어",
+          "mapName": "트래버스 7",
+          "season": "2013/14",
+          "depth": "2.00 m",
+          "lat": -70.5166667,
+          "lon": 158.4166667,
+          "coordinates": "70°31′ S · 158°25′ E",
+          "source": {
+            "label": "Maffezzoli et al. (2017) · Table 1",
+            "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
+          },
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+        },
+        {
+          "id": "gv7-traverse-6",
+          "name": "GV7 트래버스 6",
+          "kind": "공동 트래버스 비교 코어",
+          "mapName": "트래버스 6",
+          "season": "2013/14",
+          "depth": "2.00 m",
+          "lat": -70.35,
+          "lon": 158.4,
+          "coordinates": "70°21′ S · 158°24′ E",
+          "source": {
+            "label": "Maffezzoli et al. (2017) · Table 1",
+            "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
+          },
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
         }
       ],
       "depthSource": {
@@ -229,11 +434,17 @@ window.atlasCatalog = {
             [
               "보조 조사",
               "시추공 약 5 km 반경을 GPR로 조사하고, 2 m Snow Pit 시료와 약 5 m 펀코어 두 개를 채취했습니다. 시추 지점에는 AWS를 설치했습니다."
+            ],
+            [
+              "보조 펀코어",
+              "현장보고서 p. 535에 핸드오거로 깊이 5 m 코어 2개를 채취한 기록이 있습니다."
             ]
           ],
           "id": "hercules-2015-16-drilling",
           "sampleIds": [
-            "hn-2015"
+            "hn-2015",
+            "hn-2015-aux",
+            "hn-2015-snowpit"
           ]
         }
       ],
@@ -287,6 +498,38 @@ window.atlasCatalog = {
           "source": {
             "label": "Stenni et al. (1999)",
             "url": "https://doi.org/10.3189/172756499781821175"
+          }
+        },
+        {
+          "id": "hn-2015-aux",
+          "name": "Hercules Névé 2015/16 · 5 m 코어 2개",
+          "kind": "펀코어",
+          "season": "2015/16",
+          "depth": "각 약 5 m",
+          "source": {
+            "label": "2015/16 남극활동보고서 · pp. 535, 537 · Hercules Névé",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=547"
+          },
+          "locationNote": "Hercules Névé 시추 캠프에서 핸드오거로 채취했습니다. 보고서는 두 코어의 개별 좌표를 제시하지 않습니다."
+        },
+        {
+          "id": "hn-2015-snowpit",
+          "name": "Hercules Névé 2015 Snow Pit",
+          "kind": "Snow Pit",
+          "season": "2015/16",
+          "drillDate": "2015.12.16",
+          "depth": "2 m",
+          "mapName": "Hercules Névé Snow Pit",
+          "lat": -73.052936,
+          "lon": 165.410756,
+          "coordinates": "73.052936° S · 165.410756° E",
+          "source": {
+            "label": "2015/16 남극활동보고서 · pp. 535, 537 · Hercules Névé",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=547"
+          },
+          "locationSource": {
+            "label": "KPDC-00001848 · Hercules Névé Snow Pit",
+            "url": "https://kpdc.kopri.re.kr/search/3c1dcab3-bf91-4556-9a39-e3ad535c27e5"
           }
         }
       ],
@@ -394,8 +637,8 @@ window.atlasCatalog = {
         },
         {
           "title": "2016/17 시추공 온도 측정",
-          "source": "극지연구소 2016/2017 남극활동 보고서 · 제2장 제9절 · pp. 764–765, 773–776",
-          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=784",
+          "source": "극지연구소 2016/2017 남극활동 보고서 · 제2장 제9절 · pp. 764–765, 773–776 · 표 7",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=787",
           "linkText": "보고서 해당 쪽 열기",
           "rows": [
             [
@@ -405,6 +648,14 @@ window.atlasCatalog = {
             [
               "후속 시료 및 장비",
               "기존 시추공 50 m 이내에서 별도 펀코어 10.36 m와 3.70 m를 채취하고 AWS를 정비해 저장 자료를 회수했습니다."
+            ],
+            [
+              "표 7 · 10.36 m 코어",
+              "73°51′06.01″ S · 163°41′10.08″ E"
+            ],
+            [
+              "표 7 · 3.70 m 코어",
+              "73°51.104′ S · 163°41.163′ E"
             ]
           ],
           "id": "styx-2016-17-temperature",
@@ -525,6 +776,24 @@ window.atlasCatalog = {
             "styx-firn-air",
             "styx-m"
           ]
+        },
+        {
+          "id": "styx-2017-camp-aux-sampling",
+          "title": "2014/15 Styx 본 시추공 주변 펀코어 채취",
+          "source": "김성중 (2017) · PE14010·PE15010·PE16010 · p. 125",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=172",
+          "linkText": "과제보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/9111",
+          "rows": [
+            [
+              "보조 시료",
+              "과제보고서는 Styx 천부 시추공 부근 3개 지점에서 약 10 m급 펀코어와 주상 눈시료를 채취한 기록을 남겼습니다."
+            ],
+            [
+              "위치 확인 범위",
+              "이 절에 시추공별 좌표와 시료 코드가 기재되지 않아 개별 항목과 대조하지 못했습니다."
+            ]
+          ]
         }
       ],
       "ageLabel": "연대 (상부 98.5 m)",
@@ -552,7 +821,8 @@ window.atlasCatalog = {
           "source": {
             "label": "Nyamgerel et al. (2020)",
             "url": "https://doi.org/10.1017/jog.2020.53"
-          }
+          },
+          "locationNote": "Styx Glacier Plateau의 별도 시추공입니다. Ro et al. (2022)은 Styx-A와 Styx-B 지점 사이 거리를 174 m로 기록했습니다."
         },
         {
           "id": "styx-a",
@@ -563,7 +833,8 @@ window.atlasCatalog = {
           "source": {
             "label": "Ro et al. (2022) · §2.1",
             "url": "https://doi.org/10.3389/feart.2022.896470"
-          }
+          },
+          "locationNote": "Styx Glacier Plateau의 별도 시추공입니다. Ro et al. (2022)은 Styx-A와 Styx-B 지점 사이 거리를 174 m로 기록했습니다."
         },
         {
           "id": "styx-firn-air",
@@ -593,9 +864,14 @@ window.atlasCatalog = {
           "season": "2016/17",
           "depth": "10.36 m",
           "source": {
-            "label": "현장기록",
-            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=784"
-          }
+            "label": "2016/17 남극활동보고서 · pp. 775–776 · 표 7",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=787"
+          },
+          "lat": -73.8516694,
+          "lon": 163.6861333,
+          "coordinates": "73°51′06.01″ S · 163°41′10.08″ E",
+          "mapName": "Styx 10.36 m",
+          "locationNote": "Styx-M 시추공 반경 50 m 이내에서 채취했습니다."
         },
         {
           "id": "styx-2016-short",
@@ -604,9 +880,14 @@ window.atlasCatalog = {
           "season": "2016/17",
           "depth": "3.70 m",
           "source": {
-            "label": "현장기록",
-            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=784"
-          }
+            "label": "2016/17 남극활동보고서 · pp. 775–776 · 표 7",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=787"
+          },
+          "lat": -73.8517333,
+          "lon": 163.68605,
+          "coordinates": "73°51.104′ S · 163°41.163′ E",
+          "mapName": "Styx 3.70 m",
+          "locationNote": "Styx-M 시추공 반경 50 m 이내에서 채취했습니다."
         },
         {
           "id": "styx-2025-firn",
@@ -618,6 +899,13 @@ window.atlasCatalog = {
           "source": {
             "label": "KPDC 등록 정보",
             "url": "https://kpdc.kopri.re.kr/search/bba8b5df-aaba-45ff-b9cf-9596c0833a6a"
+          },
+          "lat": -73.851303,
+          "lon": 163.685725,
+          "mapName": "Styx · 2025/26",
+          "locationSource": {
+            "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
           }
         }
       ],
@@ -685,11 +973,20 @@ window.atlasCatalog = {
             [
               "보조 관측",
               "2018.12.20에 2.45 m Snow Pit 시료를 채취했습니다. 별도 펀코어와 기상·수증기 안정동위원소·에어로졸 자료를 확보하고 2019.01.26에 시추공 온도를 측정했습니다."
+            ],
+            [
+              "상부 펀코어",
+              "2018년 12월 21일 약 5 m, 2019년 1월 26일 8.8 m·8.1 m·8.0 m 코어를 채취했습니다. p. 624의 a–d 좌표를 시료 목록에 연결했습니다."
             ]
           ],
           "id": "tourmaline-2018-19-drilling",
           "sampleIds": [
-            "tourmaline-2018"
+            "tourmaline-2018",
+            "tourmaline-2018-auger-a",
+            "tourmaline-2018-auger-b",
+            "tourmaline-2018-auger-c",
+            "tourmaline-2018-auger-d",
+            "tourmaline-2018-snowpit"
           ]
         },
         {
@@ -753,7 +1050,13 @@ window.atlasCatalog = {
             ]
           ],
           "previewId": "tourmaline-report-weather",
-          "id": "tourmaline-2019-weather"
+          "id": "tourmaline-2019-weather",
+          "sampleIds": [
+            "tourmaline-2018-auger-a",
+            "tourmaline-2018-auger-b",
+            "tourmaline-2018-auger-c",
+            "tourmaline-2018-auger-d"
+          ]
         }
       ],
       "samples": [
@@ -776,8 +1079,100 @@ window.atlasCatalog = {
           "season": "2025/26",
           "coordinates": "74°09.750′ S · 163°23.502′ E",
           "source": {
-            "label": "현장기록",
+            "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+          },
+          "lat": -74.1625,
+          "lon": 163.3917,
+          "mapName": "Tourmaline · 2025/26"
+        },
+        {
+          "id": "tourmaline-2018-auger-a",
+          "name": "Tourmaline Auger 1",
+          "kind": "펀코어",
+          "mapName": "Tourmaline 1",
+          "season": "2018/19",
+          "drillDate": "2018.12.21",
+          "depth": "약 5 m",
+          "lat": -74.1619333,
+          "lon": 163.4508,
+          "coordinates": "74°09.716′ S · 163°27.048′ E",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 624, 629 · Tourmaline Plateau",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
+          },
+          "locationNote": "p. 624의 A 코드 좌표와 p. 629의 채취 순서 및 깊이 기록을 함께 표시합니다."
+        },
+        {
+          "id": "tourmaline-2018-auger-b",
+          "name": "Tourmaline Auger 2",
+          "kind": "펀코어",
+          "mapName": "Tourmaline 2",
+          "season": "2018/19",
+          "drillDate": "2019.01.26",
+          "depth": "8.8 m",
+          "lat": -74.1624333,
+          "lon": 163.4503,
+          "coordinates": "74°09.746′ S · 163°27.018′ E",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 624, 629 · Tourmaline Plateau",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
+          },
+          "locationNote": "p. 624의 B 코드 좌표와 p. 629의 채취 순서 및 깊이 기록을 함께 표시합니다."
+        },
+        {
+          "id": "tourmaline-2018-auger-c",
+          "name": "Tourmaline Auger 3",
+          "kind": "펀코어",
+          "mapName": "Tourmaline 3",
+          "season": "2018/19",
+          "drillDate": "2019.01.26",
+          "depth": "8.1 m",
+          "lat": -74.1625333,
+          "lon": 163.4500333,
+          "coordinates": "74°09.752′ S · 163°27.002′ E",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 624, 629 · Tourmaline Plateau",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
+          },
+          "locationNote": "p. 624의 C 코드 좌표와 p. 629의 채취 순서 및 깊이 기록을 함께 표시합니다."
+        },
+        {
+          "id": "tourmaline-2018-auger-d",
+          "name": "Tourmaline Auger 4",
+          "kind": "펀코어",
+          "mapName": "Tourmaline 4",
+          "season": "2018/19",
+          "drillDate": "2019.01.26",
+          "depth": "8.0 m",
+          "lat": -74.1622833,
+          "lon": 163.4497167,
+          "coordinates": "74°09.737′ S · 163°26.983′ E",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 624, 629 · Tourmaline Plateau",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
+          },
+          "locationNote": "p. 624의 D 코드 좌표와 p. 629의 채취 순서 및 깊이 기록을 함께 표시합니다.",
+          "locationSource": {
+            "label": "KPDC-00002319 · Tourmaline Auger 4",
+            "url": "https://kpdc.kopri.re.kr/search/969dc6ee-aa0a-4e89-aa74-706f0fa52310"
+          },
+          "description": "Auger 4의 위치는 KPDC 등록 좌표와 일치합니다. 보고서는 6.7 m 부근에 먼지층을 기록합니다."
+        },
+        {
+          "id": "tourmaline-2018-snowpit",
+          "name": "Tourmaline 2018 Snow Pit",
+          "kind": "Snow Pit",
+          "season": "2018/19",
+          "drillDate": "2018.12.20",
+          "depth": "2.45 m",
+          "lat": -74.1631667,
+          "lon": 163.4480667,
+          "coordinates": "74°09.790′ S · 163°26.884′ E",
+          "mapName": "Tourmaline Snow Pit",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 624, 629 · Tourmaline Plateau",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
           }
         }
       ],
@@ -848,6 +1243,57 @@ window.atlasCatalog = {
             "melbourne-saddle-2025",
             "melbourne-saddle-snowpit"
           ]
+        },
+        {
+          "id": "melbourne-2019-hand-auger",
+          "title": "2018/19 Mt. Melbourne 보조 펀코어",
+          "source": "2018/19 남극활동보고서 · pp. 624, 629 · Mt. Melbourne",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "북쪽 A",
+              "2019.01.04 · 5.7 m · 74°12.941′ S · 163°29.905′ E"
+            ],
+            [
+              "남쪽 B",
+              "2019.01.20 · 9.1 m (현장) · 74°25.175′ S · 164°46.769′ E"
+            ],
+            [
+              "공개 등록",
+              "KPDC-00002320에는 남쪽 B 코어와 같은 좌표가 8.7 m 자료명으로 등록되어 있습니다."
+            ]
+          ],
+          "sampleIds": [
+            "melbourne-2019-north",
+            "melbourne-2019-south"
+          ],
+          "archive": "https://repository.kopri.re.kr/handle/201206/12163"
+        },
+        {
+          "id": "melbourne-2025-hand-auger",
+          "title": "2025/26 Mt. Melbourne 상부 펀코어",
+          "source": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "West Pole",
+              "74°13.890′ S · 164°31.103′ E"
+            ],
+            [
+              "South Mid-point",
+              "74°25.165′ S · 164°46.710′ E"
+            ],
+            [
+              "깊이 범위",
+              "보고서는 조사 캠페인의 평균 상부 펀코어 길이 7.2 m를 제시합니다. 이 두 시료의 개별 길이는 기재하지 않습니다."
+            ]
+          ],
+          "sampleIds": [
+            "melbourne-2025-west",
+            "melbourne-2025-south"
+          ]
         }
       ],
       "samples": [
@@ -870,9 +1316,82 @@ window.atlasCatalog = {
           "season": "2025/26",
           "depth": "2.35 m",
           "source": {
-            "label": "현장기록",
-            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=288"
-          }
+            "label": "2025/26 남극활동보고서 · pp. 282, 284 · Saddle Snow Pit",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=292"
+          },
+          "lat": -74.2314667,
+          "lon": 164.5293,
+          "coordinates": "74°13.888′ S · 164°31.758′ E",
+          "mapName": "Saddle Snow Pit",
+          "locationNote": "활동보고서에 명시된 Snow Pit 채취 지점입니다."
+        },
+        {
+          "id": "melbourne-2019-north",
+          "name": "Mt. Melbourne A · 북쪽 핸드오거",
+          "kind": "펀코어",
+          "mapName": "Melbourne A · 2019",
+          "season": "2018/19",
+          "drillDate": "2019.01.04",
+          "depth": "5.7 m",
+          "lat": -74.2156833,
+          "lon": 163.4984167,
+          "coordinates": "74°12.941′ S · 163°29.905′ E",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 624, 629 · Mt. Melbourne",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
+          },
+          "locationNote": "2018/19 남극활동보고서에 표시된 A 코어 위치입니다."
+        },
+        {
+          "id": "melbourne-2019-south",
+          "name": "Mt. Melbourne B · 남쪽 핸드오거",
+          "kind": "펀코어",
+          "mapName": "Melbourne B · 2019",
+          "season": "2018/19",
+          "drillDate": "2019.01.20",
+          "depth": "9.1 m (현장) · 8.7 m (KPDC 자료명)",
+          "lat": -74.4195833,
+          "lon": 164.7794833,
+          "coordinates": "74°25.175′ S · 164°46.769′ E",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 624, 629 · Mt. Melbourne",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
+          },
+          "locationSource": {
+            "label": "KPDC-00002320 · Mt. Melbourne",
+            "url": "https://kpdc.kopri.re.kr/search/e0cbff7a-a296-4828-8c7c-3f875b5dbc7b"
+          },
+          "description": "활동보고서와 KPDC에 같은 위치가 기록되어 있으며 길이 표기는 출처별로 유지했습니다."
+        },
+        {
+          "id": "melbourne-2025-west",
+          "name": "Mt. Melbourne West Pole 펀코어",
+          "kind": "펀코어",
+          "mapName": "West Pole · 2025/26",
+          "season": "2025/26",
+          "lat": -74.2315,
+          "lon": 164.5183833,
+          "coordinates": "74°13.890′ S · 164°31.103′ E",
+          "source": {
+            "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+          },
+          "locationNote": "보고서의 Mt. Melbourne camp (west pole) 채취 위치입니다."
+        },
+        {
+          "id": "melbourne-2025-south",
+          "name": "Mt. Melbourne South Mid-point 펀코어",
+          "kind": "펀코어",
+          "mapName": "South Mid-point · 2025/26",
+          "season": "2025/26",
+          "lat": -74.4194167,
+          "lon": 164.7785,
+          "coordinates": "74°25.165′ S · 164°46.710′ E",
+          "source": {
+            "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+          },
+          "locationNote": "2025/26 시즌 남쪽 중간 지점에서 별도로 채취했습니다."
         }
       ],
       "depthSource": {
@@ -1455,9 +1974,11 @@ window.atlasCatalog = {
           "season": "2023/24",
           "depth": "약 3 m",
           "source": {
-            "label": "현장기록",
-            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=291"
-          }
+            "label": "2023/24 남극활동보고서(아라온) · p. 290 · 핸드오거 채취",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=298"
+          },
+          "drillDate": "2024.01.19",
+          "locationNote": "한국 시추 사이트(CPSW) 부근에서 채취했습니다. 보고서에는 3 m 코어의 개별 좌표가 따로 기재되지 않았습니다."
         }
       ],
       "depthSource": {
@@ -1785,6 +2306,437 @@ window.atlasCatalog = {
         "label": "현장기록",
         "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
       }
+    },
+    {
+      "id": "browning-pass",
+      "name": "Browning Pass · 2025/26",
+      "mapName": "Browning Pass",
+      "code": "Browning Pass",
+      "region": "Northern Victoria Land",
+      "group": "victoria",
+      "class": "firn",
+      "season": "2025/26",
+      "lat": -74.681,
+      "lon": 163.6987,
+      "coordinates": "74°40.860′ S · 163°41.922′ E",
+      "coordinateSource": {
+        "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+      },
+      "summary": "2025/26 테라노바만 주변 조사에서 확보한 상부 펀코어입니다. 활동보고서에 채취 좌표가 실려 있습니다.",
+      "fieldDetails": [],
+      "sources": [
+        {
+          "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+        }
+      ],
+      "tags": [
+        "펀코어"
+      ],
+      "samples": [
+        {
+          "id": "browning-pass-core",
+          "name": "Browning Pass · 2025/26",
+          "kind": "펀코어",
+          "primary": true,
+          "season": "2025/26",
+          "source": {
+            "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+          }
+        },
+        {
+          "id": "browning-2019-auger",
+          "name": "Browning Pass 2019 · 핸드오거",
+          "kind": "펀코어",
+          "season": "2018/19",
+          "drillDate": "2019.01.19",
+          "depth": "3.26 m",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 624, 629, 631 · Browning Pass",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=647"
+          },
+          "locationNote": "당시 연구동 캠프는 74°35.3′ S · 164°11.2′ E입니다. 보고서는 펀코어의 개별 시추 좌표를 제시하지 않습니다."
+        }
+      ],
+      "fieldRecords": [
+        {
+          "id": "browning-pass-field",
+          "title": "2025/26 Browning Pass 상부 펀코어",
+          "source": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "보고서 지점 표기",
+              "Browning path"
+            ],
+            [
+              "채취 좌표",
+              "74°40.860′ S · 163°41.922′ E"
+            ],
+            [
+              "채취 내용",
+              "2025/26 시즌 현장에서 핸드오거로 상부 펀코어를 채취했습니다. 구체적인 길이는 보고서에 기재되지 않았습니다."
+            ]
+          ],
+          "sampleIds": [
+            "browning-pass-core"
+          ]
+        },
+        {
+          "id": "browning-pass-2019-hand-auger",
+          "title": "2018/19 Browning Pass 캠프와 핸드오거",
+          "source": "2018/19 남극활동보고서 · pp. 624, 629, 631 · Browning Pass",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=647",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "연구동 캠프",
+              "74°35.3′ S · 164°11.2′ E (p. 624)"
+            ],
+            [
+              "펀코어",
+              "2019년 1월 19일 핸드오거로 326 cm를 채취했습니다 (p. 631)."
+            ]
+          ],
+          "sampleIds": [
+            "browning-2019-auger"
+          ],
+          "archive": "https://repository.kopri.re.kr/handle/201206/12163"
+        }
+      ]
+    },
+    {
+      "id": "willows-nunatak",
+      "name": "Willows Nunatak",
+      "mapName": "Willows Nunatak",
+      "code": "Willows Nunatak",
+      "region": "Northern Victoria Land",
+      "group": "victoria",
+      "class": "firn",
+      "season": "2025/26",
+      "lat": -74.49195,
+      "lon": 165.2231167,
+      "coordinates": "74°29.517′ S · 165°13.387′ E",
+      "coordinateSource": {
+        "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+      },
+      "summary": "2025/26 테라노바만 주변 조사에서 확보한 상부 펀코어입니다. 활동보고서에 채취 좌표가 실려 있습니다.",
+      "fieldDetails": [],
+      "sources": [
+        {
+          "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+        }
+      ],
+      "tags": [
+        "펀코어"
+      ],
+      "samples": [
+        {
+          "id": "willows-nunatak-core",
+          "name": "Willows Nunatak",
+          "kind": "펀코어",
+          "primary": true,
+          "season": "2025/26",
+          "source": {
+            "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+          }
+        }
+      ],
+      "fieldRecords": [
+        {
+          "id": "willows-nunatak-field",
+          "title": "2025/26 Willows Nunatak 상부 펀코어",
+          "source": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "보고서 지점 표기",
+              "Willows nunatak"
+            ],
+            [
+              "채취 좌표",
+              "74°29.517′ S · 165°13.387′ E"
+            ],
+            [
+              "채취 내용",
+              "2025/26 시즌 현장에서 핸드오거로 상부 펀코어를 채취했습니다. 구체적인 길이는 보고서에 기재되지 않았습니다."
+            ]
+          ],
+          "sampleIds": [
+            "willows-nunatak-core"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-route-d2",
+      "name": "K-route D2",
+      "mapName": "K-route D2",
+      "code": "K-route D2",
+      "region": "Northern Victoria Land",
+      "group": "victoria",
+      "class": "firn",
+      "season": "2018/19",
+      "lat": -75.33855,
+      "lon": 155.5354167,
+      "coordinates": "75°20.313′ S · 155°32.125′ E",
+      "coordinateSource": {
+        "label": "2018/19 남극활동보고서 · pp. 562, 566–567 · K-루트 표 1",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=583"
+      },
+      "summary": "K-루트 남극 내륙 탐사 중 D2 지역에서 환경영향평가용으로 채취한 약 8 m의 코어입니다.",
+      "drillDates": "2018.11.18",
+      "fieldDetails": [],
+      "sources": [
+        {
+          "label": "2018/19 남극활동보고서 · pp. 562, 566–567 · K-루트 표 1",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=583"
+        }
+      ],
+      "tags": [
+        "펀코어"
+      ],
+      "samples": [
+        {
+          "id": "k-route-d2-core",
+          "name": "K-route D2",
+          "kind": "펀코어",
+          "primary": true,
+          "season": "2018/19",
+          "source": {
+            "label": "2018/19 남극활동보고서 · pp. 562, 566–567 · K-루트 표 1",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=583"
+          },
+          "depth": "약 8 m"
+        }
+      ],
+      "fieldRecords": [
+        {
+          "id": "k-route-d2-field",
+          "title": "2018/19 K-루트 D2 핸드오거",
+          "source": "2018/19 남극활동보고서 · pp. 562, 566–567 · K-루트 표 1",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=583",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "채취 좌표",
+              "75°20.313′ S · 155°32.125′ E"
+            ],
+            [
+              "표 1 시료",
+              "D2 firn core · 34번 · 표기 고도 1,914 m"
+            ],
+            [
+              "채취일과 깊이",
+              "2018년 11월 18일 · 약 8 m · 현장보고서 pp. 562, 566–567"
+            ]
+          ],
+          "sampleIds": [
+            "k-route-d2-core"
+          ],
+          "archive": "https://repository.kopri.re.kr/handle/201206/12163"
+        }
+      ],
+      "depth": "약 8",
+      "depthSource": {
+        "label": "2018/19 남극활동보고서 · pp. 562, 566–567 · K-루트 표 1",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=583"
+      },
+      "elevation": "1,914"
+    },
+    {
+      "id": "k-route-110km",
+      "name": "K-route 110 km 베이스캠프",
+      "mapName": "K-route 110 km",
+      "code": "K-route 110 km",
+      "region": "Northern Victoria Land",
+      "group": "victoria",
+      "class": "firn",
+      "season": "2025/26",
+      "lat": -74.9855611,
+      "lon": 161.82435,
+      "coordinates": "74°59′08.02″ S · 161°49′27.66″ E",
+      "coordinateSource": {
+        "label": "2025/26 남극활동보고서 · pp. 206, 208 · K-루트 110 km 베이스캠프",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=216"
+      },
+      "summary": "110 km 베이스캠프 환경조사에서 확보한 최대 6.6 m 핸드오거 코어입니다. 지도는 보고서에 공개된 캠프 위치를 표시합니다.",
+      "fieldDetails": [],
+      "sources": [
+        {
+          "label": "2025/26 남극활동보고서 · pp. 206, 208 · K-루트 110 km 베이스캠프",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=216"
+        }
+      ],
+      "tags": [
+        "펀코어"
+      ],
+      "samples": [
+        {
+          "id": "k-route-110km-core",
+          "name": "K-route 110 km 베이스캠프",
+          "kind": "펀코어",
+          "primary": true,
+          "season": "2025/26",
+          "source": {
+            "label": "2025/26 남극활동보고서 · pp. 206, 208 · K-루트 110 km 베이스캠프",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=216"
+          },
+          "depth": "최대 6.6 m"
+        }
+      ],
+      "fieldRecords": [
+        {
+          "id": "k-route-110km-field",
+          "title": "2025/26 K-루트 베이스캠프 핸드오거",
+          "source": "2025/26 남극활동보고서 · pp. 206, 208 · K-루트 110 km 베이스캠프",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=216",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "베이스캠프 좌표",
+              "74°59′08.02″ S · 161°49′27.66″ E"
+            ],
+            [
+              "채취 기록",
+              "베이스캠프 지점에서 핸드오거를 12회 운용해 최대 6.6 m 깊이의 코어 시료를 채취했습니다."
+            ]
+          ],
+          "sampleIds": [
+            "k-route-110km-core"
+          ]
+        }
+      ],
+      "depth": "최대 6.6",
+      "depthSource": {
+        "label": "2025/26 남극활동보고서 · pp. 206, 208 · K-루트 110 km 베이스캠프",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=216"
+      },
+      "coordinateNote": "보고서의 베이스캠프 대표 좌표입니다. 개별 코어 구멍의 측위값은 기재되지 않았습니다."
+    },
+    {
+      "id": "rittmann",
+      "name": "Mt. Rittmann 빙설 조사",
+      "mapName": "Mt. Rittmann",
+      "code": "Mt. Rittmann",
+      "region": "Northern Victoria Land",
+      "group": "victoria",
+      "class": "firn",
+      "season": "2016/17",
+      "lat": -73.4666667,
+      "lon": 165.6166667,
+      "coordinates": "73°28′ S · 165°37′ E",
+      "coordinateSource": {
+        "label": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
+      },
+      "summary": "2016년 12월 11일에 리트만 산에서 길이 6.24 m·5.42 m·2.58 m·1.92 m의 빙설 코어를 채취했습니다. 지도 핀은 보고서의 산 위치입니다.",
+      "drillDates": "2016.12.11",
+      "fieldDetails": [],
+      "sources": [
+        {
+          "label": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
+        }
+      ],
+      "tags": [
+        "빙설 코어"
+      ],
+      "samples": [
+        {
+          "id": "rittmann-core",
+          "name": "Mt. Rittmann 6.24 m",
+          "kind": "빙설 코어",
+          "primary": true,
+          "season": "2016/17",
+          "source": {
+            "label": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
+          },
+          "depth": "6.24 m"
+        },
+        {
+          "id": "rittmann-542",
+          "name": "Mt. Rittmann 5.42 m",
+          "kind": "빙설 코어",
+          "season": "2016/17",
+          "drillDate": "2016.12.11",
+          "depth": "5.42 m",
+          "source": {
+            "label": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
+          },
+          "locationNote": "리트만 산 조사 권역의 시료입니다. 개별 코어 좌표는 현장보고서에 기재되지 않았습니다."
+        },
+        {
+          "id": "rittmann-258",
+          "name": "Mt. Rittmann 2.58 m",
+          "kind": "빙설 코어",
+          "season": "2016/17",
+          "drillDate": "2016.12.11",
+          "depth": "2.58 m",
+          "source": {
+            "label": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
+          },
+          "locationNote": "리트만 산 조사 권역의 시료입니다. 개별 코어 좌표는 현장보고서에 기재되지 않았습니다."
+        },
+        {
+          "id": "rittmann-192",
+          "name": "Mt. Rittmann 1.92 m",
+          "kind": "빙설 코어",
+          "season": "2016/17",
+          "drillDate": "2016.12.11",
+          "depth": "1.92 m",
+          "source": {
+            "label": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
+          },
+          "locationNote": "리트만 산 조사 권역의 시료입니다. 개별 코어 좌표는 현장보고서에 기재되지 않았습니다."
+        }
+      ],
+      "fieldRecords": [
+        {
+          "id": "rittmann-field",
+          "title": "2016/17 Mt. Rittmann 빙설 코어",
+          "source": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "채취일",
+              "2016.12.11"
+            ],
+            [
+              "조사 권역",
+              "73°28′ S · 165°37′ E"
+            ],
+            [
+              "현장 시료",
+              "네 개 길이의 빙설 코어와 별도 표면 눈 시료를 확보했습니다."
+            ]
+          ],
+          "sampleIds": [
+            "rittmann-core",
+            "rittmann-542",
+            "rittmann-258",
+            "rittmann-192"
+          ]
+        }
+      ],
+      "depth": "6.24",
+      "depthSource": {
+        "label": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
+      },
+      "coordinateNote": "보고서에 개별 코어 좌표는 기재되지 않았습니다."
     }
   ],
   "landmarks": [
@@ -2760,6 +3712,75 @@ window.atlasCatalog = {
       "url": "https://kpdc.kopri.re.kr/search/2e73e784-d8ab-4d8b-b8fd-42c673d75e0f",
       "repository": "KPDC",
       "identifier": "KOPRI-KPDC-00002637"
+    },
+    {
+      "id": "gv7-traverse-results",
+      "site": "gv7",
+      "sampleIds": [
+        "gv7-traverse-td",
+        "gv7-traverse-10",
+        "gv7-traverse-9",
+        "gv7-traverse-gv7",
+        "gv7-traverse-8",
+        "gv7-traverse-7",
+        "gv7-traverse-6"
+      ],
+      "title": "GV7–Talos Dome 트래버스 비교 코어 자료",
+      "category": "이온·물안정동위원소",
+      "state": "results",
+      "scope": "2013/14 공동 트래버스 · 7개 코어",
+      "variables": "물안정동위원소 · 브로민 · 아이오딘 · 나트륨",
+      "repository": "The Cryosphere",
+      "identifier": "10.5194/tc-11-693-2017",
+      "url": "https://doi.org/10.5194/tc-11-693-2017"
+    },
+    {
+      "id": "hercules-snowpit-trace",
+      "site": "hercules",
+      "sampleIds": [
+        "hn-2015-snowpit"
+      ],
+      "state": "record",
+      "title": "Hercules Névé Snow Pit 미량원소",
+      "category": "미량원소",
+      "scope": "2015.12.16 · 2 m Snow Pit",
+      "variables": "미량원소",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00001848",
+      "url": "https://kpdc.kopri.re.kr/search/3c1dcab3-bf91-4556-9a39-e3ad535c27e5",
+      "note": "KPDC에서 원자료 이용 신청이 필요합니다."
+    },
+    {
+      "id": "tourmaline-auger4-isotopes",
+      "site": "tourmaline",
+      "sampleIds": [
+        "tourmaline-2018-auger-d"
+      ],
+      "state": "record",
+      "title": "Tourmaline Auger 4 물안정동위원소",
+      "category": "물안정동위원소",
+      "scope": "2019년 1월 · 약 8 m",
+      "variables": "δ¹⁸O · δD",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00002319",
+      "url": "https://kpdc.kopri.re.kr/search/969dc6ee-aa0a-4e89-aa74-706f0fa52310",
+      "note": "KPDC에서 원자료 이용 신청이 필요합니다."
+    },
+    {
+      "id": "melbourne-2019-south-isotopes",
+      "site": "melbourne",
+      "sampleIds": [
+        "melbourne-2019-south"
+      ],
+      "state": "record",
+      "title": "Mt. Melbourne B 물안정동위원소",
+      "category": "물안정동위원소",
+      "scope": "2019년 1월 · KPDC 자료명 8.7 m",
+      "variables": "δ¹⁸O · δD",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00002320",
+      "url": "https://kpdc.kopri.re.kr/search/e0cbff7a-a296-4828-8c7c-3f875b5dbc7b",
+      "note": "KPDC에서 원자료 이용 신청이 필요합니다."
     }
   ],
   "papers": [
@@ -3351,6 +4372,30 @@ window.atlasCatalog = {
       "doi": "10.1128/mra.01175-24",
       "publishedAt": "2025-02-27",
       "note": "저널 정정본에서 시료 수를 5개로 수정했습니다. 정정 DOI 10.1128/mra.00403-25"
+    },
+    {
+      "id": "gv7-traverse-halogen-2017",
+      "title": "Bromine, iodine and sodium in coastal East Antarctica: a first look at aerosol deposition and its relation to sea ice",
+      "authors": "Maffezzoli et al.",
+      "journal": "The Cryosphere",
+      "year": 2017,
+      "publishedAt": "2017-03-17",
+      "state": "published",
+      "sites": [
+        "gv7"
+      ],
+      "sampleIds": [
+        "gv7-traverse-td",
+        "gv7-traverse-10",
+        "gv7-traverse-9",
+        "gv7-traverse-gv7",
+        "gv7-traverse-8",
+        "gv7-traverse-7",
+        "gv7-traverse-6"
+      ],
+      "relation": "related",
+      "doi": "10.5194/tc-11-693-2017",
+      "url": "https://doi.org/10.5194/tc-11-693-2017"
     }
   ],
   "styles": {
