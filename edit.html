@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>KOPRI 빙하코어 아틀라스 · 공개 자료 편집</title>
+  <style>
+    :root { color-scheme: light; font-family: Inter, "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; color: #142a3c; background: #f3f7fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.55; }
+    a { color: #005e70; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 3px solid #008ba1; outline-offset: 2px; }
+    header { background: #fff; border-bottom: 1px solid #dce6ee; }
+    .shell { width: min(1110px, calc(100% - 32px)); margin-inline: auto; }
+    header .shell { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 58px; }
+    header a { text-decoration: none; font-weight: 720; }
+    main { padding: 28px 0 42px; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { line-height: 1.2; font-size: clamp(1.8rem, 5vw, 2.5rem); letter-spacing: -.045em; }
+    h2 { font-size: 1.1rem; }
+    .intro { margin: 9px 0 20px; color: #445e74; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(245px, 1fr); gap: 14px; align-items: start; }
+    .panel { border: 1px solid #dce6ee; border-radius: 13px; background: #fff; padding: 17px; }
+    .selectors, .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+    .selectors { padding-bottom: 15px; margin-bottom: 15px; border-bottom: 1px solid #dce6ee; }
+    .wide, fieldset { grid-column: 1 / -1; }
+    label { color: #26445b; font-weight: 670; font-size: .88rem; }
+    label span { display: block; margin-bottom: 3px; }
+    input:not([type="checkbox"]), textarea, select {
+      width: 100%; min-width: 0; color: #142a3c; background: #fff;
+      border: 1px solid #b9cbd9; border-radius: 7px; padding: 8px 9px;
+    }
+    textarea { min-height: 80px; resize: vertical; }
+    fieldset { min-width: 0; margin: 0; padding: 9px 10px; border: 1px solid #dce6ee; border-radius: 8px; }
+    legend { font-size: .88rem; font-weight: 700; }
+    .option-list { display: flex; flex-wrap: wrap; gap: 5px 14px; }
+    .option-list label { display: inline-flex; align-items: baseline; gap: 3px; overflow-wrap: anywhere; }
+    .record-row { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.5fr); gap: 6px; margin-bottom: 7px; align-items: start; }
+    .record-row textarea { min-height: 62px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 13px; }
+    .button { display: inline-flex; align-items: center; border: 1px solid #a6c0cc; color: #074d60; background: #fff; border-radius: 7px; padding: 7px 10px; font-weight: 680; font-size: .86rem; text-decoration: none; }
+    .button:hover { background: #edf8f8; }
+    .primary { background: #00576a; border-color: #00576a; color: white; }
+    .primary:hover { background: #034557; }
+    .button:disabled { opacity: .5; cursor: default; }
+    .help, .status, .preview { margin-top: 8px; color: #445e74; font-size: .85rem; overflow-wrap: anywhere; }
+    .status[data-error] { color: #923022; }
+    .changes { padding-left: 18px; margin-bottom: 12px; font-size: .86rem; }
+    .changes li { margin-bottom: 7px; overflow-wrap: anywhere; }
+    .changes details summary { cursor: pointer; }
+    .changes pre { white-space: pre-wrap; font: inherit; font-size: .81rem; color: #445e74; }
+    @media (max-width: 760px) { .layout { grid-template-columns: 1fr; } }
+    @media (max-width: 420px) { .selectors, .fields, .record-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header><div class="shell">
+    <a href="./">빙하코어 아틀라스</a>
+    <a href="https://github.com/maojao/kopri-ice-core-atlas-public">GitHub 저장소</a>
+  </div></header>
+  <main class="shell">
+    <h1>공개 자료 편집</h1>
+    <p class="intro">공개 근거를 확인한 자료를 입력하세요. 변경사항은 GitHub에서 검토하고 반영할 수 있습니다.</p>
+    <noscript><p class="status">편집 화면을 사용하려면 JavaScript를 활성화해 주세요.</p></noscript>
+    <div class="layout">
+      <section class="panel" aria-label="자료 입력">
+        <div class="selectors">
+          <label><span>지점</span><select id="editor-site"></select></label>
+          <label><span>자료 유형</span><select id="editor-kind">
+            <option value="site">지점 정보</option>
+            <option value="sample">시료</option>
+            <option value="dataset">분석자료</option>
+            <option value="paper">논문·초록</option>
+            <option value="fieldRecords">활동보고서·현장기록</option>
+            <option value="projectReports">과제보고서·기술자료</option>
+          </select></label>
+          <label id="record-picker" class="wide"><span>편집할 항목</span><select id="editor-record"></select></label>
+        </div>
+        <form id="editor-form">
+          <div id="editor-fields" class="fields"></div>
+          <div class="actions"><button type="submit" class="button primary">초안에 반영</button></div>
+          <p id="editor-status" class="status" role="status"></p>
+        </form>
+      </section>
+      <aside class="panel" aria-labelledby="draft-title">
+        <h2 id="draft-title">변경사항 미리보기</h2>
+        <p id="draft-empty" class="help">초안에 반영한 항목이 여기에 표시됩니다.</p>
+        <ul id="draft-changes" class="changes"></ul>
+        <div class="actions">
+          <button id="download-catalog" type="button" class="button primary" disabled>배포 파일 받기</button>
+          <button id="download-changes" type="button" class="button" disabled>변경 내역 받기</button>
+        </div>
+        <p id="export-status" class="status" role="status"></p>
+        <p class="help">배포 파일은 현재 아틀라스의 자료 목록을 담은 <code>catalog.js</code>입니다. 저장소 편집 권한이 있는 팀원이 GitHub에 올리고 변경 내역을 검토하면 공개 사이트에 반영됩니다.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/maojao/kopri-ice-core-atlas-public/upload/main" target="_blank" rel="noopener noreferrer">GitHub에서 반영</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script src="./catalog.js?v=20261208-records"></script>
+  <script src="./editor.js?v=20261208-records"></script>
+</body>
+</html>

@@ -61,6 +61,12 @@ window.atlasCatalog = {
               "동시 시료 채취",
               "GV7-A·B 등도 별도로 회수했으며, GV7 지점의 깊이 3 m 눈구덩이에서 5 cm 간격으로 시료를 채취했습니다."
             ]
+          ],
+          "id": "gv7-2013-14-drilling",
+          "sampleIds": [
+            "gv7-c",
+            "gv7-b",
+            "gv7-caiazzo-samples"
           ]
         }
       ],
@@ -81,7 +87,11 @@ window.atlasCatalog = {
               "27.65, 53.61, 64.78 m에서 Tl·Bi·Sb 농축지수가 함께 증가했습니다. 보고서는 이 피크들을 비해염 황산염과 대조해 화산 기원을 검토했습니다."
             ]
           ],
-          "previewId": "gv7-report-traces"
+          "previewId": "gv7-report-traces",
+          "id": "gv7-2019-traces",
+          "sampleIds": [
+            "gv7-c"
+          ]
         },
         {
           "title": "GV7-C 절삭·오염 제거와 상부 이온 분석",
@@ -103,9 +113,56 @@ window.atlasCatalog = {
               "상부 약 16 m의 Na⁺·비해염 황산염의 계절 패턴과 1991년 분화 신호를 이용해 당시 연대 모델을 검토했습니다."
             ]
           ],
-          "previewId": "gv7-report-ion-methods"
+          "previewId": "gv7-report-ion-methods",
+          "id": "gv7-2017-handling",
+          "sampleIds": [
+            "gv7-c"
+          ]
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "gv7-c",
+          "name": "GV7-C",
+          "primary": true,
+          "season": "2013/14",
+          "depth": "78 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "Nyamgerel et al. (2026) · §2.1",
+            "url": "https://doi.org/10.5194/esd-17-1799-2026"
+          }
+        },
+        {
+          "id": "gv7-b",
+          "name": "GV7(B)",
+          "kind": "비교 빙하코어",
+          "season": "2013/14",
+          "depth": "250 m",
+          "description": "GV7의 심부 비교 코어로, 출간 연구에서 상부 197 m의 연대를 수립했습니다.",
+          "source": {
+            "label": "Nardin et al. (2021)",
+            "url": "https://doi.org/10.5194/cp-17-2073-2021"
+          }
+        },
+        {
+          "id": "gv7-caiazzo-samples",
+          "name": "GV7 계절 적설 비교 시료",
+          "kind": "눈구덩이·펀코어",
+          "source": {
+            "label": "Caiazzo et al. (2017)",
+            "url": "https://doi.org/10.1016/j.chemosphere.2017.02.115"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=541"
+      },
+      "chronologySource": {
+        "label": "Nyamgerel et al.",
+        "url": "https://doi.org/10.5194/esd-17-1799-2026"
+      }
     },
     {
       "id": "hercules",
@@ -173,6 +230,10 @@ window.atlasCatalog = {
               "보조 조사",
               "시추공 약 5 km 반경을 GPR로 조사하고, 2 m 눈구덩이 시료와 약 5 m 펀코어 두 개를 채취했습니다. 시추 지점에는 AWS를 설치했습니다."
             ]
+          ],
+          "id": "hercules-2015-16-drilling",
+          "sampleIds": [
+            "hn-2015"
           ]
         }
       ],
@@ -197,9 +258,46 @@ window.atlasCatalog = {
               "보고서에는 밀도만 이용한 초기 계산과 동위원소 연층계수를 대조한 계산이 함께 나옵니다. 코어 하단의 추정 연령은 각각 약 126년과 260년으로, 결과를 인용할 때 계산 조건을 확인해야 합니다."
             ]
           ],
-          "previewId": "hercules-report-density"
+          "previewId": "hercules-report-density",
+          "id": "hercules-2019-density-and-dating",
+          "sampleIds": [
+            "hn-2015"
+          ]
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "hn-2015",
+          "name": "Hercules Névé 2015/16",
+          "primary": true,
+          "season": "2015/16",
+          "depth": "≈80 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "KPDC-00003212 · 등록 좌표",
+            "url": "https://kpdc.kopri.re.kr/search/e1b36e9e-98e7-4fd5-9351-f8398c0b11fe"
+          }
+        },
+        {
+          "id": "hn-1994",
+          "name": "Hercules Névé 이탈리아 코어",
+          "kind": "비교 펀코어",
+          "season": "1994/95",
+          "depth": "42.2 m",
+          "source": {
+            "label": "Stenni et al. (1999)",
+            "url": "https://doi.org/10.3189/172756499781821175"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=546"
+      },
+      "chronologySource": {
+        "label": "Kim et al.",
+        "url": "https://doi.org/10.5194/tc-19-5655-2025"
+      }
     },
     {
       "id": "styx",
@@ -275,6 +373,10 @@ window.atlasCatalog = {
               "시추 중 조치",
               "104 m 부근에서 끼인 드릴을 에탄올로 회수한 뒤 시추를 재개했습니다."
             ]
+          ],
+          "id": "styx-2014-15-drilling",
+          "sampleIds": [
+            "styx-m"
           ]
         },
         {
@@ -287,7 +389,8 @@ window.atlasCatalog = {
               "기상 관측",
               "Styx에 AWS를 설치하고 온도·풍향·습도·복사 센서와 이리듐 통신을 연결했습니다."
             ]
-          ]
+          ],
+          "id": "styx-2015-16-aws"
         },
         {
           "title": "2016/17 시추공 온도 측정",
@@ -303,6 +406,12 @@ window.atlasCatalog = {
               "후속 시료 및 장비",
               "기존 시추공 50 m 이내에서 별도 펀코어 10.36 m와 3.70 m를 채취하고 AWS를 정비해 저장 자료를 회수했습니다."
             ]
+          ],
+          "id": "styx-2016-17-temperature",
+          "sampleIds": [
+            "styx-m",
+            "styx-2016-long",
+            "styx-2016-short"
           ]
         },
         {
@@ -315,6 +424,10 @@ window.atlasCatalog = {
               "후속 시료",
               "Styx의 73°51.078′ S · 163°41.143′ E에서 상부 펀코어를 따로 채취했습니다. 분석자료에 2025/26 시즌 등록 정보가 연결돼 있습니다."
             ]
+          ],
+          "id": "styx-2025-26-firn",
+          "sampleIds": [
+            "styx-2025-firn"
           ]
         }
       ],
@@ -335,7 +448,11 @@ window.atlasCatalog = {
               "열린 공극과 닫힌 공극의 CH₄로 계산한 기체연령을 대조했습니다. 보고서는 일부 시료에 보관 중 현대 공기가 섞였을 가능성을 제시합니다."
             ]
           ],
-          "previewId": "styx-report-trace-gas"
+          "previewId": "styx-report-trace-gas",
+          "id": "styx-2020-gas-trapping",
+          "sampleIds": [
+            "styx-firn-air"
+          ]
         },
         {
           "title": "Styx-M·B 시료 배분과 연속흐름 분석",
@@ -357,7 +474,12 @@ window.atlasCatalog = {
               "9.0–100.4 m의 용융액 전기전도도와 입자 수를 측정했습니다. 용융 및 분석 장치에서의 혼합을 고려한 깊이 해상도는 약 0.7 cm였습니다."
             ]
           ],
-          "previewId": "styx-report-cfa"
+          "previewId": "styx-report-cfa",
+          "id": "styx-2019-preparation",
+          "sampleIds": [
+            "styx-m",
+            "styx-b"
+          ]
         },
         {
           "title": "Styx 펀공기 수송 모델",
@@ -375,7 +497,11 @@ window.atlasCatalog = {
               "공기의 확산이 제한되는 깊이와 이후의 기체 포집을 고려했습니다. 보고서에는 관측점과 모델 곡선을 나란히 제시합니다."
             ]
           ],
-          "previewId": "styx-report-firn-model"
+          "previewId": "styx-report-firn-model",
+          "id": "styx-2017-gas-model",
+          "sampleIds": [
+            "styx-firn-air"
+          ]
         },
         {
           "title": "Styx 펀공기 채집·시추공 온도 원표",
@@ -393,11 +519,116 @@ window.atlasCatalog = {
               "시추공 1–70 m의 18개 깊이에서 온도를 측정했습니다. 이 보고서의 가장 낮은 관측값은 5–6 m의 −31.2 °C입니다."
             ]
           ],
-          "previewId": "styx-report-firn-observations"
+          "previewId": "styx-report-firn-observations",
+          "id": "styx-2016-firn-air",
+          "sampleIds": [
+            "styx-firn-air",
+            "styx-m"
+          ]
         }
       ],
       "ageLabel": "연대 (상부 98.5 m)",
-      "ageNote": "Ro et al. (2025)의 연층 연대는 1259–2014 CE입니다. 출판사 Table S3의 연간 적설량은 1259–2013 CE의 755개 연도를 수록합니다."
+      "ageNote": "Ro et al. (2025)의 연층 연대는 1259–2014 CE입니다. 출판사 Table S3의 연간 적설량은 1259–2013 CE의 755개 연도를 수록합니다.",
+      "samples": [
+        {
+          "id": "styx-m",
+          "name": "Styx-M",
+          "primary": true,
+          "season": "2014/15",
+          "depth": "210.5 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "Ro et al. (2025) · §2.1 및 §3.1",
+            "url": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/establishing-a-wellconstrained-chronology-of-an-ice-core-from-the-styx-glacier-northern-victoria-land-east-antarctica-to-reconstruct-longterm-snow-accumulation-variability/3503DB6F62336C32DBDDE9FEEA865EBC"
+          }
+        },
+        {
+          "id": "styx-b",
+          "name": "Styx-B",
+          "kind": "펀코어",
+          "season": "2014/15",
+          "depth": "8.84 m",
+          "description": "연층 연구와 Styx-A/B 해염·methanesulfonate 비교에 사용한 펀코어입니다.",
+          "source": {
+            "label": "Nyamgerel et al. (2020)",
+            "url": "https://doi.org/10.1017/jog.2020.53"
+          }
+        },
+        {
+          "id": "styx-a",
+          "name": "Styx-A",
+          "kind": "펀코어",
+          "depth": "11.29 m",
+          "description": "해염·methanesulfonate 비교 연구에서는 이 코어의 상부 9.29 m를 사용했습니다.",
+          "source": {
+            "label": "Ro et al. (2022) · §2.1",
+            "url": "https://doi.org/10.3389/feart.2022.896470"
+          }
+        },
+        {
+          "id": "styx-firn-air",
+          "name": "Styx 펀공기",
+          "kind": "펀공기·공극 연구",
+          "season": "2014/15",
+          "depth": "0–64.76 m 관측",
+          "description": "펀공기 농도와 기체수송 자료를 모았습니다.",
+          "source": {
+            "label": "Jang et al. (2019)",
+            "url": "https://doi.org/10.5194/tc-13-2407-2019"
+          }
+        },
+        {
+          "id": "styx-snowpit",
+          "name": "Styx 눈구덩이",
+          "kind": "눈 시료",
+          "source": {
+            "label": "Nyamgerel et al. (2021)",
+            "url": "https://doi.org/10.1175/EI-D-20-0018.1"
+          }
+        },
+        {
+          "id": "styx-2016-long",
+          "name": "Styx 2016 추가 펀코어 (10.36 m)",
+          "kind": "펀코어",
+          "season": "2016/17",
+          "depth": "10.36 m",
+          "source": {
+            "label": "현장기록",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=784"
+          }
+        },
+        {
+          "id": "styx-2016-short",
+          "name": "Styx 2016 추가 펀코어 (3.70 m)",
+          "kind": "펀코어",
+          "season": "2016/17",
+          "depth": "3.70 m",
+          "source": {
+            "label": "현장기록",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=784"
+          }
+        },
+        {
+          "id": "styx-2025-firn",
+          "name": "Styx 2025/26 추가 펀코어",
+          "kind": "펀코어",
+          "season": "2025/26",
+          "depth": "8.1 m",
+          "coordinates": "73°51.078′ S · 163°41.143′ E",
+          "source": {
+            "label": "KPDC 등록 정보",
+            "url": "https://kpdc.kopri.re.kr/search/bba8b5df-aaba-45ff-b9cf-9596c0833a6a"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://repository.kopri.re.kr/handle/201206/7358"
+      },
+      "chronologySource": {
+        "label": "Ro et al.",
+        "url": "https://doi.org/10.1017/jog.2025.10074"
+      }
     },
     {
       "id": "tourmaline",
@@ -455,6 +686,10 @@ window.atlasCatalog = {
               "보조 관측",
               "2018.12.20에 2.45 m 눈구덩이 시료를 채취했습니다. 별도 펀코어와 기상·수증기 안정동위원소·에어로졸 자료를 확보하고 2019.01.26에 시추공 온도를 측정했습니다."
             ]
+          ],
+          "id": "tourmaline-2018-19-drilling",
+          "sampleIds": [
+            "tourmaline-2018"
           ]
         },
         {
@@ -467,6 +702,10 @@ window.atlasCatalog = {
               "후속 시료",
               "2025/26 시즌에 74°09.750′ S · 163°23.502′ E에서 별도 상부 펀코어를 채취했습니다."
             ]
+          ],
+          "id": "tourmaline-2025-26-firn",
+          "sampleIds": [
+            "tourmaline-2025"
           ]
         }
       ],
@@ -491,7 +730,11 @@ window.atlasCatalog = {
               "Herron–Langway 펀 압축 모델에서 코어 하단 연령을 약 0.38 ka로 추정했습니다. 보고서의 밀도 기반 추정값입니다."
             ]
           ],
-          "previewId": "tourmaline-report-drilling"
+          "previewId": "tourmaline-report-drilling",
+          "id": "tourmaline-2019-density",
+          "sampleIds": [
+            "tourmaline-2018"
+          ]
         },
         {
           "title": "Tourmaline Plateau 캠프 기상·눈·수증기 관측",
@@ -509,9 +752,39 @@ window.atlasCatalog = {
               "주 시추공 주변 3개 지점에서 약 8.5 m급 펀코어와 주상 눈시료를 채취했습니다. 기상과 함께 CRDS 수증기 안정동위원소, 저온 포집 시료 및 강수 시료를 확보했습니다."
             ]
           ],
-          "previewId": "tourmaline-report-weather"
+          "previewId": "tourmaline-report-weather",
+          "id": "tourmaline-2019-weather"
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "tourmaline-2018",
+          "name": "Tourmaline 2018/19",
+          "primary": true,
+          "season": "2018/19",
+          "depth": "62.58 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "KPDC-00001846 · 주요 이온 및 등록 좌표",
+            "url": "https://kpdc.kopri.re.kr/search/62eb48e5-1e0c-4262-953c-15ceedaaa564"
+          }
+        },
+        {
+          "id": "tourmaline-2025",
+          "name": "Tourmaline 2025/26 추가 펀코어",
+          "kind": "펀코어",
+          "season": "2025/26",
+          "coordinates": "74°09.750′ S · 163°23.502′ E",
+          "source": {
+            "label": "현장기록",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=636"
+      }
     },
     {
       "id": "melbourne",
@@ -569,9 +842,43 @@ window.atlasCatalog = {
               "현장 관찰",
               "약 39, 69, 70 m에서 테프라로 해석한 입자층을 보고했습니다. 인근에서 2.35 m 눈구덩이 시료를 채취하고 눈 밀도를 측정했습니다."
             ]
+          ],
+          "id": "melbourne-saddle-2025-26-drilling",
+          "sampleIds": [
+            "melbourne-saddle-2025",
+            "melbourne-saddle-snowpit"
           ]
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "melbourne-saddle-2025",
+          "name": "Saddle 2025/26",
+          "primary": true,
+          "season": "2025/26",
+          "depth": "80.7 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "KPDC-00003214 · Saddle 시추일지",
+            "url": "https://kpdc.kopri.re.kr/search/c3bdddb9-2ced-42a8-93de-3f39bdb5e36f"
+          }
+        },
+        {
+          "id": "melbourne-saddle-snowpit",
+          "name": "Saddle 눈구덩이",
+          "kind": "눈 시료",
+          "season": "2025/26",
+          "depth": "2.35 m",
+          "source": {
+            "label": "현장기록",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=288"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=288"
+      }
     },
     {
       "id": "larsen",
@@ -626,6 +933,10 @@ window.atlasCatalog = {
               "시추 위치",
               "74°55′48.50″ S · 161°34′10.00″ E. 보고서와 Jang et al. (2017)이 같은 TF 시추 지점을 기록합니다."
             ]
+          ],
+          "id": "larsen-2015-16-tf",
+          "sampleIds": [
+            "larsen-tf-core"
           ]
         },
         {
@@ -642,6 +953,11 @@ window.atlasCatalog = {
               "횡단 채취",
               "약 900 m 구간에서 20–30 m 간격으로 약 2 m 길이의 코어를 채취했습니다. 2016년 TF 코어와 별도의 시료입니다."
             ]
+          ],
+          "id": "larsen-2018-19-survey",
+          "sampleIds": [
+            "larsen-23",
+            "larsen-transect"
           ]
         }
       ],
@@ -666,7 +982,12 @@ window.atlasCatalog = {
               "Tarn Flat TF와 2018/19 후속 조사 코어 #23을 구분합니다. 후속 조사 기체·동위원소 관측 수치는 PANGAEA의 Larsen 자료 모음에서도 확인할 수 있습니다."
             ]
           ],
-          "previewId": "larsen-report-gas-preservation"
+          "previewId": "larsen-report-gas-preservation",
+          "id": "larsen-2026-gas-and-gpr",
+          "sampleIds": [
+            "larsen-23",
+            "larsen-transect"
+          ]
         },
         {
           "title": "Larsen TF·#23의 ⁸¹Kr 연령 비교",
@@ -684,9 +1005,53 @@ window.atlasCatalog = {
               "현대 공기 혼입을 평가하기 위해 ⁸⁵Kr도 함께 분석했으며 두 시료에서 검출 한계 미만이었습니다."
             ]
           ],
-          "previewId": "larsen-report-krypton"
+          "previewId": "larsen-report-krypton",
+          "id": "larsen-2023-krypton",
+          "sampleIds": [
+            "larsen-tf-core",
+            "larsen-23"
+          ]
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "larsen-tf-core",
+          "name": "Tarn Flat TF",
+          "primary": true,
+          "season": "2015/16",
+          "depth": "11.925 m",
+          "kind": "블루아이스 코어",
+          "source": {
+            "label": "Jang et al. (2017) · Table 1, TF",
+            "url": "https://www.jgsk.or.kr/_common/do.php?a=full&aidx=11488&b=&bidx=866"
+          }
+        },
+        {
+          "id": "larsen-23",
+          "name": "Larsen #23",
+          "kind": "블루아이스 코어",
+          "season": "2018/19",
+          "source": {
+            "label": "Lee et al. (2022)",
+            "url": "https://doi.org/10.5194/tc-16-2301-2022"
+          }
+        },
+        {
+          "id": "larsen-transect",
+          "name": "Larsen 횡단 시료",
+          "kind": "블루아이스 횡단 채취",
+          "season": "2018/19",
+          "depth": "1.95 m 분석 깊이",
+          "source": {
+            "label": "PANGAEA 946202",
+            "url": "https://doi.pangaea.de/10.1594/PANGAEA.946202"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=546"
+      }
     },
     {
       "id": "elephant",
@@ -736,7 +1101,8 @@ window.atlasCatalog = {
               "지역 관측",
               "Elephant Moraine 청빙 조사 지역에 자동기상관측장치(AWS)를 설치했습니다."
             ]
-          ]
+          ],
+          "id": "elephant-2015-16-weather"
         },
         {
           "title": "2016/17 Elephant Moraine 청빙 시추",
@@ -756,6 +1122,11 @@ window.atlasCatalog = {
               "별도 시료",
               "EM-B는 11월 26–28일에 10.155 m를, EM-K는 12월 14일에 5.45 m를 회수했습니다."
             ]
+          ],
+          "id": "elephant-2016-17-drilling",
+          "sampleIds": [
+            "em-c",
+            "em-d"
           ]
         }
       ],
@@ -776,9 +1147,61 @@ window.atlasCatalog = {
               "블루아이스 기체 조성의 변질 여부를 평가하기 위해 같은 코어의 두 기체 프로파일을 대조했습니다."
             ]
           ],
-          "previewId": "elephant-report-em-b"
+          "previewId": "elephant-report-em-b",
+          "id": "elephant-2026-em-b-gases",
+          "sampleIds": [
+            "em-b"
+          ]
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "em-d",
+          "name": "EM-D · Texas Bowl",
+          "primary": true,
+          "season": "2016/17",
+          "depth": "10.14 m",
+          "kind": "블루아이스 코어",
+          "source": {
+            "label": "Lee et al. (2022) · §2.4, EM-D",
+            "url": "https://tc.copernicus.org/articles/16/2301/2022/#section2"
+          }
+        },
+        {
+          "id": "em-b",
+          "name": "EM-B · Meteorite City",
+          "kind": "블루아이스 코어",
+          "season": "2016/17",
+          "source": {
+            "label": "Lee et al. (2025) · §2.1",
+            "url": "https://doi.org/10.5194/tc-19-3295-2025"
+          }
+        },
+        {
+          "id": "em-c",
+          "name": "EM-C · Meteorite City",
+          "kind": "블루아이스 코어",
+          "season": "2016/17",
+          "source": {
+            "label": "Lee et al. (2025) · §2.1",
+            "url": "https://doi.org/10.5194/tc-19-3295-2025"
+          }
+        },
+        {
+          "id": "em-k",
+          "name": "EM-K · Main Icefield",
+          "kind": "블루아이스 코어",
+          "season": "2016/17",
+          "source": {
+            "label": "Lee et al. (2025) · §2.1",
+            "url": "https://doi.org/10.5194/tc-19-3295-2025"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=775"
+      }
     },
     {
       "id": "vk22",
@@ -842,6 +1265,10 @@ window.atlasCatalog = {
               "운송 기록",
               "운송 중 융해로 손상된 9.94–17.96 m 구간은 논문 분석에서 제외됐습니다."
             ]
+          ],
+          "id": "vk22-2021-22-drilling",
+          "sampleIds": [
+            "vostok-vk22"
           ]
         }
       ],
@@ -861,10 +1288,32 @@ window.atlasCatalog = {
               "시료 관리",
               "천부 시료의 국내 운송과 심부 시료의 현장 보관을 각각 기록합니다. VK22 펀코어의 시추·처리 세부사항은 현장기록에 연결된 공개 논문에서도 확인할 수 있습니다."
             ]
+          ],
+          "id": "vostok-2024-logistics",
+          "sampleIds": [
+            "vostok-vk22"
           ]
         }
       ],
-      "ageNote": "Ro et al. (2025)은 VK22의 17.96–30.18 m 구간에서 화산층을 다른 코어와 대조해 약 1256–1617 CE의 연대를 추정했습니다."
+      "ageNote": "Ro et al. (2025)은 VK22의 17.96–30.18 m 구간에서 화산층을 다른 코어와 대조해 약 1256–1617 CE의 연대를 추정했습니다.",
+      "samples": [
+        {
+          "id": "vostok-vk22",
+          "name": "VK22",
+          "primary": true,
+          "season": "2021/22",
+          "depth": "30.18 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "Ro et al. (2025) · Methods 및 화산재 조성",
+            "url": "https://doi.org/10.1038/s43247-025-02797-x"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://doi.org/10.1038/s43247-025-02797-x"
+      }
     },
     {
       "id": "cpsw",
@@ -938,6 +1387,12 @@ window.atlasCatalog = {
               "별도 표층 시료",
               "1월 19일 한국 시추 지점 부근에서 약 1 m 눈구덩이 시료와 약 3 m 핸드오거 펀코어를 채취했습니다."
             ]
+          ],
+          "id": "cpsw-2023-24-drilling",
+          "sampleIds": [
+            "cpsw-2024",
+            "cpsw-snowpit",
+            "cpsw-firn-3m"
           ]
         }
       ],
@@ -962,9 +1417,53 @@ window.atlasCatalog = {
               "공개 보고서의 요약은 이 분석에서 구속한 기체연령을 약 1950–2010년으로 제시합니다. 깊이별 얼음연대에는 별도 근거가 필요합니다."
             ]
           ],
-          "previewId": "cpsw-report-gas-age"
+          "previewId": "cpsw-report-gas-age",
+          "id": "cpsw-2026-gas-age",
+          "sampleIds": [
+            "cpsw-2024"
+          ]
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "cpsw-2024",
+          "name": "CPSW 2024",
+          "primary": true,
+          "season": "2023/24",
+          "depth": "≈150 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "KPDC-00002636 · CPSW 시추일지",
+            "url": "https://kpdc.kopri.re.kr/search/757393ab-ee79-4452-9191-b9e4a003e1a2"
+          }
+        },
+        {
+          "id": "cpsw-snowpit",
+          "name": "CPSW 눈구덩이",
+          "kind": "눈 시료",
+          "season": "2023/24",
+          "depth": "약 1 m",
+          "source": {
+            "label": "KPDC-00002637",
+            "url": "https://kpdc.kopri.re.kr/search/2e73e784-d8ab-4d8b-b8fd-42c673d75e0f"
+          }
+        },
+        {
+          "id": "cpsw-firn-3m",
+          "name": "CPSW 핸드오거 펀코어",
+          "kind": "펀코어",
+          "season": "2023/24",
+          "depth": "약 3 m",
+          "source": {
+            "label": "현장기록",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=291"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=291"
+      }
     },
     {
       "id": "moore",
@@ -1025,6 +1524,10 @@ window.atlasCatalog = {
               "자동기상관측장치",
               "높이 약 11.5 m의 AWS를 세웠고, 그 남동쪽 약 230 m에서 코어를 시추했습니다. 기상 여건으로 GPR은 수행하지 못했습니다."
             ]
+          ],
+          "id": "moore-2015-16-drilling",
+          "sampleIds": [
+            "moore-2016"
           ]
         }
       ],
@@ -1045,7 +1548,8 @@ window.atlasCatalog = {
               "30초마다 측정하며 10분 및 일평균을 저장하도록 설정했습니다. 위성 전송이 이뤄지지 않아 이 보고서에는 신규 관측 시계열의 분석 결과가 없습니다."
             ]
           ],
-          "previewId": "moore-report-aws"
+          "previewId": "moore-report-aws",
+          "id": "moore-2017-weather-tower"
         },
         {
           "title": "Moore Dome 초기 AWS의 운영 이력",
@@ -1062,9 +1566,43 @@ window.atlasCatalog = {
               "2016 관측망 보강",
               "새 기상 타워를 설치한 뒤 현장 저장 자료 회수와 적설에 따른 장비 정비가 필요한 것으로 보고했습니다."
             ]
-          ]
+          ],
+          "id": "moore-2016-aws-history"
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "moore-2016",
+          "name": "Moore Dome 2016",
+          "primary": true,
+          "season": "2015/16",
+          "depth": "10.11 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "KPDC-00002318 · Moore Dome 적설 코어",
+            "url": "https://kpdc.kopri.re.kr/search/672eacb5-1402-46ad-b83c-a633e9e1c947"
+          }
+        },
+        {
+          "id": "moore-2012-snowpit",
+          "name": "Moore Dome 2012 눈구덩이",
+          "kind": "눈 시료",
+          "season": "2011/12",
+          "depth": "2.5 m",
+          "source": {
+            "label": "Hong et al. (2023)",
+            "url": "https://doi.org/10.24425/ppr.2023.145440"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=738"
+      },
+      "chronologySource": {
+        "label": "Shin et al.",
+        "url": "https://doi.org/10.1080/00288306.2025.2510383"
+      }
     },
     {
       "id": "cpne",
@@ -1126,6 +1664,10 @@ window.atlasCatalog = {
               "보고서 제목과 본문",
               "제7절 제목에는 Martin Peninsula가 쓰였습니다. 본문 §6에는 시추 지점이 Canisteo Peninsula SW·NE로 명시됩니다."
             ]
+          ],
+          "id": "cpne-2023-24-drilling",
+          "sampleIds": [
+            "cpne-2024"
           ]
         }
       ],
@@ -1145,9 +1687,31 @@ window.atlasCatalog = {
               "시추 기간과 보급",
               "아라온으로 장비와 인력을 수송했으며 미국 시추팀은 실제 시추 작업 6일 만에 목표 깊이 150 m에 도달했습니다."
             ]
+          ],
+          "id": "cpne-2024-us-drilling",
+          "sampleIds": [
+            "cpne-2024"
           ]
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "cpne-2024",
+          "name": "CPNE 2024",
+          "primary": true,
+          "season": "2023/24",
+          "depth": "150 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "2023/2024 남극활동 보고서(아라온) · 제2장 제7절 p. 286",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=294"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=291"
+      }
     },
     {
       "id": "melbourne-peak",
@@ -1196,9 +1760,31 @@ window.atlasCatalog = {
               "채취와 운송",
               "북빅토리아랜드 상부 펀코어 조사팀이 헬기로 접근해 Dolphin형 핸드오거를 사용했습니다. 코어는 현장에서 절단·포장해 장보고기지로 옮겨 냉동 보관했습니다."
             ]
+          ],
+          "id": "melbourne-peak-2025-26-firn",
+          "sampleIds": [
+            "melbourne-peak-2025"
           ]
         }
-      ]
+      ],
+      "samples": [
+        {
+          "id": "melbourne-peak-2025",
+          "name": "Peak 2025/26",
+          "primary": true,
+          "season": "2025/26",
+          "depth": "6.4 m",
+          "kind": "적설·빙하코어",
+          "source": {
+            "label": "KPDC-00003244 · Mt. Melbourne Peak 적설 코어",
+            "url": "https://kpdc.kopri.re.kr/search/821ef164-ca18-4c95-8d74-64840bae5d50"
+          }
+        }
+      ],
+      "depthSource": {
+        "label": "현장기록",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+      }
     }
   ],
   "landmarks": [
@@ -1258,7 +1844,10 @@ window.atlasCatalog = {
           "label": "KPDC 등록 정보 · 파일 이용 신청"
         }
       ],
-      "note": "논문은 1782–2013 CE의 연평균을 사용했습니다. KPDC 표시 기준으로 파일은 이용 신청 대상입니다."
+      "note": "논문은 1782–2013 CE의 연평균을 사용했습니다. KPDC 표시 기준으로 파일은 이용 신청 대상입니다.",
+      "sampleIds": [
+        "gv7-c"
+      ]
     },
     {
       "id": "gv7-ions",
@@ -1271,7 +1860,10 @@ window.atlasCatalog = {
       "url": "https://kpdc.kopri.re.kr/search/60cf1393-5a1c-452f-9668-2627b4afd363",
       "repository": "KPDC",
       "identifier": "KOPRI-KPDC-00000663",
-      "note": "KPDC 등록 자료의 분석 범위입니다."
+      "note": "KPDC 등록 자료의 분석 범위입니다.",
+      "sampleIds": [
+        "gv7-c"
+      ]
     },
     {
       "id": "gv7-ecm",
@@ -1283,7 +1875,10 @@ window.atlasCatalog = {
       "variables": "전기 전도도 · 화산층",
       "url": "https://doi.org/10.14770/jgsk.2017.53.4.521",
       "repository": "지질학회지",
-      "identifier": "10.14770/jgsk.2017.53.4.521"
+      "identifier": "10.14770/jgsk.2017.53.4.521",
+      "sampleIds": [
+        "gv7-c"
+      ]
     },
     {
       "id": "gv7-triple-oxygen",
@@ -1315,7 +1910,10 @@ window.atlasCatalog = {
           "label": "KPDC 등록 정보 · 파일 이용 신청"
         }
       ],
-      "note": "KPDC 등록은 약 80 m 코어를 대상으로 합니다. KPDC 표시 기준으로 파일은 이용 신청 대상입니다."
+      "note": "KPDC 등록은 약 80 m 코어를 대상으로 합니다. KPDC 표시 기준으로 파일은 이용 신청 대상입니다.",
+      "sampleIds": [
+        "hn-2015"
+      ]
     },
     {
       "id": "hercules-ions",
@@ -1327,7 +1925,10 @@ window.atlasCatalog = {
       "variables": "주요 이온",
       "url": "https://kpdc.kopri.re.kr/search/e1b36e9e-98e7-4fd5-9351-f8398c0b11fe",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00003212"
+      "identifier": "KOPRI-KPDC-00003212",
+      "sampleIds": [
+        "hn-2015"
+      ]
     },
     {
       "id": "styx-isotopes",
@@ -1346,6 +1947,9 @@ window.atlasCatalog = {
           "url": "https://kpdc.kopri.re.kr/search/5f7d9b0a-48b1-4827-9ac7-4c150a9610c9",
           "label": "KPDC 등록 정보 · 파일 이용 신청"
         }
+      ],
+      "sampleIds": [
+        "styx-m"
       ]
     },
     {
@@ -1359,7 +1963,10 @@ window.atlasCatalog = {
       "url": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/establishing-a-wellconstrained-chronology-of-an-ice-core-from-the-styx-glacier-northern-victoria-land-east-antarctica-to-reconstruct-longterm-snow-accumulation-variability/3503DB6F62336C32DBDDE9FEEA865EBC#supplementary-materials",
       "repository": "Journal of Glaciology",
       "identifier": "Ro et al. (2025) · Table S1",
-      "note": "출판사 표의 3,539개 깊이 구간을 사이트에서 볼 수 있습니다."
+      "note": "출판사 표의 3,539개 깊이 구간을 사이트에서 볼 수 있습니다.",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-age",
@@ -1372,7 +1979,10 @@ window.atlasCatalog = {
       "url": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/establishing-a-wellconstrained-chronology-of-an-ice-core-from-the-styx-glacier-northern-victoria-land-east-antarctica-to-reconstruct-longterm-snow-accumulation-variability/3503DB6F62336C32DBDDE9FEEA865EBC#supplementary-materials",
       "repository": "Journal of Glaciology",
       "identifier": "Ro et al. (2025) · Table S3",
-      "note": "원본 Table S3에 수록된 연간 적설량 755개 값을 사이트에서 볼 수 있습니다."
+      "note": "원본 Table S3에 수록된 연간 적설량 755개 값을 사이트에서 볼 수 있습니다.",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-thermometry",
@@ -1384,7 +1994,10 @@ window.atlasCatalog = {
       "variables": "시추공 온도 · 지표 기온",
       "url": "https://doi.org/10.1029/2018GL078770",
       "repository": "Geophysical Research Letters",
-      "identifier": "10.1029/2018GL078770"
+      "identifier": "10.1029/2018GL078770",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-crystal-fabric",
@@ -1396,7 +2009,10 @@ window.atlasCatalog = {
       "variables": "얼음 결정 크기와 구조",
       "url": "https://doi.org/10.3390/min10100892",
       "repository": "Minerals",
-      "identifier": "10.3390/min10100892"
+      "identifier": "10.3390/min10100892",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-firn-gas-density",
@@ -1408,7 +2024,10 @@ window.atlasCatalog = {
       "variables": "적설 공기 · 밀도 층상 구조",
       "url": "https://doi.org/10.5194/tc-13-2407-2019",
       "repository": "The Cryosphere",
-      "identifier": "10.5194/tc-13-2407-2019"
+      "identifier": "10.5194/tc-13-2407-2019",
+      "sampleIds": [
+        "styx-firn-air"
+      ]
     },
     {
       "id": "styx-n2o-pangaea",
@@ -1420,7 +2039,10 @@ window.atlasCatalog = {
       "variables": "N₂O · 기체 연대",
       "url": "https://doi.pangaea.de/10.1594/PANGAEA.923433",
       "repository": "PANGAEA",
-      "identifier": "10.1594/PANGAEA.923433"
+      "identifier": "10.1594/PANGAEA.923433",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-n2o-usap",
@@ -1432,7 +2054,10 @@ window.atlasCatalog = {
       "variables": "N₂O 농도 · 동위원소",
       "url": "https://www.usap-dc.org/view/dataset/601693",
       "repository": "USAP-DC",
-      "identifier": "10.15784/601693"
+      "identifier": "10.15784/601693",
+      "sampleIds": [
+        "styx-firn-air"
+      ]
     },
     {
       "id": "styx-rittmann-glass",
@@ -1444,7 +2069,10 @@ window.atlasCatalog = {
       "variables": "화산 유리 조성",
       "url": "https://doi.org/10.1016/j.epsl.2019.06.002",
       "repository": "Earth and Planetary Science Letters",
-      "identifier": "10.1016/j.epsl.2019.06.002"
+      "identifier": "10.1016/j.epsl.2019.06.002",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-ab-marine-ions",
@@ -1456,7 +2084,11 @@ window.atlasCatalog = {
       "variables": "해염 · MSA",
       "url": "https://doi.org/10.3389/feart.2022.896470",
       "repository": "Frontiers in Earth Science",
-      "identifier": "10.3389/feart.2022.896470"
+      "identifier": "10.3389/feart.2022.896470",
+      "sampleIds": [
+        "styx-a",
+        "styx-b"
+      ]
     },
     {
       "id": "gv7-pu239",
@@ -1468,7 +2100,10 @@ window.atlasCatalog = {
       "variables": "²³⁹Pu 농도",
       "url": "https://doi.org/10.5061/dryad.2rbnzs822",
       "repository": "Dryad",
-      "identifier": "10.5061/dryad.2rbnzs822"
+      "identifier": "10.5061/dryad.2rbnzs822",
+      "sampleIds": [
+        "gv7-c"
+      ]
     },
     {
       "id": "hercules-pu239",
@@ -1480,7 +2115,10 @@ window.atlasCatalog = {
       "variables": "²³⁹Pu 농도",
       "url": "https://doi.org/10.5061/dryad.2rbnzs822",
       "repository": "Dryad",
-      "identifier": "10.5061/dryad.2rbnzs822"
+      "identifier": "10.5061/dryad.2rbnzs822",
+      "sampleIds": [
+        "hn-2015"
+      ]
     },
     {
       "id": "styx-pu239",
@@ -1492,7 +2130,10 @@ window.atlasCatalog = {
       "variables": "²³⁹Pu 농도",
       "url": "https://doi.org/10.5061/dryad.2rbnzs822",
       "repository": "Dryad",
-      "identifier": "10.5061/dryad.2rbnzs822"
+      "identifier": "10.5061/dryad.2rbnzs822",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-firn-202526-isotopes",
@@ -1504,7 +2145,10 @@ window.atlasCatalog = {
       "variables": "δ¹⁸O · δD",
       "url": "https://kpdc.kopri.re.kr/search/bba8b5df-aaba-45ff-b9cf-9596c0833a6a",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00003248"
+      "identifier": "KOPRI-KPDC-00003248",
+      "sampleIds": [
+        "styx-2025-firn"
+      ]
     },
     {
       "id": "tourmaline-isotopes",
@@ -1516,7 +2160,10 @@ window.atlasCatalog = {
       "variables": "δ¹⁸O · δD",
       "url": "https://kpdc.kopri.re.kr/search/f41679ed-db16-4684-962d-c68ea8b48019",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00001858"
+      "identifier": "KOPRI-KPDC-00001858",
+      "sampleIds": [
+        "tourmaline-2018"
+      ]
     },
     {
       "id": "tourmaline-ions",
@@ -1528,7 +2175,10 @@ window.atlasCatalog = {
       "variables": "주요 이온",
       "url": "https://kpdc.kopri.re.kr/search/62eb48e5-1e0c-4262-953c-15ceedaaa564",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00001846"
+      "identifier": "KOPRI-KPDC-00001846",
+      "sampleIds": [
+        "tourmaline-2018"
+      ]
     },
     {
       "id": "tourmaline-cfa",
@@ -1540,7 +2190,10 @@ window.atlasCatalog = {
       "variables": "물안정동위원소 연속흐름 분석",
       "url": "https://kpdc.kopri.re.kr/search/7d4c8a5a-ec55-4198-92f1-003775ca172e",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00003291"
+      "identifier": "KOPRI-KPDC-00003291",
+      "sampleIds": [
+        "tourmaline-2018"
+      ]
     },
     {
       "id": "melbourne-density",
@@ -1552,7 +2205,10 @@ window.atlasCatalog = {
       "variables": "코어 밀도",
       "url": "https://kpdc.kopri.re.kr/search/84a5163a-7cd7-41fa-81f6-7afd2456fe75",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00003213"
+      "identifier": "KOPRI-KPDC-00003213",
+      "sampleIds": [
+        "melbourne-saddle-2025"
+      ]
     },
     {
       "id": "melbourne-logs",
@@ -1564,7 +2220,10 @@ window.atlasCatalog = {
       "variables": "시추기 작동 기록",
       "url": "https://kpdc.kopri.re.kr/search/c3bdddb9-2ced-42a8-93de-3f39bdb5e36f",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00003214"
+      "identifier": "KOPRI-KPDC-00003214",
+      "sampleIds": [
+        "melbourne-saddle-2025"
+      ]
     },
     {
       "id": "melbourne-peak-firn-isotopes",
@@ -1576,7 +2235,10 @@ window.atlasCatalog = {
       "variables": "δ¹⁸O · δD",
       "url": "https://kpdc.kopri.re.kr/search/821ef164-ca18-4c95-8d74-64840bae5d50",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00003244"
+      "identifier": "KOPRI-KPDC-00003244",
+      "sampleIds": [
+        "melbourne-peak-2025"
+      ]
     },
     {
       "id": "larsen-tf",
@@ -1588,7 +2250,10 @@ window.atlasCatalog = {
       "variables": "물안정동위원소 · 온실기체",
       "url": "https://doi.org/10.14770/jgsk.2017.53.4.567",
       "repository": "지질학회지",
-      "identifier": "Jang et al. (2017) · 코어 TF"
+      "identifier": "Jang et al. (2017) · 코어 TF",
+      "sampleIds": [
+        "larsen-tf-core"
+      ]
     },
     {
       "id": "larsen-bia",
@@ -1600,7 +2265,11 @@ window.atlasCatalog = {
       "variables": "빙연대 · 기체 · 물안정동위원소",
       "url": "https://doi.pangaea.de/10.1594/PANGAEA.946096",
       "repository": "PANGAEA",
-      "identifier": "10.1594/PANGAEA.946096"
+      "identifier": "10.1594/PANGAEA.946096",
+      "sampleIds": [
+        "larsen-23",
+        "larsen-transect"
+      ]
     },
     {
       "id": "larsen-shallow",
@@ -1612,7 +2281,10 @@ window.atlasCatalog = {
       "variables": "δ¹⁸O · δD · d-excess",
       "url": "https://doi.pangaea.de/10.1594/PANGAEA.946202?format=textfile",
       "repository": "PANGAEA",
-      "identifier": "10.1594/PANGAEA.946202"
+      "identifier": "10.1594/PANGAEA.946202",
+      "sampleIds": [
+        "larsen-transect"
+      ]
     },
     {
       "id": "elephant-gases",
@@ -1626,7 +2298,10 @@ window.atlasCatalog = {
       "repository": "The Cryosphere",
       "identifier": "Lee et al. (2022) · §2.4",
       "action": "논문 열기",
-      "note": "논문 §2.4에서 비교 시료의 CH₄·CO₂ 분석을 확인할 수 있습니다. 미리보기는 시추 위치를 보여 주는 지도입니다."
+      "note": "논문 §2.4에서 비교 시료의 CH₄·CO₂ 분석을 확인할 수 있습니다. 미리보기는 시추 위치를 보여 주는 지도입니다.",
+      "sampleIds": [
+        "em-d"
+      ]
     },
     {
       "id": "elephant-isotopes",
@@ -1638,7 +2313,10 @@ window.atlasCatalog = {
       "variables": "물안정동위원소",
       "url": "https://kpdc.kopri.re.kr/search/d30cecea-6d37-41db-9f01-4487dfd5720a",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00003288"
+      "identifier": "KOPRI-KPDC-00003288",
+      "sampleIds": [
+        "em-k"
+      ]
     },
     {
       "id": "vk22-tephra",
@@ -1651,7 +2329,10 @@ window.atlasCatalog = {
       "url": "https://doi.pangaea.de/10.1594/PANGAEA.980746",
       "repository": "PANGAEA",
       "identifier": "10.1594/PANGAEA.980746",
-      "note": "Ro et al. (2025) · 14개 유리 입자 · 질량 백분율(wt %)"
+      "note": "Ro et al. (2025) · 14개 유리 입자 · 질량 백분율(wt %)",
+      "sampleIds": [
+        "vostok-vk22"
+      ]
     },
     {
       "id": "vk22-particles",
@@ -1663,7 +2344,10 @@ window.atlasCatalog = {
       "variables": "단일 입자 조성",
       "url": "https://kpdc.kopri.re.kr/search/b0109919-33e2-421d-848b-a3ad97d178f0",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00002779"
+      "identifier": "KOPRI-KPDC-00002779",
+      "sampleIds": [
+        "vostok-vk22"
+      ]
     },
     {
       "id": "cpsw-iso",
@@ -1675,7 +2359,10 @@ window.atlasCatalog = {
       "variables": "물안정동위원소",
       "url": "https://kpdc.kopri.re.kr/search/f8763d7f-f8ad-4c38-a64c-66636293655b",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00002997"
+      "identifier": "KOPRI-KPDC-00002997",
+      "sampleIds": [
+        "cpsw-2024"
+      ]
     },
     {
       "id": "cpsw-ions",
@@ -1687,7 +2374,10 @@ window.atlasCatalog = {
       "variables": "주요 이온",
       "url": "https://kpdc.kopri.re.kr/search/f4b51570-39de-48da-8fe6-7f8037a5fff2",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00002999"
+      "identifier": "KOPRI-KPDC-00002999",
+      "sampleIds": [
+        "cpsw-2024"
+      ]
     },
     {
       "id": "cpsw-particles",
@@ -1699,7 +2389,10 @@ window.atlasCatalog = {
       "variables": "입자 농도",
       "url": "https://doi.org/10.22663/KOPRI-KPDC-00003000",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00003000"
+      "identifier": "KOPRI-KPDC-00003000",
+      "sampleIds": [
+        "cpsw-2024"
+      ]
     },
     {
       "id": "cpsw-log",
@@ -1711,7 +2404,10 @@ window.atlasCatalog = {
       "variables": "시추일지",
       "url": "https://kpdc.kopri.re.kr/search/757393ab-ee79-4452-9191-b9e4a003e1a2",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00002636"
+      "identifier": "KOPRI-KPDC-00002636",
+      "sampleIds": [
+        "cpsw-2024"
+      ]
     },
     {
       "id": "cpsw-density",
@@ -1723,7 +2419,10 @@ window.atlasCatalog = {
       "variables": "밀도 · HL 모델",
       "url": "https://kpdc.kopri.re.kr/search/261fde15-5e1f-48c3-ac9b-717f88fb0ebb",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00002635"
+      "identifier": "KOPRI-KPDC-00002635",
+      "sampleIds": [
+        "cpsw-2024"
+      ]
     },
     {
       "id": "cpne-cpsw-coordinates",
@@ -1736,7 +2435,10 @@ window.atlasCatalog = {
       "url": "https://www.usap-dc.org/view/dataset/602014",
       "repository": "USAP-DC",
       "identifier": "10.15784/602014",
-      "note": "Neff (2025) · USAP-DC 602014 · CC BY 4.0"
+      "note": "Neff (2025) · USAP-DC 602014 · CC BY 4.0",
+      "sampleIds": [
+        "cpne-2024"
+      ]
     },
     {
       "id": "cpsw-raica-coordinates",
@@ -1749,7 +2451,10 @@ window.atlasCatalog = {
       "url": "https://www.usap-dc.org/view/dataset/602014",
       "repository": "USAP-DC",
       "identifier": "10.15784/602014",
-      "note": "Neff (2025) · USAP-DC 602014 · CC BY 4.0"
+      "note": "Neff (2025) · USAP-DC 602014 · CC BY 4.0",
+      "sampleIds": [
+        "cpsw-2024"
+      ]
     },
     {
       "id": "moore-isotope",
@@ -1761,7 +2466,10 @@ window.atlasCatalog = {
       "variables": "δ¹⁸O · δD",
       "url": "https://kpdc.kopri.re.kr/search/672eacb5-1402-46ad-b83c-a633e9e1c947",
       "repository": "KPDC",
-      "identifier": "KOPRI-KPDC-00002318"
+      "identifier": "KOPRI-KPDC-00002318",
+      "sampleIds": [
+        "moore-2016"
+      ]
     },
     {
       "id": "moore-chemistry",
@@ -1779,7 +2487,10 @@ window.atlasCatalog = {
           "label": "KPDC 주요 이온 · 파일 이용 신청"
         }
       ],
-      "identifier": "10.1080/00288306.2025.2510383"
+      "identifier": "10.1080/00288306.2025.2510383",
+      "sampleIds": [
+        "moore-2016"
+      ]
     },
     {
       "id": "gv7-report-traces",
@@ -1791,7 +2502,10 @@ window.atlasCatalog = {
       "variables": "희토류 · Tl · U · Bi · Sb · 비해염 황산염 · δ¹⁸O",
       "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=93",
       "repository": "KOPRI Repository",
-      "identifier": "PE19040 · 그림 3.1.23–24"
+      "identifier": "PE19040 · 그림 3.1.23–24",
+      "sampleIds": [
+        "gv7-c"
+      ]
     },
     {
       "id": "gv7-report-ion-methods",
@@ -1803,7 +2517,10 @@ window.atlasCatalog = {
       "variables": "외층·내부 시료의 12종 이온 · 초기 층서",
       "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=88",
       "repository": "KOPRI Repository",
-      "identifier": "PE14010·PE15010·PE16010 · 그림 3.1.21–22"
+      "identifier": "PE14010·PE15010·PE16010 · 그림 3.1.21–22",
+      "sampleIds": [
+        "gv7-c"
+      ]
     },
     {
       "id": "hercules-report-density",
@@ -1815,7 +2532,10 @@ window.atlasCatalog = {
       "variables": "밀도 · 시추 구간 상단·중간·하단 깊이",
       "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=213",
       "repository": "KOPRI Repository",
-      "identifier": "PE19040 · 표 3.1.28"
+      "identifier": "PE19040 · 표 3.1.28",
+      "sampleIds": [
+        "hn-2015"
+      ]
     },
     {
       "id": "hercules-report-chronology",
@@ -1827,7 +2547,10 @@ window.atlasCatalog = {
       "variables": "δ¹⁸O · d-excess · ALC · 펀 압축 모델",
       "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=219",
       "repository": "KOPRI Repository",
-      "identifier": "PE19040 · 그림 3.1.84–86"
+      "identifier": "PE19040 · 그림 3.1.84–86",
+      "sampleIds": [
+        "hn-2015"
+      ]
     },
     {
       "id": "styx-report-firn-observations",
@@ -1839,7 +2562,10 @@ window.atlasCatalog = {
       "variables": "CO₂ · CH₄ · δ¹⁵N–N₂ · 측정 불확도",
       "url": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=27",
       "repository": "KOPRI Repository",
-      "identifier": "PE15010 위탁 · Table 1 및 그림 20–22"
+      "identifier": "PE15010 위탁 · Table 1 및 그림 20–22",
+      "sampleIds": [
+        "styx-firn-air"
+      ]
     },
     {
       "id": "styx-report-borehole",
@@ -1851,7 +2577,10 @@ window.atlasCatalog = {
       "variables": "깊이 · 온도",
       "url": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=25",
       "repository": "KOPRI Repository",
-      "identifier": "PE15010 위탁 · 시추공 온도 표 및 그림 19"
+      "identifier": "PE15010 위탁 · 시추공 온도 표 및 그림 19",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-report-firn-model",
@@ -1863,7 +2592,10 @@ window.atlasCatalog = {
       "variables": "CO₂ · CH₄ · δ¹⁵N–N₂ · 기체 연령",
       "url": "https://repository.kopri.re.kr/bitstream/201206/9049/1/000000031057.pdf#page=18",
       "repository": "KOPRI Repository",
-      "identifier": "PE16010 위탁 · 펀공기 프로파일 및 기체연령 절"
+      "identifier": "PE16010 위탁 · 펀공기 프로파일 및 기체연령 절",
+      "sampleIds": [
+        "styx-firn-air"
+      ]
     },
     {
       "id": "styx-report-trace-gas",
@@ -1875,7 +2607,10 @@ window.atlasCatalog = {
       "variables": "CH₄ · CO₂ · N₂O · 밀도 · 공기함량",
       "url": "https://repository.kopri.re.kr/bitstream/201206/11126/1/PE19040_TSPE19040-027-12_%EC%84%9C%EC%9A%B8%EB%8C%80_%EC%95%88%EC%A7%84%ED%98%B8_%EC%9B%90%EB%AC%B8.pdf#page=35",
       "repository": "KOPRI Repository",
-      "identifier": "TSPE19040-027-12 · 그림 24–29"
+      "identifier": "TSPE19040-027-12 · 그림 24–29",
+      "sampleIds": [
+        "styx-firn-air"
+      ]
     },
     {
       "id": "styx-report-cfa",
@@ -1887,7 +2622,10 @@ window.atlasCatalog = {
       "variables": "용융액 전기전도도 · 입자 수 농도",
       "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=120",
       "repository": "KOPRI Repository",
-      "identifier": "PE19040 · 그림 3.1.49–51"
+      "identifier": "PE19040 · 그림 3.1.49–51",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "tourmaline-report-drilling",
@@ -1899,7 +2637,10 @@ window.atlasCatalog = {
       "variables": "회수 길이 · 밀도 · 모터 전류 · 시추공 온도",
       "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=239",
       "repository": "KOPRI Repository",
-      "identifier": "PE19040 · 그림 3.1.97–99"
+      "identifier": "PE19040 · 그림 3.1.97–99",
+      "sampleIds": [
+        "tourmaline-2018"
+      ]
     },
     {
       "id": "tourmaline-report-weather",
@@ -1924,7 +2665,10 @@ window.atlasCatalog = {
       "url": "https://kpdc.kopri.re.kr/search/b76448ba-d572-4461-9f8a-54ec38b5de4e",
       "repository": "KPDC",
       "identifier": "KOPRI-KPDC-00002577",
-      "note": "등록 정보는 공개되어 있으며 원자료 파일은 KPDC에 이용을 신청해야 합니다."
+      "note": "등록 정보는 공개되어 있으며 원자료 파일은 KPDC에 이용을 신청해야 합니다.",
+      "sampleIds": [
+        "tourmaline-2018"
+      ]
     },
     {
       "id": "larsen-report-gas-preservation",
@@ -1936,7 +2680,11 @@ window.atlasCatalog = {
       "variables": "CH₄ · CO₂ · Pb 농도·동위원소비 · GPR 층서",
       "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=38",
       "repository": "KOPRI Repository",
-      "identifier": "TSPE25100-027-12 · 그림 10, 12, 17–18"
+      "identifier": "TSPE25100-027-12 · 그림 10, 12, 17–18",
+      "sampleIds": [
+        "larsen-23",
+        "larsen-transect"
+      ]
     },
     {
       "id": "larsen-report-krypton",
@@ -1948,7 +2696,11 @@ window.atlasCatalog = {
       "variables": "시료 깊이 · ⁸¹Kr 연령 범위 · ⁸⁵Kr 검출 한계",
       "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=28",
       "repository": "KOPRI Repository",
-      "identifier": "TSPE25100-027-12 · 표 1 · 2023년 선행보고서에도 수록"
+      "identifier": "TSPE25100-027-12 · 표 1 · 2023년 선행보고서에도 수록",
+      "sampleIds": [
+        "larsen-tf-core",
+        "larsen-23"
+      ]
     },
     {
       "id": "elephant-report-em-b",
@@ -1960,7 +2712,10 @@ window.atlasCatalog = {
       "variables": "CO₂ 48개 구간 · CH₄ 18개 구간",
       "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=39",
       "repository": "KOPRI Repository",
-      "identifier": "TSPE25100-027-12 · 그림 19"
+      "identifier": "TSPE25100-027-12 · 그림 19",
+      "sampleIds": [
+        "em-b"
+      ]
     },
     {
       "id": "moore-report-aws",
@@ -1986,7 +2741,25 @@ window.atlasCatalog = {
       "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=40",
       "repository": "KOPRI Repository",
       "identifier": "TSPE25100-027-12 · 그림 21–22",
-      "note": "2026년 공개 과제보고서의 기체연령 분석입니다."
+      "note": "2026년 공개 과제보고서의 기체연령 분석입니다.",
+      "sampleIds": [
+        "cpsw-2024"
+      ]
+    },
+    {
+      "id": "cpsw-snowpit-isotopes",
+      "site": "cpsw",
+      "sampleIds": [
+        "cpsw-snowpit"
+      ],
+      "state": "record",
+      "title": "CPSW 눈구덩이 물안정동위원소",
+      "category": "물안정동위원소",
+      "scope": "2023/24 별도 눈구덩이",
+      "variables": "물안정동위원소",
+      "url": "https://kpdc.kopri.re.kr/search/2e73e784-d8ab-4d8b-b8fd-42c673d75e0f",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00002637"
     }
   ],
   "papers": [
@@ -2001,7 +2774,11 @@ window.atlasCatalog = {
       "title": "Climate-related signals in the GV7-C ice core from East Antarctica for 1782–2013 CE",
       "url": "https://doi.org/10.5194/esd-17-1799-2026",
       "journal": "Earth System Dynamics",
-      "doi": "10.5194/esd-17-1799-2026"
+      "doi": "10.5194/esd-17-1799-2026",
+      "sampleIds": [
+        "gv7-c"
+      ],
+      "publishedAt": "2026-11-26"
     },
     {
       "id": "hercules-2025",
@@ -2014,7 +2791,11 @@ window.atlasCatalog = {
       "title": "Imprints of sea ice, wind patterns, and atmospheric systems on summer water isotope signatures at Hercules Névé, East Antarctica",
       "url": "https://doi.org/10.5194/tc-19-5655-2025",
       "journal": "The Cryosphere",
-      "doi": "10.5194/tc-19-5655-2025"
+      "doi": "10.5194/tc-19-5655-2025",
+      "sampleIds": [
+        "hn-2015"
+      ],
+      "publishedAt": "2025-11-13"
     },
     {
       "id": "styx-2025",
@@ -2027,7 +2808,11 @@ window.atlasCatalog = {
       "title": "Establishing a well-constrained chronology of an ice core from the Styx Glacier",
       "url": "https://doi.org/10.1017/jog.2025.10074",
       "journal": "Journal of Glaciology",
-      "doi": "10.1017/jog.2025.10074"
+      "doi": "10.1017/jog.2025.10074",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2025-08-20"
     },
     {
       "id": "styx-2024",
@@ -2040,7 +2825,11 @@ window.atlasCatalog = {
       "title": "Climate-related variabilities in the Styx-M ice core record from northern Victoria Land, East Antarctica, during 1979–2014",
       "url": "https://doi.org/10.1016/j.scitotenv.2024.173319",
       "journal": "Science of the Total Environment",
-      "doi": "10.1016/j.scitotenv.2024.173319"
+      "doi": "10.1016/j.scitotenv.2024.173319",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2024-05-21"
     },
     {
       "id": "bia-2022",
@@ -2054,7 +2843,13 @@ window.atlasCatalog = {
       "title": "Chronostratigraphy of the Larsen blue-ice area in northern Victoria Land, East Antarctica, and its implications for paleoclimate",
       "url": "https://doi.org/10.5194/tc-16-2301-2022",
       "journal": "The Cryosphere",
-      "doi": "10.5194/tc-16-2301-2022"
+      "doi": "10.5194/tc-16-2301-2022",
+      "sampleIds": [
+        "larsen-23",
+        "larsen-transect",
+        "em-d"
+      ],
+      "publishedAt": "2022-06-15"
     },
     {
       "id": "bia-2017",
@@ -2068,7 +2863,12 @@ window.atlasCatalog = {
       "title": "동남극 빅토리아랜드 블루아이스 예비 연구",
       "url": "https://doi.org/10.14770/jgsk.2017.53.4.567",
       "journal": "지질학회지",
-      "doi": "10.14770/jgsk.2017.53.4.567"
+      "doi": "10.14770/jgsk.2017.53.4.567",
+      "sampleIds": [
+        "larsen-tf-core",
+        "em-d"
+      ],
+      "publishedAt": "2017-08-31"
     },
     {
       "id": "gv7-nardin",
@@ -2082,7 +2882,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.5194/cp-17-2073-2021",
       "relation": "related",
       "journal": "Climate of the Past",
-      "doi": "10.5194/cp-17-2073-2021"
+      "doi": "10.5194/cp-17-2073-2021",
+      "sampleIds": [
+        "gv7-b"
+      ],
+      "publishedAt": "2021-10-13"
     },
     {
       "id": "gv7-caiazzo",
@@ -2096,7 +2900,10 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1016/j.chemosphere.2017.02.115",
       "relation": "related",
       "journal": "Chemosphere",
-      "doi": "10.1016/j.chemosphere.2017.02.115"
+      "doi": "10.1016/j.chemosphere.2017.02.115",
+      "sampleIds": [
+        "gv7-caiazzo-samples"
+      ]
     },
     {
       "id": "hercules-stenni",
@@ -2110,7 +2917,10 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.3189/172756499781821175",
       "relation": "related",
       "journal": "Annals of Glaciology",
-      "doi": "10.3189/172756499781821175"
+      "doi": "10.3189/172756499781821175",
+      "sampleIds": [
+        "hn-1994"
+      ]
     },
     {
       "id": "styx-melter",
@@ -2124,7 +2934,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1016/j.microc.2020.105377",
       "relation": "same",
       "journal": "Microchemical Journal",
-      "doi": "10.1016/j.microc.2020.105377"
+      "doi": "10.1016/j.microc.2020.105377",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2020-08-05"
     },
     {
       "id": "larsen-egu25",
@@ -2152,7 +2966,13 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.5194/tc-19-3295-2025",
       "relation": "related",
       "journal": "The Cryosphere",
-      "doi": "10.5194/tc-19-3295-2025"
+      "doi": "10.5194/tc-19-3295-2025",
+      "sampleIds": [
+        "em-b",
+        "em-c",
+        "em-k"
+      ],
+      "publishedAt": "2025-08-26"
     },
     {
       "id": "vk22-ro",
@@ -2166,7 +2986,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1038/s43247-025-02797-x",
       "relation": "same",
       "journal": "Communications Earth & Environment",
-      "doi": "10.1038/s43247-025-02797-x"
+      "doi": "10.1038/s43247-025-02797-x",
+      "sampleIds": [
+        "vostok-vk22"
+      ],
+      "publishedAt": "2025-10-20"
     },
     {
       "id": "cpsw-drill",
@@ -2181,7 +3005,11 @@ window.atlasCatalog = {
       "url": "https://events.hifis.net/event/2629/contributions/contributions.pdf#page=66",
       "relation": "same",
       "journal": "9th International Symposium on Ice Drilling Technology",
-      "publishedAt": "2025-09-15"
+      "publishedAt": "2025-09-15",
+      "sampleIds": [
+        "cpsw-2024",
+        "cpne-2024"
+      ]
     },
     {
       "id": "moore-shin",
@@ -2195,7 +3023,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1080/00288306.2025.2510383",
       "relation": "same",
       "journal": "New Zealand Journal of Geology and Geophysics",
-      "doi": "10.1080/00288306.2025.2510383"
+      "doi": "10.1080/00288306.2025.2510383",
+      "sampleIds": [
+        "moore-2016"
+      ],
+      "publishedAt": "2025-06-04"
     },
     {
       "id": "moore-snowpit",
@@ -2209,7 +3041,10 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.24425/ppr.2023.145440",
       "relation": "related",
       "journal": "Polish Polar Research",
-      "doi": "10.24425/ppr.2023.145440"
+      "doi": "10.24425/ppr.2023.145440",
+      "sampleIds": [
+        "moore-2012-snowpit"
+      ]
     },
     {
       "id": "gv7-ecm-2017",
@@ -2223,7 +3058,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.14770/jgsk.2017.53.4.521",
       "relation": "same",
       "journal": "Journal of the Geological Society of Korea",
-      "doi": "10.14770/jgsk.2017.53.4.521"
+      "doi": "10.14770/jgsk.2017.53.4.521",
+      "sampleIds": [
+        "gv7-c"
+      ],
+      "publishedAt": "2017-08-31"
     },
     {
       "id": "styx-drilling-2015",
@@ -2237,7 +3076,10 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.14770/jgsk.2015.51.3.343",
       "relation": "same",
       "journal": "Journal of the Geological Society of Korea",
-      "doi": "10.14770/jgsk.2015.51.3.343"
+      "doi": "10.14770/jgsk.2015.51.3.343",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-thermometry-2018",
@@ -2251,7 +3093,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1029/2018GL078770",
       "relation": "same",
       "journal": "Geophysical Research Letters",
-      "doi": "10.1029/2018GL078770"
+      "doi": "10.1029/2018GL078770",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2018-09-04"
     },
     {
       "id": "styx-density-2019",
@@ -2265,7 +3111,12 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.5194/tc-13-2407-2019",
       "relation": "same",
       "journal": "The Cryosphere",
-      "doi": "10.5194/tc-13-2407-2019"
+      "doi": "10.5194/tc-13-2407-2019",
+      "sampleIds": [
+        "styx-m",
+        "styx-firn-air"
+      ],
+      "publishedAt": "2019-09-17"
     },
     {
       "id": "styx-rittmann-2019",
@@ -2279,7 +3130,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1016/j.epsl.2019.06.002",
       "relation": "same",
       "journal": "Earth and Planetary Science Letters",
-      "doi": "10.1016/j.epsl.2019.06.002"
+      "doi": "10.1016/j.epsl.2019.06.002",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2019-06-28"
     },
     {
       "id": "styx-fabric-2020",
@@ -2293,7 +3148,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.3390/min10100892",
       "relation": "same",
       "journal": "Minerals",
-      "doi": "10.3390/min10100892"
+      "doi": "10.3390/min10100892",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2020-10-08"
     },
     {
       "id": "styx-nitrous-2020",
@@ -2307,7 +3166,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1029/2020GB006568",
       "relation": "same",
       "journal": "Global Biogeochemical Cycles",
-      "doi": "10.1029/2020GB006568"
+      "doi": "10.1029/2020GB006568",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2020-08-24"
     },
     {
       "id": "styx-b-age-2020",
@@ -2321,7 +3184,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1017/jog.2020.53",
       "relation": "related",
       "journal": "Journal of Glaciology",
-      "doi": "10.1017/jog.2020.53"
+      "doi": "10.1017/jog.2020.53",
+      "sampleIds": [
+        "styx-b"
+      ],
+      "publishedAt": "2020-08-26"
     },
     {
       "id": "styx-snowpit-2021",
@@ -2335,7 +3202,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1175/EI-D-20-0018.1",
       "relation": "related",
       "journal": "Earth Interactions",
-      "doi": "10.1175/EI-D-20-0018.1"
+      "doi": "10.1175/EI-D-20-0018.1",
+      "sampleIds": [
+        "styx-snowpit"
+      ],
+      "publishedAt": "2021-06-22"
     },
     {
       "id": "styx-msa-2022",
@@ -2349,7 +3220,12 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.3389/feart.2022.896470",
       "relation": "related",
       "journal": "Frontiers in Earth Science",
-      "doi": "10.3389/feart.2022.896470"
+      "doi": "10.3389/feart.2022.896470",
+      "sampleIds": [
+        "styx-a",
+        "styx-b"
+      ],
+      "publishedAt": "2022-09-06"
     },
     {
       "id": "triple-oxygen-2022",
@@ -2364,7 +3240,8 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1007/s12303-022-0009-y",
       "relation": "unknown",
       "journal": "Geosciences Journal",
-      "doi": "10.1007/s12303-022-0009-y"
+      "doi": "10.1007/s12303-022-0009-y",
+      "publishedAt": "2022-06-27"
     },
     {
       "id": "styx-firn-nitrous-2023",
@@ -2378,7 +3255,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1029/2022JD038281",
       "relation": "related",
       "journal": "Journal of Geophysical Research: Atmospheres",
-      "doi": "10.1029/2022JD038281"
+      "doi": "10.1029/2022JD038281",
+      "sampleIds": [
+        "styx-firn-air"
+      ],
+      "publishedAt": "2023-05-29"
     },
     {
       "id": "styx-radiocesium-2018",
@@ -2392,7 +3273,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.3938/JKPS.73.1263",
       "relation": "same",
       "journal": "Journal of the Korean Physical Society",
-      "doi": "10.3938/JKPS.73.1263"
+      "doi": "10.3938/JKPS.73.1263",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2018-11-12"
     },
     {
       "id": "victoria-pu-2025",
@@ -2408,7 +3293,13 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1126/sciadv.adv1172",
       "relation": "same",
       "journal": "Science Advances",
-      "doi": "10.1126/sciadv.adv1172"
+      "doi": "10.1126/sciadv.adv1172",
+      "sampleIds": [
+        "gv7-c",
+        "hn-2015",
+        "styx-m"
+      ],
+      "publishedAt": "2025-10-15"
     },
     {
       "id": "styx-microbial-2025",
@@ -2422,7 +3313,10 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1016/j.envres.2025.122421",
       "relation": "same",
       "journal": "Environmental Research",
-      "doi": "10.1016/j.envres.2025.122421"
+      "doi": "10.1016/j.envres.2025.122421",
+      "sampleIds": [
+        "styx-m"
+      ]
     },
     {
       "id": "styx-bacteria-2025",
@@ -2436,7 +3330,11 @@ window.atlasCatalog = {
       "url": "https://doi.org/10.1128/mra.00246-25",
       "relation": "same",
       "journal": "Microbiology Resource Announcements",
-      "doi": "10.1128/mra.00246-25"
+      "doi": "10.1128/mra.00246-25",
+      "sampleIds": [
+        "styx-m"
+      ],
+      "publishedAt": "2025-08-11"
     },
     {
       "id": "styx-fungi-2025",
@@ -2446,11 +3344,13 @@ window.atlasCatalog = {
       "state": "published",
       "year": 2025,
       "authors": "J. S. Kim et al.",
-      "title": "Draft genome sequences of four glacial fungi from Styx Glacier, Antarctica",
+      "title": "Draft genome sequences of five glacial fungi from Styx Glacier, Antarctica",
       "url": "https://doi.org/10.1128/mra.01175-24",
       "relation": "related",
       "journal": "Microbiology Resource Announcements",
-      "doi": "10.1128/mra.01175-24"
+      "doi": "10.1128/mra.01175-24",
+      "publishedAt": "2025-02-27",
+      "note": "저널 정정본에서 시료 수를 5개로 수정했습니다. 정정 DOI 10.1128/mra.00403-25"
     }
   ],
   "styles": {
