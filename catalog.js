@@ -63,6 +63,48 @@ window.atlasCatalog = {
             ]
           ]
         }
+      ],
+      "projectReports": [
+        {
+          "title": "GV7-C 희토류·미량원소 깊이 기록",
+          "source": "허순도 (2019) · 빙하코어를 활용한 남극 빅토리아랜드 고해상도 기후 환경 복원연구 · PE19040 · pp. 63–65 · 그림 3.1.23–24",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=93",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/11132",
+          "rows": [
+            [
+              "분석 구간",
+              "18.70–78.50 m에서 희토류 패턴과 Tl·U·Bi·Sb 농축지수를 비해염 황산염(nss-SO₄²⁻) 및 δ¹⁸O와 비교했습니다."
+            ],
+            [
+              "화산 지시자",
+              "27.65, 53.61, 64.78 m에서 Tl·Bi·Sb 농축지수가 함께 증가했습니다. 보고서는 이 피크들을 비해염 황산염과 대조해 화산 기원을 검토했습니다."
+            ]
+          ],
+          "previewId": "gv7-report-traces"
+        },
+        {
+          "title": "GV7-C 절삭·오염 제거와 상부 이온 분석",
+          "source": "김성중 (2017) · 과거, 현재의 극지기후 관측과 재현을 통한 기후변화 메커니즘 규명 · PE14010·PE15010·PE16010 · pp. 21–26, 37–42 · 표 3.1.1 및 그림 3.1.21–22",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=88",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/9111",
+          "rows": [
+            [
+              "시료 전처리",
+              "코어 단면을 보관·동위원소·이온 및 먼지 분석용으로 나눴습니다. 물안정동위원소용은 약 4 cm 간격, 1,882개 시료로 보고했습니다."
+            ],
+            [
+              "오염 제거 검증",
+              "다공성 펀에서 바깥층을 순차적으로 제거하고, 바깥층과 내부 시료의 12종 이온 농도를 비교했습니다."
+            ],
+            [
+              "상부 이온 기록",
+              "상부 약 16 m의 Na⁺·비해염 황산염의 계절 패턴과 1991년 분화 신호를 이용해 당시 연대 모델을 검토했습니다."
+            ]
+          ],
+          "previewId": "gv7-report-ion-methods"
+        }
       ]
     },
     {
@@ -127,6 +169,30 @@ window.atlasCatalog = {
               "시추공 약 5 km 반경을 GPR로 조사하고, 2 m 눈구덩이 시료와 약 5 m 펀코어 두 개를 채취했습니다. 시추 지점에는 AWS를 설치했습니다."
             ]
           ]
+        }
+      ],
+      "projectReports": [
+        {
+          "title": "Hercules Névé 실측 밀도와 초기 연대 모델",
+          "source": "허순도 (2019) · 빙하코어를 활용한 남극 빅토리아랜드 고해상도 기후 환경 복원연구 · PE19040 · pp. 183–191 · 표 3.1.28–29 및 그림 3.1.83–86",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=213",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/11132",
+          "rows": [
+            [
+              "밀도 자료",
+              "시추 구간별 길이·직경·질량·밀도와 상단, 중간, 하단 깊이를 표로 남겼습니다. 분석자료에서 171개 구간의 중간 깊이와 밀도를 비교할 수 있습니다."
+            ],
+            [
+              "동위원소 시료",
+              "약 4 cm 간격으로 절삭한 1,933개 시료에서 물안정동위원소비를 분석하고 연층계수(ALC)를 수행했습니다."
+            ],
+            [
+              "연대 모델 비교",
+              "보고서에는 밀도만 이용한 초기 계산과 동위원소 연층계수를 대조한 계산이 함께 나옵니다. 코어 하단의 추정 연령은 각각 약 126년과 260년으로, 결과를 인용할 때 계산 조건을 확인해야 합니다."
+            ]
+          ],
+          "previewId": "hercules-report-density"
         }
       ]
     },
@@ -242,6 +308,84 @@ window.atlasCatalog = {
             ]
           ]
         }
+      ],
+      "projectReports": [
+        {
+          "title": "Styx 펀 밀도층과 공기 포집 실험",
+          "source": "안진호 (2020) · 천부 빙하코어를 이용한 미량기체 거동 정량적 연구 · TSPE19040-027-12 · pp. 34–36 · 그림 24–29",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/11126/1/PE19040_TSPE19040-027-12_%EC%84%9C%EC%9A%B8%EB%8C%80_%EC%95%88%EC%A7%84%ED%98%B8_%EC%9B%90%EB%AC%B8.pdf#page=35",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/11126",
+          "rows": [
+            [
+              "층별 기체 측정",
+              "고해상도 펀 밀도와 CH₄·CO₂·N₂O 농도, 공기함량을 비교해 같은 깊이에서도 층마다 다른 기체 포집 특성을 조사했습니다."
+            ],
+            [
+              "보관 영향 검토",
+              "열린 공극과 닫힌 공극의 CH₄로 계산한 기체연령을 대조했습니다. 보고서는 일부 시료에 보관 중 현대 공기가 섞였을 가능성을 제시합니다."
+            ]
+          ],
+          "previewId": "styx-report-trace-gas"
+        },
+        {
+          "title": "Styx-M·B 시료 배분과 연속흐름 분석",
+          "source": "허순도 (2019) · 빙하코어를 활용한 남극 빅토리아랜드 고해상도 기후 환경 복원연구 · PE19040 · pp. 66–67, 90–92 · 그림 3.1.25–26, 49–51",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=95",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/11132",
+          "rows": [
+            [
+              "코어 구분",
+              "210.5 m의 Styx-M과 8.8 m의 Styx-B를 구분했습니다. Styx-M은 보관·기체 및 미량원소·동위원소·연속흐름 분석용 단면으로 배분했습니다."
+            ],
+            [
+              "화산재층 보존",
+              "97.01, 99.18, 165.37 m에서 화산재가 관찰된 시료 일부를 절삭 대상에서 제외했습니다."
+            ],
+            [
+              "CFA 관측",
+              "9.0–100.4 m의 용융액 전기전도도와 입자 수를 측정했습니다. 용융 및 분석 장치에서의 혼합을 고려한 깊이 해상도는 약 0.7 cm였습니다."
+            ]
+          ],
+          "previewId": "styx-report-cfa"
+        },
+        {
+          "title": "Styx 펀공기 수송 모델",
+          "source": "안진호 (2017) · Firn air 추출기법 개발 및 빙하 상부 온실기체 거동 연구, 3차년도 · PE16010 위탁 · 펀공기 농도 프로파일 복원 및 기체연령 절",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/9049/1/000000031057.pdf#page=18",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/9049",
+          "rows": [
+            [
+              "모델 비교",
+              "채집한 CO₂·CH₄와 δ¹⁵N 자료를 펀의 밀도와 기체수송 모델에 대조해 기체의 깊이별 농도와 연령 분포를 추정했습니다."
+            ],
+            [
+              "구간 구분",
+              "공기의 확산이 제한되는 깊이와 이후의 기체 포집을 고려했습니다. 보고서에는 관측점과 모델 곡선을 나란히 제시합니다."
+            ]
+          ],
+          "previewId": "styx-report-firn-model"
+        },
+        {
+          "title": "Styx 펀공기 채집·시추공 온도 원표",
+          "source": "안진호 (2016) · Firn air 추출기법 개발 및 빙하 상부 온실기체 거동 연구, 2차년도 · PE15010 위탁 · pp. 24–26 · 그림 19–22 및 Table 1",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=25",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/8947",
+          "rows": [
+            [
+              "채집과 분석",
+              "지표를 포함해 0–64.76 m의 13개 깊이에서 채집한 펀공기의 CO₂·CH₄와 δ¹⁵N을 보고했습니다. CO₂·CH₄ 농도는 NOAA, 질소 동위원소비는 Scripps에서 분석했습니다."
+            ],
+            [
+              "온도 기록",
+              "시추공 1–70 m의 18개 깊이에서 온도를 측정했습니다. 이 보고서의 가장 낮은 관측값은 5–6 m의 −31.2 °C입니다."
+            ]
+          ],
+          "previewId": "styx-report-firn-observations"
+        }
       ]
     },
     {
@@ -313,6 +457,48 @@ window.atlasCatalog = {
               "2025/26 시즌에 74°09.750′ S · 163°23.502′ E에서 별도 상부 펀코어를 채취했습니다."
             ]
           ]
+        }
+      ],
+      "projectReports": [
+        {
+          "title": "Tourmaline Plateau 시추 런·밀도와 초기 연대 추정",
+          "source": "허순도 (2019) · 빙하코어를 활용한 남극 빅토리아랜드 고해상도 기후 환경 복원연구 · PE19040 · pp. 209–211 · 그림 3.1.96–99",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=238",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/11132",
+          "rows": [
+            [
+              "시추 및 밀도",
+              "80회의 시추로 누적 62.58 m를 회수했습니다. 길이·직경·무게로 계산한 밀도와 시추기 모터 전류를 런별로 비교했습니다."
+            ],
+            [
+              "시추공과 표층",
+              "2019년 1월 26일 온도 측정에서 약 7 m에서 −30.0 °C를 보고했습니다. 한 눈구덩이의 3 cm 간격 측정 밀도는 0.27–0.47 g cm⁻³였습니다."
+            ],
+            [
+              "밀도 모델",
+              "Herron–Langway 펀 압축 모델에서 코어 하단 연령을 약 0.38 ka로 추정했습니다. 보고서의 밀도 기반 추정값입니다."
+            ]
+          ],
+          "previewId": "tourmaline-report-drilling"
+        },
+        {
+          "title": "Tourmaline Plateau 캠프 기상·눈·수증기 관측",
+          "source": "허순도 (2019) · 빙하코어를 활용한 남극 빅토리아랜드 고해상도 기후 환경 복원연구 · PE19040 · pp. 207–213 · 그림 3.1.92–94, 100–102",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=236",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/11132",
+          "rows": [
+            [
+              "캠프 기상",
+              "관측 기간 기온은 −18∼−12 °C, 평균 풍속은 약 10 m s⁻¹였습니다. 풍향·풍속을 장보고기지와 비교하고 공기 수송 경로를 분석했습니다."
+            ],
+            [
+              "보조 시료",
+              "주 시추공 주변 3개 지점에서 약 8.5 m급 펀코어와 주상 눈시료를 채취했습니다. 기상과 함께 CRDS 수증기 안정동위원소, 저온 포집 시료 및 강수 시료를 확보했습니다."
+            ]
+          ],
+          "previewId": "tourmaline-report-weather"
         }
       ]
     },
@@ -447,6 +633,48 @@ window.atlasCatalog = {
             ]
           ]
         }
+      ],
+      "projectReports": [
+        {
+          "title": "Larsen 횡단 조사와 블루아이스 기체 변질 평가",
+          "source": "안진호 (2026) · 미량기체를 활용한 남극 해안 신규 천부시추 빙하코어 연령 측정 · TSPE25100-027-12 · pp. 11–12, 28–37 · 그림 1, 10, 17–18",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=37",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/16886",
+          "rows": [
+            [
+              "후속 조사 범위",
+              "2026년 보고서는 2018/19 하계 후속 조사에서 핸드오거로 49개 지점의 표층·천부 코어를 확보했다고 기록합니다."
+            ],
+            [
+              "층서와 기체",
+              "GPR과 수직·수평 동위원소 기록을 대조했습니다. 표층 기체 농도의 변질을 점검하고, 10개 깊이에서 40개 시료의 Pb 농도·동위원소비를 측정했습니다."
+            ],
+            [
+              "시료 연결",
+              "Tarn Flat TF와 2018/19 후속 조사 코어 #23을 구분합니다. 후속 조사 기체·동위원소 관측 수치는 PANGAEA의 Larsen 자료 모음에서도 확인할 수 있습니다."
+            ]
+          ],
+          "previewId": "larsen-report-gas-preservation"
+        },
+        {
+          "title": "Larsen TF·#23의 ⁸¹Kr 연령 비교",
+          "source": "안진호 (2023) · 불활성기체와 산소기체 성분을 이용한 빙하 연령측정법 개선 · 표 1 · 2026 후속 보고서 p. 27에도 수록",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/14547/1/000000002992_01.PDF#page=21",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/14547",
+          "rows": [
+            [
+              "⁸¹Kr 연대 범위",
+              "TF의 7.98–11.925 m 혼합 시료는 9–41 ka, #23의 7.11–10.40 m 혼합 시료는 14–43 ka로 보고됐습니다."
+            ],
+            [
+              "현대 공기 점검",
+              "현대 공기 혼입을 평가하기 위해 ⁸⁵Kr도 함께 분석했으며 두 시료에서 검출 한계 미만이었습니다."
+            ]
+          ],
+          "previewId": "larsen-report-krypton"
+        }
       ]
     },
     {
@@ -519,6 +747,26 @@ window.atlasCatalog = {
             ]
           ]
         }
+      ],
+      "projectReports": [
+        {
+          "title": "Elephant Moraine EM-B의 온실기체 깊이 기록",
+          "source": "안진호 (2026) · 미량기체를 활용한 남극 해안 신규 천부시추 빙하코어 연령 측정 · TSPE25100-027-12 · pp. 37–38 · 그림 19",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=39",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/16886",
+          "rows": [
+            [
+              "시료 식별",
+              "보고서의 EM-B 코어에 대해 CO₂를 48개 깊이 구간, CH₄를 18개 깊이 구간에서 측정했습니다."
+            ],
+            [
+              "분석 목적",
+              "블루아이스 기체 조성의 변질 여부를 평가하기 위해 같은 코어의 두 기체 프로파일을 대조했습니다."
+            ]
+          ],
+          "previewId": "elephant-report-em-b"
+        }
       ]
     },
     {
@@ -582,6 +830,25 @@ window.atlasCatalog = {
             [
               "운송 기록",
               "운송 중 융해로 손상된 9.94–17.96 m 구간은 논문 분석에서 제외됐습니다."
+            ]
+          ]
+        }
+      ],
+      "projectReports": [
+        {
+          "title": "Vostok 한·러 공동 프로그램의 운송·보관 기록",
+          "source": "황유나 (2024) · 극지 정책 추진 기반 조성을 위한 정책네트워크 구축 연구 · PE23500 · PDF 58·95쪽 · 공동 시추 성과 및 교류 실적",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/15542/1/000000003224_01.PDF#page=58",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/15542",
+          "rows": [
+            [
+              "공동 프로그램",
+              "과제보고서는 한국 연구진의 Vostok 공동 시추 참여 기간을 2021년 12월부터 2022년 2월까지로 집계합니다."
+            ],
+            [
+              "시료 관리",
+              "천부 시료의 국내 운송과 심부 시료의 현장 보관을 각각 기록합니다. VK22 펀코어의 시추·처리 세부사항은 현장기록에 연결된 공개 논문에서도 확인할 수 있습니다."
             ]
           ]
         }
@@ -661,6 +928,30 @@ window.atlasCatalog = {
             ]
           ]
         }
+      ],
+      "projectReports": [
+        {
+          "title": "RAICA-CPSW의 CH₄ 측정과 기체연령 추정",
+          "source": "안진호 (2026) · 미량기체를 활용한 남극 해안 신규 천부시추 빙하코어 연령 측정 · TSPE25100-027-12 · pp. 38–40 · 그림 21–22",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=40",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/16886",
+          "rows": [
+            [
+              "측정 범위",
+              "80–120 m의 41개 시료에서 CH₄ 농도와 공기함량을 측정했습니다."
+            ],
+            [
+              "연대 대비",
+              "Law Dome의 CH₄ 기록과 펀 압축 모델을 이용해 기체연령 및 얼음연령과의 차이(Δage)를 추정했습니다. δ¹⁵N–N₂는 모델로 계산한 보조 지표입니다."
+            ],
+            [
+              "보고서 결과",
+              "공개 보고서의 요약은 이 분석에서 구속한 기체연령을 약 1950–2010년으로 제시합니다. 깊이별 얼음연대에는 별도 근거가 필요합니다."
+            ]
+          ],
+          "previewId": "cpsw-report-gas-age"
+        }
       ]
     },
     {
@@ -721,6 +1012,43 @@ window.atlasCatalog = {
             [
               "자동기상관측장치",
               "높이 약 11.5 m의 AWS를 세웠고, 그 남동쪽 약 230 m에서 코어를 시추했습니다. 기상 여건으로 GPR은 수행하지 못했습니다."
+            ]
+          ]
+        }
+      ],
+      "projectReports": [
+        {
+          "title": "Moore Dome 2016 자동기상관측 타워 구성",
+          "source": "김성중 (2017) · 과거, 현재의 극지기후 관측과 재현을 통한 기후변화 메커니즘 규명 · PE14010·PE15010·PE16010 · pp. 214–215 · 그림 3.2.7 및 표 3.2.3",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=261",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/9111",
+          "rows": [
+            [
+              "센서 배치",
+              "약 11.5 m 타워에 풍향·풍속과 기온·습도·기압을 높이별로 관측하도록 센서를 설치했습니다. 순복사계와 적설 깊이 센서도 운용하도록 구성했습니다."
+            ],
+            [
+              "측정·저장",
+              "30초마다 측정하며 10분 및 일평균을 저장하도록 설정했습니다. 위성 전송이 이뤄지지 않아 이 보고서에는 신규 관측 시계열의 분석 결과가 없습니다."
+            ]
+          ],
+          "previewId": "moore-report-aws"
+        },
+        {
+          "title": "Moore Dome 초기 AWS의 운영 이력",
+          "source": "김성중 (2016) · 현장 관측 및 수치적 재현을 통한 남극의 기후 변화 특성 규명 연구 기획 · PE16120 · p. 89 · 아문젠해 기상 관측 절",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/8961/1/000000030421.pdf#page=90",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://repository.kopri.re.kr/handle/201206/8961",
+          "rows": [
+            [
+              "이전 관측 장비",
+              "공개 과제보고서는 2016년 재방문 때 이전에 설치한 AWS가 파손된 상태였다고 기록합니다."
+            ],
+            [
+              "2016 관측망 보강",
+              "새 기상 타워를 설치한 뒤 현장 저장 자료 회수와 적설에 따른 장비 정비가 필요한 것으로 보고했습니다."
             ]
           ]
         }
@@ -785,6 +1113,25 @@ window.atlasCatalog = {
             [
               "보고서 제목과 본문",
               "제7절 제목에는 Martin Peninsula가 쓰였습니다. 본문 §6에는 시추 지점이 Canisteo Peninsula SW·NE로 명시됩니다."
+            ]
+          ]
+        }
+      ],
+      "projectReports": [
+        {
+          "title": "미국 시추팀의 CPNE 장비와 작업 일수",
+          "source": "U.S. Ice Drilling Program · Ice Bits, Winter 2023/24 · I-345-M · p. 3 · Canisteo Peninsula 현장 기술보고",
+          "url": "https://icedrill.org/sites/default/files/2024-03/IceBits_2023-2024-winter_Q1.pdf#page=3",
+          "linkText": "보고서 해당 쪽 열기",
+          "archive": "https://www.icedrill.org/icebits/2023-2024-winter",
+          "rows": [
+            [
+              "미국 시추 장비",
+              "분빙계 북동쪽 CPNE에서 Etienne Gros가 Foro 400 시추기를 운용했으며 Peter Neff와 Julia Andreasen이 참여했습니다."
+            ],
+            [
+              "시추 기간과 보급",
+              "아라온으로 장비와 인력을 수송했으며 미국 시추팀은 실제 시추 작업 6일 만에 목표 깊이 150 m에 도달했습니다."
             ]
           ]
         }
@@ -1390,6 +1737,213 @@ window.atlasCatalog = {
       "variables": "주요 이온 · H₂O₂",
       "url": "https://doi.org/10.1080/00288306.2025.2510383",
       "repository": "New Zealand Journal of Geology and Geophysics"
+    },
+    {
+      "id": "gv7-report-traces",
+      "site": "gv7",
+      "state": "report",
+      "title": "GV7-C 희토류·미량원소와 화산 지시자",
+      "category": "미량원소",
+      "scope": "18.70–78.50 m",
+      "variables": "희토류 · Tl · U · Bi · Sb · 비해염 황산염 · δ¹⁸O",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=93",
+      "repository": "KOPRI Repository",
+      "identifier": "PE19040 · 그림 3.1.23–24"
+    },
+    {
+      "id": "gv7-report-ion-methods",
+      "site": "gv7",
+      "state": "report",
+      "title": "GV7-C 이온 농도 오염 제거 검증",
+      "category": "주요 이온",
+      "scope": "GV7-C 상부 펀",
+      "variables": "외층·내부 시료의 12종 이온 · 초기 층서",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=88",
+      "repository": "KOPRI Repository",
+      "identifier": "PE14010·PE15010·PE16010 · 그림 3.1.21–22"
+    },
+    {
+      "id": "hercules-report-density",
+      "site": "hercules",
+      "state": "report",
+      "title": "Hercules Névé 시추 구간 실측 밀도",
+      "category": "밀도·현장",
+      "scope": "2015/16 · 171개 시추 구간",
+      "variables": "밀도 · 시추 구간 상단·중간·하단 깊이",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=213",
+      "repository": "KOPRI Repository",
+      "identifier": "PE19040 · 표 3.1.28"
+    },
+    {
+      "id": "hercules-report-chronology",
+      "site": "hercules",
+      "state": "report",
+      "title": "Hercules Névé 초기 연층계수와 깊이–연대 비교",
+      "category": "연대·화산",
+      "scope": "약 80 m · 과제보고서 연대 시나리오",
+      "variables": "δ¹⁸O · d-excess · ALC · 펀 압축 모델",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=219",
+      "repository": "KOPRI Repository",
+      "identifier": "PE19040 · 그림 3.1.84–86"
+    },
+    {
+      "id": "styx-report-firn-observations",
+      "site": "styx",
+      "state": "report",
+      "title": "Styx 펀공기 CO₂·CH₄ 농도와 δ¹⁵N",
+      "category": "기체·복합",
+      "scope": "2014/15 현장 채집 · 13개 깊이",
+      "variables": "CO₂ · CH₄ · δ¹⁵N–N₂ · 측정 불확도",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=27",
+      "repository": "KOPRI Repository",
+      "identifier": "PE15010 위탁 · Table 1 및 그림 20–22"
+    },
+    {
+      "id": "styx-report-borehole",
+      "site": "styx",
+      "state": "report",
+      "title": "Styx 초기 시추공 온도 관측값",
+      "category": "밀도·현장",
+      "scope": "2014/15 · 시추공 1–70 m",
+      "variables": "깊이 · 온도",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=25",
+      "repository": "KOPRI Repository",
+      "identifier": "PE15010 위탁 · 시추공 온도 표 및 그림 19"
+    },
+    {
+      "id": "styx-report-firn-model",
+      "site": "styx",
+      "state": "report",
+      "title": "Styx 펀공기 수송 모델과 관측 비교",
+      "category": "기체·복합",
+      "scope": "2017년 위탁과제",
+      "variables": "CO₂ · CH₄ · δ¹⁵N–N₂ · 기체 연령",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9049/1/000000031057.pdf#page=18",
+      "repository": "KOPRI Repository",
+      "identifier": "PE16010 위탁 · 펀공기 프로파일 및 기체연령 절"
+    },
+    {
+      "id": "styx-report-trace-gas",
+      "site": "styx",
+      "state": "report",
+      "title": "Styx 펀 밀도·공기함량과 미량기체",
+      "category": "기체·복합",
+      "scope": "2020년 위탁과제",
+      "variables": "CH₄ · CO₂ · N₂O · 밀도 · 공기함량",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11126/1/PE19040_TSPE19040-027-12_%EC%84%9C%EC%9A%B8%EB%8C%80_%EC%95%88%EC%A7%84%ED%98%B8_%EC%9B%90%EB%AC%B8.pdf#page=35",
+      "repository": "KOPRI Repository",
+      "identifier": "TSPE19040-027-12 · 그림 24–29"
+    },
+    {
+      "id": "styx-report-cfa",
+      "site": "styx",
+      "state": "report",
+      "title": "Styx-M CFA 전기전도도·입자 수",
+      "category": "화산재·입자",
+      "scope": "Styx-M 9.0–100.4 m",
+      "variables": "용융액 전기전도도 · 입자 수 농도",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=120",
+      "repository": "KOPRI Repository",
+      "identifier": "PE19040 · 그림 3.1.49–51"
+    },
+    {
+      "id": "tourmaline-report-drilling",
+      "site": "tourmaline",
+      "state": "report",
+      "title": "Tourmaline 시추 런별 밀도·시추공 온도",
+      "category": "밀도·현장",
+      "scope": "2018/19 · 62.58 m 시추",
+      "variables": "회수 길이 · 밀도 · 모터 전류 · 시추공 온도",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=239",
+      "repository": "KOPRI Repository",
+      "identifier": "PE19040 · 그림 3.1.97–99"
+    },
+    {
+      "id": "tourmaline-report-weather",
+      "site": "tourmaline",
+      "state": "report",
+      "title": "Tourmaline 캠프 기상·수증기 관측",
+      "category": "밀도·현장",
+      "scope": "2018년 12월 · Tourmaline 및 장보고기지",
+      "variables": "기온 · 습도 · 풍향 · 풍속 · 대기 이동 경로",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=236",
+      "repository": "KOPRI Repository",
+      "identifier": "PE19040 · 그림 3.1.92–94, 102"
+    },
+    {
+      "id": "tourmaline-kpdc-pu",
+      "site": "tourmaline",
+      "state": "record",
+      "title": "Tourmaline Plateau 플루토늄 분석",
+      "category": "연대·화산",
+      "scope": "Tourmaline Plateau",
+      "variables": "Pu · 1950–1960년대 핵실험 기원 연대 지시자",
+      "url": "https://kpdc.kopri.re.kr/search/b76448ba-d572-4461-9f8a-54ec38b5de4e",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00002577",
+      "note": "등록 정보는 공개되어 있으며 원자료 파일은 KPDC에 이용을 신청해야 합니다."
+    },
+    {
+      "id": "larsen-report-gas-preservation",
+      "site": "larsen",
+      "state": "report",
+      "title": "Larsen 블루아이스 온실기체·Pb 및 GPR",
+      "category": "기체·복합",
+      "scope": "Larsen 후속 천부 코어",
+      "variables": "CH₄ · CO₂ · Pb 농도·동위원소비 · GPR 층서",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=38",
+      "repository": "KOPRI Repository",
+      "identifier": "TSPE25100-027-12 · 그림 10, 12, 17–18"
+    },
+    {
+      "id": "larsen-report-krypton",
+      "site": "larsen",
+      "state": "report",
+      "title": "Larsen TF·#23 ⁸¹Kr 연령 표",
+      "category": "연대·화산",
+      "scope": "Tarn Flat TF 및 Larsen #23",
+      "variables": "시료 깊이 · ⁸¹Kr 연령 범위 · ⁸⁵Kr 검출 한계",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=28",
+      "repository": "KOPRI Repository",
+      "identifier": "TSPE25100-027-12 · 표 1 · 2023년 선행보고서에도 수록"
+    },
+    {
+      "id": "elephant-report-em-b",
+      "site": "elephant",
+      "state": "report",
+      "title": "Elephant Moraine EM-B CO₂·CH₄ 프로파일",
+      "category": "기체·복합",
+      "scope": "EM-B · 2026년 공개 과제보고서",
+      "variables": "CO₂ 48개 구간 · CH₄ 18개 구간",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=39",
+      "repository": "KOPRI Repository",
+      "identifier": "TSPE25100-027-12 · 그림 19"
+    },
+    {
+      "id": "moore-report-aws",
+      "site": "moore",
+      "state": "report",
+      "title": "Moore Dome AWS 관측 항목과 센서 배치",
+      "category": "밀도·현장",
+      "scope": "2016년 1월 · 11.5 m 타워",
+      "variables": "기온 · 습도 · 기압 · 바람 · 복사 · 적설",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=262",
+      "repository": "KOPRI Repository",
+      "identifier": "PE14010·PE15010·PE16010 · 그림 3.2.7 및 표 3.2.3",
+      "note": "공개 보고서에는 설치 정보가 수록되어 있습니다. 관측 시계열 파일은 확인되지 않았습니다."
+    },
+    {
+      "id": "cpsw-report-gas-age",
+      "site": "cpsw",
+      "state": "report",
+      "title": "CPSW 메탄 깊이 프로파일과 기체연령 모델",
+      "category": "기체·복합",
+      "scope": "80–120 m · 41개 시료",
+      "variables": "CH₄ · 공기함량 · δ¹⁵N–N₂ 모델 · Δage",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=40",
+      "repository": "KOPRI Repository",
+      "identifier": "TSPE25100-027-12 · 그림 21–22",
+      "note": "2026년 공개 과제보고서의 기체연령 분석입니다."
     }
   ],
   "papers": [
@@ -1874,6 +2428,10 @@ window.atlasCatalog = {
     },
     "abstract": {
       "label": "공개 학회 초록",
+      "icon": "book"
+    },
+    "report": {
+      "label": "과제보고서 수록",
       "icon": "book"
     }
   }
@@ -3927,6 +4485,1762 @@ const atlasPublicData = {
       "url": "https://tc.copernicus.org/articles/16/2301/2022/tc-16-2301-2022-f02.png",
       "caption": "비교 분석에 사용한 Elephant Moraine Texas Bowl EM-D 위치입니다.",
       "license": "CC BY 4.0"
+    }
+  ],
+  "gv7-report-traces": [
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.24 · 희토류 패턴·농축지수",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=93",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "미량원소 농축지수와 비해염 황산염, 물동위원소의 깊이별 변화를 나란히 비교합니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.23 · 원소 농도",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=92",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "La, Y, Sb, Ba, Pu, Bi, Th, U 농도 및 δ¹⁸O 깊이 기록입니다."
+    }
+  ],
+  "gv7-report-ion-methods": [
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.21 · 외층 제거 시험",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=88",
+      "source": "https://repository.kopri.re.kr/handle/201206/9111",
+      "credit": "보고서 등록 정보",
+      "caption": "단면 바깥층부터 코어 내부까지 시료 내 이온 농도가 어떻게 달라지는지 비교합니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.22 · 상부 이온 및 동위원소",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=89",
+      "source": "https://repository.kopri.re.kr/handle/201206/9111",
+      "credit": "보고서 등록 정보",
+      "caption": "비해염 황산염, 해염 이온과 동위원소를 비교한 초기 층서 해석입니다."
+    }
+  ],
+  "hercules-report-density": [
+    {
+      "kind": "rows",
+      "label": "표 3.1.28 · 밀도와 깊이",
+      "source": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=213",
+      "credit": "보고서 표 원문",
+      "columns": [
+        "중간 깊이 (m)",
+        "밀도 (g cm⁻³)",
+        "시추 구간",
+        "구간 상단 (m)",
+        "구간 하단 (m)"
+      ],
+      "rows": [
+        [
+          0.1575,
+          0.316,
+          "1",
+          0,
+          0.315
+        ],
+        [
+          0.5175,
+          0.311,
+          "2_1",
+          0.315,
+          0.72
+        ],
+        [
+          0.915,
+          0.352,
+          "2_2",
+          0.72,
+          1.11
+        ],
+        [
+          1.2975,
+          0.372,
+          "3",
+          1.11,
+          1.485
+        ],
+        [
+          1.825,
+          0.388,
+          "4",
+          1.485,
+          2.165
+        ],
+        [
+          2.465,
+          0.406,
+          "5",
+          2.165,
+          2.765
+        ],
+        [
+          2.915,
+          0.409,
+          "6_1",
+          2.765,
+          3.065
+        ],
+        [
+          3.31,
+          0.4,
+          "6_2",
+          3.065,
+          3.555
+        ],
+        [
+          3.925,
+          0.421,
+          "7",
+          3.555,
+          4.295
+        ],
+        [
+          4.55,
+          0.438,
+          "8",
+          4.295,
+          4.805
+        ],
+        [
+          5.03,
+          0.429,
+          "9_1",
+          4.805,
+          5.255
+        ],
+        [
+          5.47,
+          0.471,
+          "9_2",
+          5.255,
+          5.685
+        ],
+        [
+          6.05,
+          0.478,
+          "10",
+          5.685,
+          6.415
+        ],
+        [
+          6.715,
+          0.489,
+          "11",
+          6.415,
+          7.015
+        ],
+        [
+          7.27,
+          0.494,
+          "12_1",
+          7.015,
+          7.525
+        ],
+        [
+          7.7,
+          0.5,
+          "12_2",
+          7.525,
+          7.875
+        ],
+        [
+          8.195,
+          0.5,
+          "13",
+          7.875,
+          8.515
+        ],
+        [
+          8.79,
+          0.521,
+          "14_1",
+          8.515,
+          9.065
+        ],
+        [
+          9.2,
+          0.466,
+          "14_2",
+          9.065,
+          9.335
+        ],
+        [
+          9.595,
+          0.517,
+          "15",
+          9.335,
+          9.855
+        ],
+        [
+          10.21,
+          0.504,
+          "16",
+          9.855,
+          10.565
+        ],
+        [
+          10.825,
+          0.522,
+          "17_1",
+          10.565,
+          11.085
+        ],
+        [
+          11.345,
+          0.531,
+          "17_2",
+          11.085,
+          11.605
+        ],
+        [
+          11.83,
+          0.527,
+          "18_1",
+          11.605,
+          12.055
+        ],
+        [
+          12.285,
+          0.535,
+          "18_2",
+          12.055,
+          12.515
+        ],
+        [
+          12.83,
+          0.533,
+          "19",
+          12.515,
+          13.145
+        ],
+        [
+          13.375,
+          0.545,
+          "20_1",
+          13.145,
+          13.605
+        ],
+        [
+          13.83,
+          0.534,
+          "20_2",
+          13.605,
+          14.055
+        ],
+        [
+          14.3,
+          0.55,
+          "21",
+          14.055,
+          14.545
+        ],
+        [
+          14.7925,
+          0.548,
+          "22_1",
+          14.545,
+          15.04
+        ],
+        [
+          15.29,
+          0.548,
+          "22_2",
+          15.04,
+          15.54
+        ],
+        [
+          15.77,
+          0.541,
+          "23_1",
+          15.54,
+          16
+        ],
+        [
+          16.23,
+          0.552,
+          "23_2",
+          16,
+          16.46
+        ],
+        [
+          16.73,
+          0.56,
+          "24",
+          16.46,
+          17
+        ],
+        [
+          17.23,
+          0.557,
+          "25_1",
+          17,
+          17.46
+        ],
+        [
+          17.6975,
+          0.555,
+          "25_2",
+          17.46,
+          17.935
+        ],
+        [
+          18.1675,
+          0.552,
+          "26_1",
+          17.935,
+          18.4
+        ],
+        [
+          18.63,
+          0.562,
+          "26_2",
+          18.4,
+          18.86
+        ],
+        [
+          19.17,
+          0.566,
+          "27",
+          18.86,
+          19.48
+        ],
+        [
+          19.725,
+          0.574,
+          "28_1",
+          19.48,
+          19.97
+        ],
+        [
+          20.2075,
+          0.572,
+          "28_2",
+          19.97,
+          20.445
+        ],
+        [
+          20.665,
+          0.583,
+          "29_1",
+          20.445,
+          20.885
+        ],
+        [
+          21.1125,
+          0.572,
+          "29_2",
+          20.885,
+          21.34
+        ],
+        [
+          21.565,
+          0.571,
+          "30_1",
+          21.34,
+          21.79
+        ],
+        [
+          22.01,
+          0.591,
+          "30_2",
+          21.79,
+          22.23
+        ],
+        [
+          22.4675,
+          0.581,
+          "31_1",
+          22.23,
+          22.705
+        ],
+        [
+          22.935,
+          0.583,
+          "31_2",
+          22.705,
+          23.165
+        ],
+        [
+          23.49,
+          0.579,
+          "32",
+          23.165,
+          23.815
+        ],
+        [
+          24.1175,
+          0.626,
+          "33",
+          23.815,
+          24.42
+        ],
+        [
+          24.63,
+          0.575,
+          "34_1",
+          24.42,
+          24.84
+        ],
+        [
+          25.045,
+          0.609,
+          "34_2",
+          24.84,
+          25.25
+        ],
+        [
+          25.4675,
+          0.596,
+          "35_1",
+          25.25,
+          25.685
+        ],
+        [
+          25.8925,
+          0.606,
+          "35_2",
+          25.685,
+          26.1
+        ],
+        [
+          26.335,
+          0.594,
+          "36",
+          26.1,
+          26.57
+        ],
+        [
+          26.88,
+          0.601,
+          "37",
+          26.57,
+          27.19
+        ],
+        [
+          27.48,
+          0.601,
+          "38",
+          27.19,
+          27.77
+        ],
+        [
+          28.005,
+          0.595,
+          "39",
+          27.77,
+          28.24
+        ],
+        [
+          28.4525,
+          0.609,
+          "40_1",
+          28.24,
+          28.665
+        ],
+        [
+          28.8825,
+          0.603,
+          "40_2",
+          28.665,
+          29.1
+        ],
+        [
+          29.38,
+          0.618,
+          "41",
+          29.1,
+          29.66
+        ],
+        [
+          29.875,
+          0.611,
+          "42_1",
+          29.66,
+          30.09
+        ],
+        [
+          30.3,
+          0.626,
+          "42_2",
+          30.09,
+          30.51
+        ],
+        [
+          30.73,
+          0.617,
+          "43_1",
+          30.51,
+          30.95
+        ],
+        [
+          31.17,
+          0.609,
+          "43_2",
+          30.95,
+          31.39
+        ],
+        [
+          31.595,
+          0.616,
+          "44_1",
+          31.39,
+          31.8
+        ],
+        [
+          32.005,
+          0.612,
+          "44_2",
+          31.8,
+          32.21
+        ],
+        [
+          32.425,
+          0.628,
+          "45",
+          32.21,
+          32.64
+        ],
+        [
+          32.915,
+          0.634,
+          "46",
+          32.64,
+          33.19
+        ],
+        [
+          33.58,
+          0.634,
+          "47",
+          33.19,
+          33.97
+        ],
+        [
+          34.35,
+          0.634,
+          "48",
+          33.97,
+          34.73
+        ],
+        [
+          34.9475,
+          0.624,
+          "49_1",
+          34.73,
+          35.165
+        ],
+        [
+          35.38,
+          0.624,
+          "49_2",
+          35.165,
+          35.595
+        ],
+        [
+          35.815,
+          0.625,
+          "50_1",
+          35.595,
+          36.035
+        ],
+        [
+          36.26,
+          0.642,
+          "50_2",
+          36.035,
+          36.485
+        ],
+        [
+          36.7085,
+          0.627,
+          "51_1",
+          36.485,
+          36.932
+        ],
+        [
+          37.157,
+          0.653,
+          "51_2",
+          36.932,
+          37.382
+        ],
+        [
+          37.602,
+          0.628,
+          "52_1",
+          37.382,
+          37.822
+        ],
+        [
+          38.0445,
+          0.644,
+          "52_2",
+          37.822,
+          38.267
+        ],
+        [
+          38.487,
+          0.628,
+          "53_1",
+          38.267,
+          38.707
+        ],
+        [
+          38.9295,
+          0.629,
+          "53_2",
+          38.707,
+          39.152
+        ],
+        [
+          39.3695,
+          0.635,
+          "54_1",
+          39.152,
+          39.587
+        ],
+        [
+          39.807,
+          0.649,
+          "54_2",
+          39.587,
+          40.027
+        ],
+        [
+          40.2255,
+          0.663,
+          "55_1",
+          40.027,
+          40.424
+        ],
+        [
+          40.629,
+          0.667,
+          "55_2",
+          40.424,
+          40.834
+        ],
+        [
+          41.0515,
+          0.659,
+          "56_1",
+          40.834,
+          41.269
+        ],
+        [
+          41.494,
+          0.651,
+          "56_2",
+          41.269,
+          41.719
+        ],
+        [
+          41.939,
+          0.647,
+          "57_1",
+          41.719,
+          42.159
+        ],
+        [
+          42.374,
+          0.658,
+          "57_2",
+          42.159,
+          42.589
+        ],
+        [
+          42.8125,
+          0.66,
+          "58_1",
+          42.589,
+          43.036
+        ],
+        [
+          43.2485,
+          0.656,
+          "58_2",
+          43.036,
+          43.461
+        ],
+        [
+          43.6795,
+          0.655,
+          "59_1",
+          43.461,
+          43.898
+        ],
+        [
+          44.113,
+          0.671,
+          "59_2",
+          43.898,
+          44.328
+        ],
+        [
+          44.543,
+          0.658,
+          "60_1",
+          44.328,
+          44.758
+        ],
+        [
+          44.9745,
+          0.672,
+          "60_2",
+          44.758,
+          45.191
+        ],
+        [
+          45.4075,
+          0.658,
+          "61_1",
+          45.191,
+          45.624
+        ],
+        [
+          45.8365,
+          0.662,
+          "61_2",
+          45.624,
+          46.049
+        ],
+        [
+          46.2675,
+          0.675,
+          "62_1",
+          46.049,
+          46.486
+        ],
+        [
+          46.7095,
+          0.658,
+          "62_2",
+          46.486,
+          46.933
+        ],
+        [
+          47.151,
+          0.671,
+          "63_1",
+          46.933,
+          47.369
+        ],
+        [
+          47.594,
+          0.647,
+          "63_2",
+          47.369,
+          47.819
+        ],
+        [
+          48.044,
+          0.67,
+          "64_1",
+          47.819,
+          48.269
+        ],
+        [
+          48.484,
+          0.673,
+          "64_2",
+          48.269,
+          48.699
+        ],
+        [
+          48.904,
+          0.674,
+          "65_1",
+          48.699,
+          49.109
+        ],
+        [
+          49.314,
+          0.681,
+          "65_2",
+          49.109,
+          49.519
+        ],
+        [
+          49.739,
+          0.688,
+          "66_1",
+          49.519,
+          49.959
+        ],
+        [
+          50.1765,
+          0.673,
+          "66_2",
+          49.959,
+          50.394
+        ],
+        [
+          50.605,
+          0.677,
+          "67_1",
+          50.394,
+          50.816
+        ],
+        [
+          51.0285,
+          0.687,
+          "67_2",
+          50.816,
+          51.241
+        ],
+        [
+          51.4565,
+          0.68,
+          "68_1",
+          51.241,
+          51.672
+        ],
+        [
+          51.892,
+          0.672,
+          "68_2",
+          51.672,
+          52.112
+        ],
+        [
+          52.3245,
+          0.685,
+          "69_1",
+          52.112,
+          52.537
+        ],
+        [
+          52.7445,
+          0.691,
+          "69_2",
+          52.537,
+          52.952
+        ],
+        [
+          53.1595,
+          0.685,
+          "70_1",
+          52.952,
+          53.367
+        ],
+        [
+          53.573,
+          0.7,
+          "70_2",
+          53.367,
+          53.779
+        ],
+        [
+          53.9755,
+          0.689,
+          "71_1",
+          53.779,
+          54.172
+        ],
+        [
+          54.372,
+          0.687,
+          "71_2",
+          54.172,
+          54.572
+        ],
+        [
+          54.782,
+          0.679,
+          "72_1",
+          54.572,
+          54.992
+        ],
+        [
+          55.197,
+          0.688,
+          "72_2",
+          54.992,
+          55.402
+        ],
+        [
+          55.6095,
+          0.71,
+          "73_1",
+          55.402,
+          55.817
+        ],
+        [
+          56.027,
+          0.702,
+          "73_2",
+          55.817,
+          56.237
+        ],
+        [
+          56.441,
+          0.685,
+          "74_1",
+          56.237,
+          56.645
+        ],
+        [
+          56.845,
+          0.687,
+          "74_2",
+          56.645,
+          57.045
+        ],
+        [
+          57.4425,
+          0.698,
+          "75",
+          57.045,
+          57.84
+        ],
+        [
+          58.22,
+          0.712,
+          "76",
+          57.84,
+          58.6
+        ],
+        [
+          58.805,
+          0.702,
+          "77_1",
+          58.6,
+          59.01
+        ],
+        [
+          59.22,
+          0.698,
+          "77_2",
+          59.01,
+          59.43
+        ],
+        [
+          59.6365,
+          0.708,
+          "78_1",
+          59.43,
+          59.843
+        ],
+        [
+          60.048,
+          0.71,
+          "78_2",
+          59.843,
+          60.253
+        ],
+        [
+          60.462,
+          0.712,
+          "79_1",
+          60.253,
+          60.671
+        ],
+        [
+          60.8785,
+          0.712,
+          "79_2",
+          60.671,
+          61.086
+        ],
+        [
+          61.296,
+          0.711,
+          "80_1",
+          61.086,
+          61.506
+        ],
+        [
+          61.7135,
+          0.705,
+          "80_2",
+          61.506,
+          61.921
+        ],
+        [
+          62.124,
+          0.705,
+          "81_1",
+          61.921,
+          62.327
+        ],
+        [
+          62.527,
+          0.716,
+          "81_2",
+          62.327,
+          62.727
+        ],
+        [
+          62.927,
+          0.717,
+          "82_1",
+          62.727,
+          63.127
+        ],
+        [
+          63.3295,
+          0.715,
+          "82_2",
+          63.127,
+          63.532
+        ],
+        [
+          63.932,
+          0.735,
+          "83",
+          63.532,
+          64.332
+        ],
+        [
+          64.537,
+          0.715,
+          "84_1",
+          64.332,
+          64.742
+        ],
+        [
+          64.942,
+          0.729,
+          "84_2",
+          64.742,
+          65.142
+        ],
+        [
+          65.342,
+          0.716,
+          "85_1",
+          65.142,
+          65.542
+        ],
+        [
+          65.742,
+          0.749,
+          "85_2",
+          65.542,
+          65.942
+        ],
+        [
+          66.337,
+          0.72,
+          "86",
+          65.942,
+          66.732
+        ],
+        [
+          67.057,
+          0.729,
+          "87",
+          66.732,
+          67.382
+        ],
+        [
+          67.5845,
+          0.712,
+          "88_1",
+          67.382,
+          67.787
+        ],
+        [
+          67.987,
+          0.717,
+          "88_2",
+          67.787,
+          68.187
+        ],
+        [
+          68.387,
+          0.726,
+          "89_1",
+          68.187,
+          68.587
+        ],
+        [
+          68.7995,
+          0.723,
+          "89_2",
+          68.587,
+          69.012
+        ],
+        [
+          69.212,
+          0.72,
+          "90_1",
+          69.012,
+          69.412
+        ],
+        [
+          69.6145,
+          0.733,
+          "90_2",
+          69.412,
+          69.817
+        ],
+        [
+          70.0195,
+          0.745,
+          "91_1",
+          69.817,
+          70.222
+        ],
+        [
+          70.417,
+          0.728,
+          "91_2",
+          70.222,
+          70.612
+        ],
+        [
+          70.802,
+          0.763,
+          "92_1",
+          70.612,
+          70.992
+        ],
+        [
+          71.192,
+          0.722,
+          "92_2",
+          70.992,
+          71.392
+        ],
+        [
+          71.602,
+          0.733,
+          "93_1",
+          71.392,
+          71.812
+        ],
+        [
+          72.022,
+          0.728,
+          "93_2",
+          71.812,
+          72.232
+        ],
+        [
+          72.427,
+          0.741,
+          "94_1",
+          72.232,
+          72.622
+        ],
+        [
+          72.817,
+          0.725,
+          "94_2",
+          72.622,
+          73.012
+        ],
+        [
+          73.2095,
+          0.731,
+          "95_1",
+          73.012,
+          73.407
+        ],
+        [
+          73.5995,
+          0.742,
+          "95_2",
+          73.407,
+          73.792
+        ],
+        [
+          73.9895,
+          0.746,
+          "96_1",
+          73.792,
+          74.187
+        ],
+        [
+          74.3795,
+          0.74,
+          "96_2",
+          74.187,
+          74.572
+        ],
+        [
+          74.7595,
+          0.747,
+          "97_1",
+          74.572,
+          74.947
+        ],
+        [
+          75.1345,
+          0.754,
+          "97_2",
+          74.947,
+          75.322
+        ],
+        [
+          75.512,
+          0.731,
+          "98_1",
+          75.322,
+          75.702
+        ],
+        [
+          75.892,
+          0.752,
+          "98_2",
+          75.702,
+          76.082
+        ],
+        [
+          76.3395,
+          0.757,
+          "99",
+          76.082,
+          76.597
+        ],
+        [
+          76.9595,
+          0.746,
+          "100",
+          76.597,
+          77.322
+        ],
+        [
+          77.7,
+          0.765,
+          "101",
+          77.322,
+          78.078
+        ],
+        [
+          78.455,
+          0.8,
+          "102",
+          78.078,
+          78.832
+        ],
+        [
+          79.1935,
+          0.776,
+          "103",
+          78.832,
+          79.555
+        ],
+        [
+          79.92,
+          0.785,
+          "104",
+          79.555,
+          80.285
+        ]
+      ],
+      "caption": "보고서 표 3.1.28의 측정값입니다. 깊이 표기만 cm에서 m로 환산했습니다.",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.83 · 펀 압축 모델",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=212",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "시추 구간의 실측 밀도와 밀도 기반 초기 모델을 비교한 그림입니다."
+    }
+  ],
+  "hercules-report-chronology": [
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.85 · 연대 모델 비교",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=219",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "물안정동위원소 연층계수와 해당 연대에 맞춘 펀 압축 모델의 깊이–연대 곡선입니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.84 · 물안정동위원소와 연층",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=218",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "약 4 cm 간격의 동위원소 측정과 보고서의 연층계수입니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.86 · 연층 기반 적설량",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=220",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "2019년 보고서의 연층 연대에 근거한 적설량 추정 자료입니다."
+    }
+  ],
+  "styx-report-firn-observations": [
+    {
+      "kind": "rows",
+      "label": "Table 1 · CO₂와 CH₄ 실측",
+      "source": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=27",
+      "credit": "보고서 표 원문",
+      "columns": [
+        "깊이 (m)",
+        "CO₂ (ppm)",
+        "CH₄ (ppb)"
+      ],
+      "rows": [
+        [
+          0,
+          395.78,
+          1780.59
+        ],
+        [
+          9.9,
+          395.35,
+          1781.35
+        ],
+        [
+          18.21,
+          393.84,
+          1776.5
+        ],
+        [
+          26.68,
+          392.25,
+          1768.04
+        ],
+        [
+          35.36,
+          390.16,
+          1759.78
+        ],
+        [
+          43.42,
+          388.42,
+          1754.89
+        ],
+        [
+          47.21,
+          387.9,
+          1752.51
+        ],
+        [
+          51.75,
+          382.15,
+          1741.04
+        ],
+        [
+          53.95,
+          375.7,
+          1724.76
+        ],
+        [
+          56.11,
+          356.89,
+          1656.58
+        ],
+        [
+          58.32,
+          338.52,
+          1520.06
+        ],
+        [
+          61.95,
+          312.35,
+          1085.89
+        ],
+        [
+          64.76,
+          305.18,
+          943.36
+        ]
+      ],
+      "caption": "보고서에 수록된 13개 깊이의 펀공기 농도입니다. Y축에서 CO₂와 CH₄를 바꿔 볼 수 있습니다.",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "kind": "rows",
+      "label": "δ¹⁵N–N₂ 실측과 불확도",
+      "source": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=26",
+      "credit": "보고서 표 원문",
+      "columns": [
+        "깊이 (m)",
+        "δ¹⁵N–N₂ (‰)",
+        "불확도 (‰)"
+      ],
+      "rows": [
+        [
+          0,
+          0.014,
+          0.003
+        ],
+        [
+          9.9,
+          0.09,
+          0.002
+        ],
+        [
+          18.21,
+          0.06,
+          0.002
+        ],
+        [
+          26.68,
+          0.098,
+          0.001
+        ],
+        [
+          35.36,
+          0.154,
+          0.001
+        ],
+        [
+          43.42,
+          0.201,
+          0.002
+        ],
+        [
+          47.21,
+          0.224,
+          0.001
+        ],
+        [
+          51.75,
+          0.24,
+          0.002
+        ],
+        [
+          53.95,
+          0.244,
+          0.001
+        ],
+        [
+          56.11,
+          0.249,
+          0.001
+        ],
+        [
+          58.32,
+          0.251,
+          0.001
+        ],
+        [
+          61.95,
+          0.249,
+          0.002
+        ],
+        [
+          64.76,
+          0.262,
+          0.001
+        ]
+      ],
+      "caption": "동일 깊이에서 보고된 질소 동위원소비와 표의 불확도를 함께 옮겼습니다.",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 20 · 온실기체 깊이 프로파일",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=25",
+      "source": "https://repository.kopri.re.kr/handle/201206/8947",
+      "credit": "보고서 등록 정보",
+      "caption": "보고서의 CO₂·CH₄ 원본 그림입니다."
+    }
+  ],
+  "styx-report-borehole": [
+    {
+      "kind": "rows",
+      "label": "깊이별 온도 실측",
+      "source": "https://repository.kopri.re.kr/bitstream/201206/8947/1/000000029849.pdf#page=25",
+      "credit": "보고서 표 원문",
+      "columns": [
+        "깊이 (m)",
+        "온도 (°C)"
+      ],
+      "rows": [
+        [
+          1,
+          -26.1
+        ],
+        [
+          2,
+          -29.2
+        ],
+        [
+          3,
+          -30.3
+        ],
+        [
+          4,
+          -31
+        ],
+        [
+          5,
+          -31.2
+        ],
+        [
+          6,
+          -31.2
+        ],
+        [
+          7,
+          -31.1
+        ],
+        [
+          8,
+          -31
+        ],
+        [
+          9,
+          -30.9
+        ],
+        [
+          10,
+          -30.7
+        ],
+        [
+          12,
+          -30.6
+        ],
+        [
+          15,
+          -30.5
+        ],
+        [
+          20,
+          -30.5
+        ],
+        [
+          30,
+          -30.4
+        ],
+        [
+          40,
+          -30.3
+        ],
+        [
+          50,
+          -30.2
+        ],
+        [
+          60,
+          -30.1
+        ],
+        [
+          70,
+          -30
+        ]
+      ],
+      "caption": "2차년도 과제보고서의 시추공 온도 18개 측정점입니다.",
+      "x": 0,
+      "y": 1
+    }
+  ],
+  "styx-report-firn-model": [
+    {
+      "kind": "pdf",
+      "label": "펀공기 농도 · 관측과 모델",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9049/1/000000031057.pdf#page=18",
+      "source": "https://repository.kopri.re.kr/handle/201206/9049",
+      "credit": "보고서 등록 정보",
+      "caption": "기체수송 모델 곡선과 관측점을 깊이별로 비교합니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "기체연령과 얼음연령",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9049/1/000000031057.pdf#page=21",
+      "source": "https://repository.kopri.re.kr/handle/201206/9049",
+      "credit": "보고서 등록 정보",
+      "caption": "펀의 확산과 포집에 의한 기체연령 분포와 얼음–기체 연령차를 다룹니다."
+    }
+  ],
+  "styx-report-trace-gas": [
+    {
+      "kind": "pdf",
+      "label": "그림 24–25 · CH₄와 밀도·공기함량",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11126/1/PE19040_TSPE19040-027-12_%EC%84%9C%EC%9A%B8%EB%8C%80_%EC%95%88%EC%A7%84%ED%98%B8_%EC%9B%90%EB%AC%B8.pdf#page=35",
+      "source": "https://repository.kopri.re.kr/handle/201206/11126",
+      "credit": "보고서 등록 정보",
+      "caption": "펀층의 물리적 성질과 CH₄ 농도를 비교합니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 26–27 · CO₂·N₂O와 공극별 기체연령",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11126/1/PE19040_TSPE19040-027-12_%EC%84%9C%EC%9A%B8%EB%8C%80_%EC%95%88%EC%A7%84%ED%98%B8_%EC%9B%90%EB%AC%B8.pdf#page=36",
+      "source": "https://repository.kopri.re.kr/handle/201206/11126",
+      "credit": "보고서 등록 정보",
+      "caption": "펀의 밀도와 CO₂·N₂O 관계, 열린 공극과 닫힌 공극의 기체연령을 대조합니다."
+    }
+  ],
+  "styx-report-cfa": [
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.49 · CFA 깊이 프로파일",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=120",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "용융액의 전기전도도와 입자 수 농도를 측정한 원문 그림입니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.50–51 · CFA와 개별 분석 비교",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=121",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "세부 구간의 전기전도도와 입자 기록을 비교합니다."
+    }
+  ],
+  "tourmaline-report-drilling": [
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.97–98 · 시추·밀도",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=239",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "시추 런의 깊이·누적 깊이와 펀 밀도·모터 전류를 확인할 수 있습니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.99 · 시추공 온도와 눈 밀도",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=240",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "그림의 온도는 보정 전 값입니다. 같은 쪽 본문에 검정 후 온도를 보고했습니다."
+    }
+  ],
+  "tourmaline-report-weather": [
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.92 · 캠프 기상 시계열",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=236",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "현장 캠프 기온·습도·풍향·풍속의 기간 내 변화를 보여줍니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.93–94 · 풍향장과 대기 수송",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=237",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "장보고기지와 시추 캠프의 바람을 비교하고 유입 공기 경로를 지도화했습니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 3.1.102 · 현장 수증기 관측",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/11132/1/PE19040_BSPE19040-081-12_%ED%97%88%EC%88%9C%EB%8F%84_%EC%9B%90%EB%AC%B8.pdf#page=242",
+      "source": "https://repository.kopri.re.kr/handle/201206/11132",
+      "credit": "보고서 등록 정보",
+      "caption": "Cavity ring-down 분광기를 사용한 수증기 관측 장비와 캠프 구성입니다."
+    }
+  ],
+  "larsen-report-gas-preservation": [
+    {
+      "kind": "pdf",
+      "label": "그림 17–18 · 온실기체와 Pb",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=38",
+      "source": "https://repository.kopri.re.kr/handle/201206/16886",
+      "credit": "보고서 등록 정보",
+      "caption": "온실기체 깊이 기록과 Pb 동위원소 분석 결과를 함께 비교합니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 10 · GPR 층서",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=30",
+      "source": "https://repository.kopri.re.kr/handle/201206/16886",
+      "credit": "보고서 등록 정보",
+      "caption": "블루아이스의 GPR 자료와 내부 층의 기울기입니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 12 · 표층 온실기체 프로파일",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=33",
+      "source": "https://repository.kopri.re.kr/handle/201206/16886",
+      "credit": "보고서 등록 정보",
+      "caption": "여러 천부 코어에서 깊이에 따른 기체 농도 변화를 비교합니다."
+    }
+  ],
+  "larsen-report-krypton": [
+    {
+      "kind": "rows",
+      "label": "표 1 · 시료별 ⁸¹Kr 측정 결과",
+      "source": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=28",
+      "credit": "보고서 표 원문",
+      "columns": [
+        "시료",
+        "시료 깊이 (m)",
+        "⁸¹Kr 연령 (ka)",
+        "⁸⁵Kr 상한 (dpm/cc)"
+      ],
+      "rows": [
+        [
+          "TF",
+          "7.98–11.925",
+          "9–41",
+          "< 1.2"
+        ],
+        [
+          "Larsen #23",
+          "7.11–10.40",
+          "14–43",
+          "< 0.7"
+        ]
+      ],
+      "caption": "각 깊이 구간을 합친 시료의 연령 범위입니다.",
+      "tableOnly": true
+    },
+    {
+      "kind": "pdf",
+      "label": "2023년 선행보고서 · 표 1",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/14547/1/000000002992_01.PDF#page=21",
+      "source": "https://repository.kopri.re.kr/handle/201206/14547",
+      "credit": "보고서 등록 정보",
+      "caption": "두 코어의 ⁸¹Kr 연령과 기체 추출 정보를 공개한 선행보고서입니다."
+    }
+  ],
+  "elephant-report-em-b": [
+    {
+      "kind": "pdf",
+      "label": "그림 19 · EM-B 온실기체",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=39",
+      "source": "https://repository.kopri.re.kr/handle/201206/16886",
+      "credit": "보고서 등록 정보",
+      "caption": "같은 EM-B 코어에서 관측된 CO₂·CH₄ 농도 변화를 깊이별로 확인할 수 있습니다."
+    }
+  ],
+  "moore-report-aws": [
+    {
+      "kind": "pdf",
+      "label": "그림 3.2.7 · 타워 센서 높이",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=261",
+      "source": "https://repository.kopri.re.kr/handle/201206/9111",
+      "credit": "보고서 등록 정보",
+      "caption": "타워의 센서 높이와 위치를 설명한 현장 기술 그림입니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "표 3.2.3 · AWS 센서와 측정 변수",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/9111/1/000000031350.pdf#page=262",
+      "source": "https://repository.kopri.re.kr/handle/201206/9111",
+      "credit": "보고서 등록 정보",
+      "caption": "측정 변수, 센서 모델과 배치 높이가 정리되어 있습니다."
+    }
+  ],
+  "cpsw-report-gas-age": [
+    {
+      "kind": "pdf",
+      "label": "그림 21 · CH₄ 측정과 기체연령 모델",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=40",
+      "source": "https://repository.kopri.re.kr/handle/201206/16886",
+      "credit": "보고서 등록 정보",
+      "caption": "측정한 깊이별 메탄 농도와 비교 연대·적설량 시나리오입니다."
+    },
+    {
+      "kind": "pdf",
+      "label": "그림 22 · δ¹⁵N–N₂ 모델",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/16886/1/TSPE25100-027-12.pdf#page=41",
+      "source": "https://repository.kopri.re.kr/handle/201206/16886",
+      "credit": "보고서 등록 정보",
+      "caption": "펀 압축과 bubble close-off를 고려한 질소 동위원소비 추정 곡선입니다."
     }
   ]
 };

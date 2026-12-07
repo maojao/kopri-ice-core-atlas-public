@@ -615,7 +615,7 @@ h1, h2, h3 { line-height: 1.2; }
 }
 .tag.open, .tag.published { background: #e4f5ef; color: #145e50; }
 .tag.request, .tag.prep { background: #fdf2df; color: #75501a; }
-.tag.internal { background: #f1f0f6; color: #585171; }
+.tag.internal, .tag.report { background: #f1f0f6; color: #585171; }
 .tag .icon { width: 13px; height: 13px; margin-right: 4px; }
 
 .list-intro { color: var(--muted); font-size: .875rem; margin-bottom: 9px; }
@@ -1571,7 +1571,7 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
     const {columns,rows}=table;
     const numeric=columns.flatMap((_,k)=>rows.some(row=>Number.isFinite(number(row[k])))?[k]:[]);
     const optionList=numeric.map(k=>'<option value="'+k+'">'+escape(columns[k])+'</option>').join('');
-    const shouldPlot=numeric.length>=2;
+    const shouldPlot=!config.tableOnly && numeric.length>=2;
     const maxRows=rows.length;
     host.innerHTML=(shouldPlot?'<div class="plot-controls"><label>X축 <select data-axis="x">'+optionList
       +'</select></label><label>Y축 <select data-axis="y">'+optionList+'</select></label></div>'
@@ -1772,8 +1772,11 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
 
   const buttonLabel=item=>{
     const view=get(item)[0];
-    return !view?'':view.kind==='figure'||view.kind==='pdf'?'논문 Figure 보기':
-      view.kind==='archive'?'공개 파일 보기':'그래프·표 보기';
+    if (!view) return '';
+    if (view.kind==='figure'||view.kind==='pdf') return item.state==='report'?'보고서 그림 보기':'논문 Figure 보기';
+    if (view.kind==='archive') return '공개 파일 보기';
+    if (view.tableOnly) return '보고서 표 보기';
+    return '그래프·표 보기';
   };
   return {get,show,buttonLabel};
 }
@@ -1846,17 +1849,23 @@ function renderDirectory() {
   ).join('');
 }
 
+function previewButton(item) {
+  const label = dataViewer.buttonLabel(item);
+  return label ? '<button type="button" class="button primary" data-preview="' + escape(item.id) + '">'
+    + icon('table') + escape(label) + '</button>' : '';
+}
+
 function dataCard(item, showSite = false) {
-  const previewLabel = dataViewer.buttonLabel(item);
-  const action = item.action || { open: '원자료 보기', record: '공개 등록 정보 보기', results: '출간 자료 열기' }[item.state];
+  const preview = previewButton(item);
+  const action = item.action || { open: '원자료 보기', record: '공개 등록 정보 보기', results: '출간 자료 열기', report: '보고서 해당 쪽 열기' }[item.state];
   const linkGlyph = item.state === 'open' ? 'download' : styles[item.state].icon;
   return '<article class="record"><div class="record-detail-row">' + statusTag(item.state)
     + (showSite ? siteLink(item.site) : '') + '</div><h3>' + escape(item.title) + '</h3>'
     + '<p>' + escape(item.scope) + ' · ' + escape(item.variables) + '</p>'
     + (item.repository ? '<p class="record-id">' + escape([item.repository, item.identifier].filter(Boolean).join(' · ')) + '</p>' : '')
     + (item.note ? '<p>' + escape(item.note) + '</p>' : '')
-    + (item.url || previewLabel ? '<div class="record-actions">'
-      + (previewLabel ? '<button type="button" class="button primary" data-preview="' + escape(item.id) + '">' + icon('table') + escape(previewLabel) + '</button>' : '')
+    + (item.url || preview ? '<div class="record-actions">'
+      + preview
       + (item.url ? external(item.url, icon(linkGlyph) + escape(action || '자료 열기'), 'button') : '') + '</div>' : '')
     + '</article>';
 }
@@ -1894,18 +1903,20 @@ function overview(site) {
     + '<button type="button" class="button" data-section="field">현장기록 보기</button></div>';
 }
 
-function renderFieldRecords(site) {
-  const records = site.fieldRecords || [];
-  if (!records.length) return '';
-  return '<section class="field-records" aria-label="활동보고서 및 현장자료">'
-    + '<h3>활동보고서 및 현장자료</h3>'
-    + (site.fieldReportNote ? infoNote(site.fieldReportNote) : '')
+function renderFieldRecords(records, title, note) {
+  if (!records?.length) return '';
+  return '<section class="field-records" aria-label="' + escape(title) + '">'
+    + '<h3>' + escape(title) + '</h3>'
+    + (note ? infoNote(note) : '')
     + '<div class="detail-list">' + records.map((record) =>
       '<article class="record field-record"><h4>' + escape(record.title) + '</h4>'
       + '<p class="record-id">' + escape(record.source) + '</p>'
       + fieldList(record.rows)
       + '<div class="record-actions">'
-      + external(record.url, icon('book') + escape(record.linkText), 'button') + '</div></article>'
+      + external(record.url, icon('book') + escape(record.linkText), 'button')
+      + external(record.archive, '보고서 등록 정보', 'button')
+      + previewButton(datasetById.get(record.previewId))
+      + '</div></article>'
     ).join('') + '</div></section>';
 }
 
@@ -1950,7 +1961,8 @@ function renderDetail() {
         ['현장 시즌', site.season], ['시추 기간', site.drillDates], ['시추 위치', site.coordinates],
         ['현장 참여', site.fieldTeam], ...site.fieldDetails
       ]) + (site.coordinateNote ? '<div class="coord-note">' + infoNote(site.coordinateNote) + '</div>' : '')
-      + renderFieldRecords(site)
+      + renderFieldRecords(site.fieldRecords, '활동보고서 및 현장자료', site.fieldReportNote)
+      + renderFieldRecords(site.projectReports, '과제보고서 및 기술자료')
       + sourceList([site.coordinateSource, ...site.sources.filter(s => s.url !== site.coordinateSource?.url)].filter(s => s?.url));
     }
   }
