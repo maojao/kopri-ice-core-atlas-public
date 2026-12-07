@@ -20,7 +20,7 @@ window.atlasCatalog = {
       "chronology": "1782–2013",
       "chronologyUnit": "CE",
       "drillDates": "2013/14 남극 하계",
-      "fieldTeam": "이탈리아·한국 공동 현장팀",
+      "fieldTeam": "강정호(한국측 현장조사책임), 곽호제(현장조사·시료 채취), 이탈리아 공동 시추팀",
       "summary": "Oates Coast에서 회수한 78 m GV7-C 코어입니다. 출간 연구는 물안정동위원소와 적설량으로 1782–2013 CE의 기후 신호를 분석했습니다.",
       "tags": [
         "물안정동위원소",
@@ -37,7 +37,33 @@ window.atlasCatalog = {
           "url": "https://doi.org/10.5194/esd-17-1799-2026"
         }
       ],
-      "coordinateNote": "GV7-C 연구의 70°41′ S · 158°52′ E를 사용합니다."
+      "coordinateNote": "GV7-C 연구의 70°41′ S · 158°52′ E를 사용합니다.",
+      "fieldRecords": [
+        {
+          "title": "2013/14 GV7 한·이탈리아 공동시추",
+          "source": "극지연구소 2013/2014 남극활동 보고서 · 제2장 제18절 · pp. 531–536",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=541",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "현장조사 기간",
+              "2013.11.09–2014.01.23. 보고서는 GV7 공동 시추 작업을 53일로 집계합니다."
+            ],
+            [
+              "접근 경로",
+              "Mario Zucchelli Station에서 Talos Dome까지 항공편, Talos Dome에서 GV7까지 육상 횡단으로 이동했습니다. 두 구간은 각각 약 250 km입니다."
+            ],
+            [
+              "GV7-C 현장 회수 길이",
+              "Swiss FS Inventor 천부 시추기로 80.40 m를 회수했습니다. Nyamgerel et al. (2026)은 연구에 사용한 GV7-C를 78 m 코어로 기재합니다."
+            ],
+            [
+              "동시 시료 채취",
+              "GV7-A·B 등도 별도로 회수했으며, GV7 지점의 깊이 3 m 눈구덩이에서 5 cm 간격으로 시료를 채취했습니다."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "hercules",
@@ -79,7 +105,30 @@ window.atlasCatalog = {
           "url": "https://kpdc.kopri.re.kr/search/e1b36e9e-98e7-4fd5-9351-f8398c0b11fe"
         }
       ],
-      "coordinateNote": "지도는 KPDC 등록 좌표를 사용합니다. Kim et al. (2025)은 도분 정밀도인 73°03′ S · 165°25′ E를 제시합니다."
+      "coordinateNote": "지도는 KPDC 등록 좌표를 사용합니다. Kim et al. (2025)은 도분 정밀도인 73°03′ S · 165°25′ E를 제시합니다.",
+      "fieldTeam": "허순도(현장조사책임), 한영철, 전성준, 정지웅, 주현태",
+      "fieldRecords": [
+        {
+          "title": "2015/16 Hercules Névé 시추 캠프",
+          "source": "극지연구소 2015/2016 남극활동 보고서 · 제2장 제7절 · pp. 534–539",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=546",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "조사 및 시추 기간",
+              "Hercules Névé와 Tarn Flat을 포함한 조사는 2015.12.05–2016.01.05에 진행했습니다. Hercules Névé의 시추일은 2015.12.11–12.15입니다."
+            ],
+            [
+              "코어 회수·운송",
+              "약 80 m 깊이에서 직경 약 10 cm의 코어를 회수했습니다. 현장에서 30–50 cm 길이로 절단·포장해 냉동 상태로 운송했습니다."
+            ],
+            [
+              "보조 조사",
+              "시추공 약 5 km 반경을 GPR로 조사하고, 2 m 눈구덩이 시료와 약 5 m 펀코어 두 개를 채취했습니다. 시추 지점에는 AWS를 설치했습니다."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "styx",
@@ -125,6 +174,73 @@ window.atlasCatalog = {
         {
           "label": "Han et al. (2015) · 시추 현장 기록",
           "url": "https://doi.org/10.14770/jgsk.2015.51.3.343"
+        },
+        {
+          "label": "2014/2015 남극활동 보고서 · 도서관 소장정보",
+          "url": "https://library.kopri.re.kr/search/detail/CATTOT000000029905"
+        }
+      ],
+      "fieldReportNote": "2014/2015 남극활동 보고서는 도서관 인쇄본 소장을 확인했습니다. 최초 시추 기록은 Han et al. (2015)의 공개 논문에서 확인했습니다.",
+      "fieldRecords": [
+        {
+          "title": "2014/15 Styx-M 최초 시추",
+          "source": "Han et al. (2015) · 지질학회지 51(3), pp. 343–355",
+          "url": "https://repository.kopri.re.kr/handle/201206/7358",
+          "linkText": "공개 논문 열기",
+          "rows": [
+            [
+              "시추 캠프",
+              "2014.12.10–2015.01.02. 장보고기지에서 약 3 t의 화물과 인력을 헬기로 수송했습니다."
+            ],
+            [
+              "코어 회수",
+              "20일 동안 300회 시추해 누적 210.5 m를 확보했습니다. 시추동 내부의 주간 온도가 높아 주로 야간에 작업했습니다."
+            ],
+            [
+              "시추 중 조치",
+              "104 m 부근에서 끼인 드릴을 에탄올로 회수한 뒤 시추를 재개했습니다."
+            ]
+          ]
+        },
+        {
+          "title": "2015/16 자동기상관측장치 설치",
+          "source": "극지연구소 2015/2016 남극활동 보고서 · 제2장 제7절 · pp. 537–539",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=549",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "기상 관측",
+              "Styx에 AWS를 설치하고 온도·풍향·습도·복사 센서와 이리듐 통신을 연결했습니다."
+            ]
+          ]
+        },
+        {
+          "title": "2016/17 시추공 온도 측정",
+          "source": "극지연구소 2016/2017 남극활동 보고서 · 제2장 제9절 · pp. 764–765, 773–776",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=784",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "현장 재방문",
+              "2016.12.04–12.09. 한영철·문장일·장영준·류영준이 참여한 팀이 2014/15 시추공에서 깊이별 온도를 측정했습니다."
+            ],
+            [
+              "후속 시료 및 장비",
+              "기존 시추공 50 m 이내에서 별도 펀코어 10.36 m와 3.70 m를 채취하고 AWS를 정비해 저장 자료를 회수했습니다."
+            ]
+          ]
+        },
+        {
+          "title": "2025/26 별도 상부 펀코어 조사",
+          "source": "극지연구소 2025/2026 남극활동 보고서(남극장보고과학기지 등) · 제2장 제11절 · pp. 281, 284",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "후속 시료",
+              "Styx의 73°51.078′ S · 163°41.143′ E에서 상부 펀코어를 따로 채취했습니다. 분석자료에 2025/26 시즌 등록 정보가 연결돼 있습니다."
+            ]
+          ]
         }
       ]
     },
@@ -163,7 +279,42 @@ window.atlasCatalog = {
           "url": "https://kpdc.kopri.re.kr/search/f41679ed-db16-4684-962d-c68ea8b48019"
         }
       ],
-      "coordinateNote": "지도는 KPDC 주요 이온 자료의 등록 좌표를 사용합니다."
+      "coordinateNote": "지도는 KPDC 주요 이온 자료의 등록 좌표를 사용합니다.",
+      "fieldTeam": "홍상범(현장조사책임), KOPRI·서울대·이화여대·한국산악회 공동 조사팀",
+      "fieldRecords": [
+        {
+          "title": "2018/19 Tourmaline Plateau · Lola AWS 지점 시추",
+          "source": "극지연구소 2018/2019 남극활동 보고서 · 제2장 제5절 · pp. 620–630",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=636",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "지점 선정",
+              "2014년과 2018년 11월의 GPR 자료를 대조해 시추 위치를 정했습니다. 보고서 좌표는 74°09.716′ S · 163°27.096′ E입니다."
+            ],
+            [
+              "시추 기록",
+              "Geotech 천부시추기로 약 63 m를 시추했고 보고서는 62.58 m의 밀도 자료 이용을 기록합니다. KPDC 등록 설명은 약 60 m로 표기합니다."
+            ],
+            [
+              "보조 관측",
+              "2018.12.20에 2.45 m 눈구덩이 시료를 채취했습니다. 별도 펀코어와 기상·수증기 안정동위원소·에어로졸 자료를 확보하고 2019.01.26에 시추공 온도를 측정했습니다."
+            ]
+          ]
+        },
+        {
+          "title": "2025/26 별도 상부 펀코어 채취",
+          "source": "극지연구소 2025/2026 남극활동 보고서(남극장보고과학기지 등) · 제2장 제11절 · pp. 281, 284",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "후속 시료",
+              "2025/26 시즌에 74°09.750′ S · 163°23.502′ E에서 별도 상부 펀코어를 채취했습니다."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "melbourne",
@@ -179,8 +330,8 @@ window.atlasCatalog = {
       "lon": 164.53165,
       "coordinates": "74.231300° S · 164.531650° E",
       "fieldDetails": [],
-      "drillDates": "2025.12.11–12.18",
-      "summary": "Mt. Melbourne Saddle에서 2025/26 시즌에 회수한 코어입니다. KPDC에 시추일지와 밀도 자료가 등록되어 있습니다.",
+      "drillDates": "2025.12.12–12.17",
+      "summary": "Mt. Melbourne Saddle에서 2025/26 시즌에 회수한 80.7 m 코어입니다. 활동보고서의 현장 기록과 KPDC의 시추일지·밀도 자료 등록 정보를 볼 수 있습니다.",
       "tags": [
         "시추일지",
         "밀도"
@@ -199,7 +350,31 @@ window.atlasCatalog = {
           "url": "https://kpdc.kopri.re.kr/search/84a5163a-7cd7-41fa-81f6-7afd2456fe75"
         }
       ],
-      "coordinateNote": "지도는 KPDC 시추일지의 등록 좌표를 사용합니다. Mt. Melbourne Peak에도 별도의 코어 기록이 있습니다."
+      "coordinateNote": "지도는 KPDC 시추일지의 등록 좌표를 사용합니다. Mt. Melbourne Peak에도 별도의 코어 기록이 있습니다.",
+      "fieldTeam": "홍상범(현장조사책임), 정혜진, 장채원, 문장일, 박하동(안전 지원)",
+      "depth": "80.7",
+      "fieldRecords": [
+        {
+          "title": "2025/26 Mt. Melbourne Saddle 천부 시추",
+          "source": "극지연구소 2025/2026 남극활동 보고서(남극장보고과학기지 등) · 제2장 제11절 · pp. 278–287",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=288",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "캠프 및 시추 일정",
+              "12월 11일 캠프와 장비를 설치했습니다. 낮 기온이 높아 12일 새벽부터 17일 새벽까지 주로 야간에 시추했습니다. KPDC 시추일지 등록 기간은 12월 11–18일입니다."
+            ],
+            [
+              "회수 및 보관",
+              "Geotech 천부시추기로 80.7 m를 확보했습니다. 현장에서 길이·무게·두께를 잰 뒤 포장해 장보고기지의 냉동 컨테이너에 보관했습니다."
+            ],
+            [
+              "현장 관찰",
+              "약 39, 69, 70 m에서 테프라로 해석한 입자층을 보고했습니다. 인근에서 2.35 m 눈구덩이 시료를 채취하고 눈 밀도를 측정했습니다."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "larsen",
@@ -237,7 +412,42 @@ window.atlasCatalog = {
           "url": "https://doi.org/10.5194/tc-16-2301-2022"
         }
       ],
-      "coordinateNote": "지도는 Jang et al. (2017)의 TF 시추 지점을 표시합니다."
+      "coordinateNote": "지도는 Jang et al. (2017)의 TF 시추 지점을 표시합니다.",
+      "fieldTeam": "허순도(현장조사책임), 한영철, 전성준, 정지웅, 주현태 · 북빅토리아랜드 조사팀",
+      "fieldRecords": [
+        {
+          "title": "2015/16 Tarn Flat 블루아이스 TF 시추",
+          "source": "극지연구소 2015/2016 남극활동 보고서 · 제2장 제7절 · pp. 534–538",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=546",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "회수 및 운송",
+              "고기후용 청빙 확보 가능성을 확인하는 예비 조사에서 핸드오거로 약 12 m의 TF 코어를 회수해 냉동 상태로 운송했습니다."
+            ],
+            [
+              "시추 위치",
+              "74°55′48.50″ S · 161°34′10.00″ E. 보고서와 Jang et al. (2017)이 같은 TF 시추 지점을 기록합니다."
+            ]
+          ]
+        },
+        {
+          "title": "2018/19 Larsen 후속 지구물리·시료 조사",
+          "source": "극지연구소 2018/2019 남극활동 보고서 · 제2장 제5절 · pp. 624, 629, 632–633",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=645",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "후속 조사",
+              "2019년 1월 Larsen에서 GPR과 표층 청빙 채취를 수행했습니다. 1월 11일에는 약 10 m 길이의 후속 코어를 핸드오거로 채취했습니다."
+            ],
+            [
+              "횡단 채취",
+              "약 900 m 구간에서 20–30 m 간격으로 약 2 m 길이의 코어를 채취했습니다. 2016년 TF 코어와 별도의 시료입니다."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "elephant",
@@ -254,7 +464,7 @@ window.atlasCatalog = {
       "coordinates": "76.253° S · 156.562° E",
       "fieldDetails": [],
       "depth": "10.14",
-      "drillDates": "2016.12.13",
+      "drillDates": "2016.12.13–12.14 · EM-C·EM-D 공동 작업",
       "summary": "Elephant Moraine Texas Bowl의 EM-D 코어입니다. Lee et al. (2022)에 CH₄와 CO₂ 비교 분석 결과가 수록되어 있습니다.",
       "tags": [
         "블루아이스",
@@ -274,7 +484,42 @@ window.atlasCatalog = {
           "url": "https://www.jgsk.or.kr/_common/do.php?a=full&aidx=11488&b=&bidx=866"
         }
       ],
-      "coordinateNote": "EM-D의 보고 좌표입니다. Main Icefield 및 EM-K는 별도 시료입니다."
+      "coordinateNote": "EM-D의 보고 좌표입니다. Main Icefield 및 EM-K는 별도 시료입니다.",
+      "fieldTeam": "한영철(현장조사책임), 문장일, 장영준, 류영준",
+      "fieldRecords": [
+        {
+          "title": "2015/16 블루아이스 지역 기상관측",
+          "source": "극지연구소 2015/2016 남극활동 보고서 · 제2장 제7절 · pp. 537–539",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=549",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "지역 관측",
+              "Elephant Moraine 청빙 조사 지역에 자동기상관측장치(AWS)를 설치했습니다."
+            ]
+          ]
+        },
+        {
+          "title": "2016/17 Elephant Moraine 청빙 시추",
+          "source": "극지연구소 2016/2017 남극활동 보고서 · 제2장 제9절 · pp. 764–772",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=775",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "현장 조사",
+              "6차례 현장 방문에서 여러 깊이의 청빙 코어를 채취하고 약 4 km의 GPR 측선을 조사했습니다."
+            ],
+            [
+              "EM-D 작업",
+              "12월 13–14일 EM-B의 북쪽과 남쪽 약 3 m 지점에서 각각 EM-D와 EM-C를 핸드오거로 시추했습니다. 회수 깊이는 EM-D 10.14 m, EM-C 6.705 m였습니다."
+            ],
+            [
+              "별도 시료",
+              "EM-B는 11월 26–28일에 10.155 m를, EM-K는 12월 14일에 5.45 m를 회수했습니다."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "vk22",
@@ -312,6 +557,33 @@ window.atlasCatalog = {
         {
           "label": "Ro et al. (2025) · Methods 및 화산재 조성",
           "url": "https://doi.org/10.1038/s43247-025-02797-x"
+        },
+        {
+          "label": "2021/2022 남극활동 보고서(남극세종과학기지 등) · 도서관 소장정보",
+          "url": "https://library.kopri.re.kr/search/detail/CATTOT000000055492"
+        }
+      ],
+      "fieldReportNote": "2021/2022 남극활동 보고서의 세종·보스토크편은 원문 열람 권한이 필요합니다. 시추 기록은 Ro et al. (2025)의 공개 논문에서 확인했습니다.",
+      "fieldRecords": [
+        {
+          "title": "2021/22 Vostok VK22 시추 및 현장 처리",
+          "source": "Ro et al. (2025) · Communications Earth & Environment, Methods ‘Ice-core drilling and processing’",
+          "url": "https://doi.org/10.1038/s43247-025-02797-x",
+          "linkText": "공개 논문 열기",
+          "rows": [
+            [
+              "시추 캠페인",
+              "한국·러시아 공동연구로 2021년 12월 Vostok Station 인근에서 경량 기계식 오거를 사용해 길이 30.18 m, 직경 약 7.5 cm의 펀코어를 회수했습니다."
+            ],
+            [
+              "현장 측정·운송",
+              "Vostok의 빙하학 실험실에서 코어 전 구간의 전기전도도(ECM)를 측정했습니다. 코어를 길이 방향으로 나누고 절반을 KOPRI로 운송했습니다."
+            ],
+            [
+              "운송 기록",
+              "운송 중 융해로 손상된 9.94–17.96 m 구간은 논문 분석에서 제외됐습니다."
+            ]
+          ]
         }
       ]
     },
@@ -335,8 +607,8 @@ window.atlasCatalog = {
         ]
       ],
       "depth": "150",
-      "drillDates": "2024년 1월",
-      "fieldTeam": "RAICA 공동 현장팀",
+      "drillDates": "2024.01.11–01.17",
+      "fieldTeam": "한영철(현장조사책임), 문장일·장채원(KOPRI), Peter Neff·Julia Andreasen(University of Minnesota), Vikram Goel(NCPOR 레이더 탐사), 황석연(현장 안전)",
       "summary": "서남극 Canisteo Peninsula의 남서쪽 RAICA 시추 지점입니다. USAP-DC에서 시추 좌표를, KPDC에서 시추일지와 분석자료의 등록 정보를 확인할 수 있습니다.",
       "tags": [
         "RAICA",
@@ -354,6 +626,40 @@ window.atlasCatalog = {
         {
           "label": "Neff (2025) · USAP-DC RAICA 시추 좌표",
           "url": "https://www.usap-dc.org/view/dataset/602014"
+        }
+      ],
+      "fieldRecords": [
+        {
+          "title": "2023/24 RAICA Canisteo SW 시추",
+          "source": "극지연구소 2023/2024 남극활동 보고서(아라온) · 제2장 제7절 · pp. 283–291",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=291",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "CPSW 코어",
+              "분빙계 남서쪽 한국 시추 지점에서 약 150 m를 회수했습니다. 현장에서 코어 길이·무게·두께와 시추기 운전 조건을 기록했습니다."
+            ],
+            [
+              "항해 및 시추 일정",
+              "아라온 조사 기간은 2023.12.26–2024.02.15입니다. 1월 8일 메인캠프를 설치했고, 기상이 나아진 1월 11일 밤부터 17일까지 시추했습니다."
+            ],
+            [
+              "캠프 위치",
+              "Canisteo Peninsula 분빙계 양쪽에 메인캠프로부터 약 500 m씩 떨어진 두 시추공을 운용했습니다."
+            ],
+            [
+              "지상 레이더 탐사",
+              "인도 NCPOR 연구진과 2024.01.12–01.18에 스노모빌로 약 280 km의 측선을 조사했습니다."
+            ],
+            [
+              "보고서 제목과 본문",
+              "제7절 제목에는 Martin Peninsula가 쓰였습니다. 본문 §6에는 시추 지점이 Canisteo Peninsula SW·NE로 명시됩니다."
+            ],
+            [
+              "별도 표층 시료",
+              "1월 19일 한국 시추 지점 부근에서 약 1 m 눈구덩이 시료와 약 3 m 핸드오거 펀코어를 채취했습니다."
+            ]
+          ]
         }
       ]
     },
@@ -374,7 +680,7 @@ window.atlasCatalog = {
       "depth": "10.11",
       "chronology": "2012–2016",
       "chronologyUnit": "CE",
-      "drillDates": "2016년 1월",
+      "drillDates": "2016.01.21–01.23 현장조사 중",
       "summary": "서남극 Amundsen Sea 연안 Moore Dome의 적설 코어입니다. Shin et al. (2025)은 과산화수소와 해양 유래 이온 등의 계절 변동을 이용해 2012–2016 CE 연대를 구했습니다.",
       "tags": [
         "물안정동위원소",
@@ -395,7 +701,30 @@ window.atlasCatalog = {
           "url": "https://doi.org/10.1080/00288306.2025.2510383"
         }
       ],
-      "coordinateNote": "지도는 2016년 시추한 적설 코어의 KPDC 등록 좌표를 사용합니다. 2012년 눈구덩이는 별도 시료입니다."
+      "coordinateNote": "지도는 2016년 시추한 적설 코어의 KPDC 등록 좌표를 사용합니다. 2012년 눈구덩이는 별도 시료입니다.",
+      "fieldTeam": "Moore Dome·Lindsey Island 현장 방문팀 4명",
+      "fieldRecords": [
+        {
+          "title": "2015/16 아문젠해 항차 · Moore Dome",
+          "source": "극지연구소 2015/2016 남극활동 보고서 · 제2장 제30절 대기기상학 · p. 726",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000000762/SERVICE/000000000762_01.PDF#page=738",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "현장 활동",
+              "1월 21일 11시부터 23일 16시까지 약 53시간. 기상 때문에 후보지에서 북서쪽으로 약 8 km 옮겨 작업했습니다."
+            ],
+            [
+              "펀코어 시추",
+              "18회 시추해 현장 보고치 10.10 m를 회수했습니다. Shin et al. (2025)의 코어 길이 표기는 10.11 m입니다."
+            ],
+            [
+              "자동기상관측장치",
+              "높이 약 11.5 m의 AWS를 세웠고, 그 남동쪽 약 230 m에서 코어를 시추했습니다. 기상 여건으로 GPR은 수행하지 못했습니다."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "cpne",
@@ -407,21 +736,21 @@ window.atlasCatalog = {
       "season": "2023/24",
       "class": "firn",
       "group": "west",
-      "lat": null,
-      "lon": null,
-      "coordinates": "USAP-DC 좌표 파일 참조",
+      "lat": -73.7713,
+      "lon": -102.1865,
+      "coordinates": "73°46.278′ S · 102°11.190′ W",
       "fieldDetails": [],
       "depth": "150",
-      "drillDates": "2024년 1월",
-      "fieldTeam": "RAICA 공동 현장팀",
+      "drillDates": "2024.01.11–01.17",
+      "fieldTeam": "한영철(현장조사책임), 문장일·장채원(KOPRI), Peter Neff·Julia Andreasen(University of Minnesota), Vikram Goel(NCPOR 레이더 탐사), 황석연(현장 안전)",
       "summary": "Canisteo Peninsula의 북동쪽 RAICA 코어입니다. 두 시추 지점의 좌표가 USAP-DC의 RAICA_IceCore_Locations.xlsx에 수록되어 있습니다.",
       "tags": [
         "RAICA",
         "공개 시추 좌표"
       ],
       "coordinateSource": {
-        "label": "Neff (2025) · USAP-DC RAICA 시추 좌표",
-        "url": "https://www.usap-dc.org/view/dataset/602014"
+        "label": "2023/2024 남극활동 보고서(아라온) · 제2장 제7절 p. 286",
+        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=294"
       },
       "sources": [
         {
@@ -429,7 +758,37 @@ window.atlasCatalog = {
           "url": "https://www.usap-dc.org/view/dataset/602014"
         }
       ],
-      "coordinateNote": "공개 워크북에서 코어 ID별 좌표를 대조한 후 지도에 표시할 수 있습니다."
+      "coordinateNote": "보고서 §6에 기재된 Canisteo Peninsula NE(US)의 위·경도를 지도에 사용합니다.",
+      "fieldRecords": [
+        {
+          "title": "2023/24 RAICA Canisteo NE 시추",
+          "source": "극지연구소 2023/2024 남극활동 보고서(아라온) · 제2장 제7절 · pp. 283–291",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003228/SERVICE/000000003228_01.PDF#page=291",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "CPNE 코어",
+              "분빙계 북동쪽 미국 시추 지점에서 약 150 m를 회수했습니다. 보고서 좌표는 73°46.278′ S · 102°11.190′ W입니다."
+            ],
+            [
+              "항해 및 시추 일정",
+              "아라온 조사 기간은 2023.12.26–2024.02.15입니다. 1월 8일 메인캠프를 설치했고, 기상이 나아진 1월 11일 밤부터 17일까지 시추했습니다."
+            ],
+            [
+              "캠프 위치",
+              "Canisteo Peninsula 분빙계 양쪽에 메인캠프로부터 약 500 m씩 떨어진 두 시추공을 운용했습니다."
+            ],
+            [
+              "지상 레이더 탐사",
+              "인도 NCPOR 연구진과 2024.01.12–01.18에 스노모빌로 약 280 km의 측선을 조사했습니다."
+            ],
+            [
+              "보고서 제목과 본문",
+              "제7절 제목에는 Martin Peninsula가 쓰였습니다. 본문 §6에는 시추 지점이 Canisteo Peninsula SW·NE로 명시됩니다."
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "melbourne-peak",
@@ -460,6 +819,25 @@ window.atlasCatalog = {
         {
           "label": "KPDC-00003244 · Mt. Melbourne Peak 적설 코어",
           "url": "https://kpdc.kopri.re.kr/search/821ef164-ca18-4c95-8d74-64840bae5d50"
+        }
+      ],
+      "fieldTeam": "홍상범(현장조사책임), 정혜진, 장채원, 문장일, 박하동(안전 지원) · 상부 펀코어 조사팀",
+      "fieldRecords": [
+        {
+          "title": "2025/26 Mt. Melbourne Peak 상부 펀코어 채취",
+          "source": "극지연구소 2025/2026 남극활동 보고서(남극장보고과학기지 등) · 제2장 제11절 · pp. 279, 281, 284",
+          "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291",
+          "linkText": "보고서 해당 쪽 열기",
+          "rows": [
+            [
+              "현장 위치",
+              "보고서에 Peak 채취 지점으로 74°21.148′ S · 164°41.193′ E가 기록됐습니다. KPDC에는 6.4 m 코어로 등록됐습니다."
+            ],
+            [
+              "채취와 운송",
+              "북빅토리아랜드 상부 펀코어 조사팀이 헬기로 접근해 Dolphin형 핸드오거를 사용했습니다. 코어는 현장에서 절단·포장해 장보고기지로 옮겨 냉동 보관했습니다."
+            ]
+          ]
         }
       ]
     }
