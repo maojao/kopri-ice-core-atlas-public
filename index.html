@@ -23,7 +23,7 @@
   --firn: #85def0;
   --blue: #edb177;
   --radius: 18px;
-  --panel-height: clamp(460px, calc(100svh - 233px), 560px);
+  --panel-height: clamp(460px, calc(100svh - 152px), 620px);
   --shadow: 0 8px 26px rgba(20, 55, 80, .065);
 }
 
@@ -79,27 +79,26 @@ h1, h2, h3 { line-height: 1.2; }
   max-width: 1536px;
   padding: 0 clamp(18px, 3.5vw, 54px);
   margin: auto;
-  min-height: 72px;
+  min-height: 57px;
   display: flex;
   align-items: stretch;
   justify-content: space-between;
   gap: 1rem;
 }
-.brand { display: inline-flex; align-items: center; gap: 12px; flex: 0 0 auto; color: var(--ink); }
+.brand-heading { display: flex; flex: 0 0 auto; }
+.brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); }
 .brand-symbol {
   display: grid;
-  width: 42px;
-  height: 42px;
+  width: 32px;
+  height: 32px;
   place-items: center;
   background: #102c44;
   color: #c6f3fb;
-  border-radius: 12px;
+  border-radius: 8px;
   box-shadow: 0 3px 8px #102c4424;
 }
 .brand-symbol svg { stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.brand-type { line-height: 1.15; display: grid; gap: 5px; }
-.brand-type strong { font-size: 1.1rem; letter-spacing: -.035em; font-weight: 780; }
-.brand-type small { font-size: .64rem; font-weight: 760; letter-spacing: .08em; color: #526d81; }
+.brand-type { font-size: 1.08rem; letter-spacing: -.035em; font-weight: 780; white-space: nowrap; }
 .top-nav { display: flex; align-items: stretch; gap: 28px; }
 .top-nav a {
   position: relative;
@@ -126,53 +125,7 @@ h1, h2, h3 { line-height: 1.2; }
 }
 
 .shell { max-width: 1536px; padding: 0 clamp(18px, 3.5vw, 54px); margin: auto; }
-.hero {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 29px 0 21px;
-}
-.region-kicker {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin-bottom: 8px;
-  color: #266a7e;
-  font-size: .75rem;
-  font-weight: 780;
-  letter-spacing: .13em;
-}
-.region-kicker span { width: 19px; height: 2px; border-radius: 5px; background: #2193a6; }
-.region-kicker i { width: 3px; height: 3px; border-radius: 50%; background: #4b8298; }
-.hero h1, .catalog-hero h1 {
-  font-size: clamp(2rem, 3.5vw, 3.25rem);
-  font-weight: 820;
-  letter-spacing: -.066em;
-  line-height: 1.15;
-}
-.hero p, .catalog-hero p { margin-top: 9px; color: var(--muted); font-size: 1rem; }
-.hero-stats {
-  flex: 0 0 auto;
-  display: flex;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  box-shadow: 0 2px 10px #244b6b07;
-  background: #ffffffcd;
-}
-.hero-stats a {
-  min-width: 98px;
-  padding: 12px 13px 11px;
-  display: grid;
-  justify-items: center;
-  gap: 3px;
-  color: var(--ink);
-}
-.hero-stats a + a { border-left: 1px solid var(--line); }
-.hero-stats a:hover { background: var(--soft); }
-.hero-stats strong { font-size: 1.55rem; font-variant-numeric: tabular-nums; line-height: 1.1; font-weight: 810; }
-.hero-stats span { font-size: .8125rem; font-weight: 670; color: var(--muted); }
+#map-view { padding-top: 14px; }
 
 .explorer {
   display: grid;
@@ -180,6 +133,7 @@ h1, h2, h3 { line-height: 1.2; }
   align-items: stretch;
   gap: 18px;
 }
+.explorer:has(> .detail[hidden]) .map-panel { grid-column: 1 / -1; }
 .map-panel, .detail { min-width: 0; height: var(--panel-height); border-radius: var(--radius); box-shadow: var(--shadow); }
 .map-panel { overflow: hidden; position: relative; background: #102d4a; }
 .map-viewport {
@@ -677,7 +631,7 @@ h1, h2, h3 { line-height: 1.2; }
 .sources a:hover { text-decoration: underline; }
 .empty-state { padding: 18px; border: 1px dashed #bbd1df; border-radius: 10px; color: var(--muted); background: #ffffff90; }
 
-.catalog-hero { padding: 40px 0 23px; }
+.catalog-heading { padding: 22px 0 13px; font-size: clamp(1.35rem, 2.6vw, 1.9rem); font-weight: 810; letter-spacing: -.045em; }
 .filter-panel {
   display: grid;
   grid-template-columns: minmax(185px, 1.55fr) minmax(120px, 1fr) minmax(110px, .85fr) minmax(110px, .85fr);
@@ -759,19 +713,13 @@ dialog::backdrop { background: #071e36aa; }
 .preview-table th:first-child, .preview-table td:first-child { text-align: left; }
 .preview-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 
-@media (min-width: 1560px) {
-  :root { --panel-height: clamp(470px, calc(100svh - 240px), 602px); }
-}
 @media (max-width: 1090px) {
   .explorer { grid-template-columns: minmax(0, 1.55fr) minmax(342px, 1fr); gap: 13px; }
   .site-directory { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .hero-stats a { min-width: 82px; padding-inline: 10px; }
 }
 @media (max-width: 790px) {
-  .topbar-inner { min-height: 62px; }
   .top-nav { gap: 13px; }
   .top-nav .icon { display: none; }
-  .hero { padding-block: 27px 16px; }
   .explorer { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .map-panel { height: clamp(400px, 77vw, 540px); }
   .detail { height: auto; min-height: 320px; }
@@ -780,20 +728,13 @@ dialog::backdrop { background: #071e36aa; }
   .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 575px) {
-  .topbar-inner { flex-wrap: wrap; padding-top: 11px; gap: 6px; }
-  .brand-symbol { width: 34px; height: 34px; border-radius: 9px; }
-  .brand-symbol svg { width: 21px; height: 21px; }
-  .brand-type strong { font-size: 1.02rem; }
-  .brand-type small { font-size: .58rem; }
-  .top-nav { width: 100%; justify-content: flex-start; gap: 19px; min-height: 37px; }
-  .top-nav a { font-size: .875rem; }
-  .hero { display: block; padding-top: 21px; }
-  .hero h1 { font-size: clamp(1.8rem, 7.4vw, 2.54rem); }
-  .hero p { margin-top: 4px; }
-  .hero-stats { margin-top: 11px; }
-  .hero-stats a { flex: 1 1 0; min-width: 0; padding: 7px 5px; }
-  .hero-stats strong { font-size: 1.27rem; }
-  .hero-stats span { font-size: .75rem; }
+  .topbar-inner { min-height: 50px; flex-wrap: wrap; gap: 0 10px; padding-inline: clamp(10px, 3vw, 16px); }
+  .brand { min-height: 39px; }
+  .brand-symbol { display: none; }
+  .brand-type { font-size: .91rem; }
+  .top-nav { gap: 8px; min-height: 40px; }
+  .top-nav a { font-size: .8rem; padding-inline: 2px; }
+  #map-view { padding-top: 9px; }
   .map-search { top: 11px; left: 11px; width: min(180px, calc(100% - 65px)); }
   .map-controls { top: 11px; right: 11px; }
   .map-controls button { width: 34px; height: 35px; }
@@ -811,7 +752,7 @@ dialog::backdrop { background: #071e36aa; }
   .site-card-icon { width: 26px; height: 26px; }
   .site-card-icon .icon { width: 16px; height: 16px; }
   .site-card-meta { font-size: .75rem; }
-  .catalog-hero { padding-top: 24px; }
+  .catalog-heading { padding-top: 15px; }
   .filter-panel, .filter-panel.paper-filters { grid-template-columns: 1fr 1fr; padding: 8px; gap: 7px; }
   .filter-panel label:first-child { grid-column: 1 / -1; }
   .catalog-grid { grid-template-columns: minmax(0, 1fr); }
@@ -978,15 +919,17 @@ dialog::backdrop { background: #071e36aa; }
   <a class="skip-link" href="#main">본문으로 이동</a>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#map" aria-label="Ice Core Atlas 홈">
-        <span class="brand-symbol" aria-hidden="true">
-          <svg width="25" height="25" viewBox="0 0 24 24" fill="none">
-            <ellipse cx="12" cy="5.5" rx="6" ry="2.5"/>
-            <path d="M6 5.5v12.9c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6V5.5M6 9.8c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5M6 14.2c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5"/>
-          </svg>
-        </span>
-        <span class="brand-type"><strong>Ice Core Atlas</strong><small>KOREA POLAR RESEARCH INSTITUTE</small></span>
-      </a>
+      <h1 class="brand-heading">
+        <a class="brand" href="#map">
+          <span class="brand-symbol" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none">
+              <ellipse cx="12" cy="5.5" rx="6" ry="2.5"/>
+              <path d="M6 5.5v12.9c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6V5.5M6 9.8c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5M6 14.2c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5"/>
+            </svg>
+          </span>
+          <span class="brand-type">KOPRI 빙하코어 아틀라스</span>
+        </a>
+      </h1>
       <nav class="top-nav" aria-label="아틀라스 메뉴">
         <a href="#map" data-nav="map" aria-current="page"><span data-icon="map"></span>지점 지도</a>
         <a href="#data" data-nav="data"><span data-icon="database"></span>분석자료</a>
@@ -997,20 +940,7 @@ dialog::backdrop { background: #071e36aa; }
 
   <main id="main" class="shell">
     <noscript><p class="empty-state">지도와 자료 목록을 사용하려면 JavaScript를 활성화해 주세요.</p></noscript>
-    <section id="map-view" aria-labelledby="page-heading">
-      <div class="hero">
-        <div class="hero-copy">
-          <div class="region-kicker"><span></span> ANTARCTICA <i></i> PUBLIC RESEARCH ARCHIVE</div>
-          <h1 id="page-heading">남극 빙하코어 아틀라스</h1>
-          <p>시추 지점, 공개 분석자료, 출간 논문</p>
-        </div>
-        <div class="hero-stats" aria-label="아틀라스 등록 현황">
-          <a href="#directory"><strong id="core-count"></strong><span>시추 지점</span></a>
-          <a href="#data"><strong id="data-count"></strong><span>분석자료</span></a>
-          <a href="#papers"><strong id="paper-count"></strong><span>출간 논문</span></a>
-        </div>
-      </div>
-
+    <section id="map-view" aria-label="시추 지점 탐색">
       <div class="explorer">
         <section class="map-panel" aria-label="남극 빙하코어 지도">
           <div id="map-viewport" class="map-viewport" tabindex="0" aria-label="지도. 방향키로 이동하고 더하기 또는 빼기로 확대하거나 축소합니다.">
@@ -1055,7 +985,7 @@ dialog::backdrop { background: #071e36aa; }
           </div>
         </section>
 
-        <aside id="core-detail" class="detail" aria-label="선택 지점 정보" tabindex="-1">
+        <aside id="core-detail" class="detail" aria-label="선택 지점 정보" tabindex="-1" hidden>
           <div id="core-head" class="core-head"></div>
           <label id="sample-filter" class="sample-filter" hidden>
             <span>시료</span>
@@ -1096,11 +1026,7 @@ dialog::backdrop { background: #071e36aa; }
     </section>
 
     <section id="data-view" aria-labelledby="data-heading" hidden>
-      <div class="catalog-hero">
-        <div class="region-kicker"><span></span> ICE CORE ATLAS</div>
-        <h1 id="data-heading" tabindex="-1">분석자료</h1>
-        <p>코어별로 분석 범위와 원자료 접근 방법을 확인하세요.</p>
-      </div>
+      <h2 id="data-heading" class="catalog-heading">분석자료</h2>
       <div class="filter-panel" aria-label="분석자료 필터">
         <label class="filter-query"><span data-icon="search"></span><span class="sr-only">분석자료 검색</span>
           <input type="search" id="data-query" placeholder="변수, 자료명 또는 DOI 검색">
@@ -1113,11 +1039,7 @@ dialog::backdrop { background: #071e36aa; }
     </section>
 
     <section id="papers-view" aria-labelledby="papers-heading" hidden>
-      <div class="catalog-hero">
-        <div class="region-kicker"><span></span> ICE CORE ATLAS</div>
-        <h1 id="papers-heading" tabindex="-1">연구성과</h1>
-        <p>지점별 논문 · 출간 연도 최신순</p>
-      </div>
+      <h2 id="papers-heading" class="catalog-heading">연구성과</h2>
       <div class="filter-panel paper-filters" aria-label="연구성과 필터">
         <label class="filter-query"><span data-icon="search"></span><span class="sr-only">논문 검색</span>
           <input type="search" id="paper-query" placeholder="제목, 저자 또는 DOI 검색">
@@ -1145,7 +1067,7 @@ dialog::backdrop { background: #071e36aa; }
   <dialog id="data-preview" aria-labelledby="preview-title">
     <div id="preview-content"></div>
   </dialog>
-  <script src="./catalog.js?v=20261208-records"></script>
+  <script src="./catalog.js?v=20261208-compact"></script>
 <script>
 function placeAtlasMapLabels(points, bounds, blocked) {
   const space = 5;
@@ -1336,9 +1258,7 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, currentSite
         button.addEventListener('click',() => {
           if (entry.item.group) {
             region(entry.item.group);
-            const preferred = sites().find(s => s.id===currentSite() && s.group===entry.item.group);
-            const first = sites().find(s => s.group===entry.item.group && located(s));
-            if (!preferred && first) selectSite(first.id,'map');
+            viewport.focus({preventScroll:true});
           } else selectSite(entry.item.id,'map');
         });
         markerLayer.append(button);
@@ -1869,7 +1789,7 @@ const statusTag = (key) => '<span class="tag ' + key + '">' + icon(styles[key].i
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const desktop = window.matchMedia('(min-width: 791px)');
 
-let selected = 'styx';
+let selected = null;
 let selectedTab = 'overview';
 let selectedSample = '';
 let view = 'map';
@@ -2014,6 +1934,8 @@ function renderFieldRecords(records, title, note) {
 
 function renderDetail(recordId = '') {
   const site = siteById.get(selected);
+  el('core-detail').hidden = !site;
+  if (!site) return;
   const status = el('core-head');
   const panel = el('core-content');
   const isCore = Boolean(site.class);
@@ -2098,9 +2020,6 @@ function selectFilters(id, initial, values) {
 }
 
 function updateCatalogMenus() {
-  el('core-count').textContent = cores.length;
-  el('data-count').textContent = datasets.length;
-  el('paper-count').textContent = papers.filter((paper) => paper.state === 'published').length;
   const siteOptions = cores.map((c) => [c.id, c.name]);
   selectFilters('data-site', '전체 지점', siteOptions);
   selectFilters('paper-site', '전체 지점', siteOptions);
@@ -2198,7 +2117,7 @@ function selectSite(id, origin) {
 }
 
 function selectTab(tab, focus) {
-  if (!tabs.includes(tab)) return;
+  if (!siteById.get(selected)?.class || !tabs.includes(tab)) return;
   selectedTab = tab;
   const target = siteRoute(selected, tab, '', selectedSample);
   history.replaceState(null, '', target);
@@ -2219,6 +2138,7 @@ el('core-tabs').addEventListener('keydown', (event) => {
 });
 
 el('core-sample').addEventListener('change', ({target}) => {
+  if (!selected) return;
   selectedSample = target.value;
   history.replaceState(null, '', siteRoute(selected, selectedTab, '', selectedSample));
   renderDetail();
@@ -2230,13 +2150,14 @@ let firstRoute = true;
 function applyRoute() {
   const [path, options = ''] = location.hash.slice(1).split('?');
   const [route, site, tab, recordId] = path.split('/');
-  if (route === 'main') return;
+  if (route === 'main' && !firstRoute) return;
   const priorView = view;
   const priorSite = selected;
   view = ['map', 'data', 'papers'].includes(route) ? route : 'map';
+  const linkedSite = view === 'map' ? siteById.get(site) : undefined;
   if (view === 'map') {
-    if (siteById.has(site)) selected = site;
-    selectedTab = tabs.includes(tab) && siteById.get(selected).class ? tab : 'overview';
+    selected = linkedSite?.id ?? null;
+    selectedTab = linkedSite?.class && tabs.includes(tab) ? tab : 'overview';
     const sample = sampleById.get(new URLSearchParams(options).get('sample'));
     selectedSample = sample?.site === selected ? sample.id : '';
   }
@@ -2246,18 +2167,17 @@ function applyRoute() {
     else link.removeAttribute('aria-current');
   });
   if (view === 'map') {
-    const linkedSite = siteById.get(site);
+    renderDetail(recordId);
     const mapRegion = el('map-region').value;
     const outsideRegion = linkedSite && priorSite !== selected && mapRegion !== 'all' && mapRegion !== linkedSite.group;
-    if (linkedSite && (priorView !== 'map' || firstRoute || outsideRegion)) terrain.region(linkedSite.group);
+    if (!linkedSite || priorView !== 'map' || firstRoute || outsideRegion) terrain.region(linkedSite?.group || 'all');
     else terrain.render();
-    renderDetail(recordId);
     renderDirectory();
   } else {
     renderCatalog(view);
   }
   firstRoute = false;
-  if (priorView !== view && !recordId) window.scrollTo(0, 0);
+  if (!recordId && (priorView !== view || (route === 'map' && !linkedSite))) window.scrollTo(0, 0);
   if (route === 'directory') requestAnimationFrame(() => el('directory').scrollIntoView({ block: 'start' }));
 }
 

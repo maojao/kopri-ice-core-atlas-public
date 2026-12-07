@@ -59,7 +59,7 @@ window.atlasCatalog = {
             ],
             [
               "동시 시료 채취",
-              "GV7-A·B 등도 별도로 회수했으며, GV7 지점의 깊이 3 m 눈구덩이에서 5 cm 간격으로 시료를 채취했습니다."
+              "GV7-A·B 등도 별도로 회수했으며, GV7 지점의 깊이 3 m Snow Pit에서 5 cm 간격으로 시료를 채취했습니다."
             ]
           ],
           "id": "gv7-2013-14-drilling",
@@ -148,7 +148,7 @@ window.atlasCatalog = {
         {
           "id": "gv7-caiazzo-samples",
           "name": "GV7 계절 적설 비교 시료",
-          "kind": "눈구덩이·펀코어",
+          "kind": "Snow Pit·펀코어",
           "source": {
             "label": "Caiazzo et al. (2017)",
             "url": "https://doi.org/10.1016/j.chemosphere.2017.02.115"
@@ -228,7 +228,7 @@ window.atlasCatalog = {
             ],
             [
               "보조 조사",
-              "시추공 약 5 km 반경을 GPR로 조사하고, 2 m 눈구덩이 시료와 약 5 m 펀코어 두 개를 채취했습니다. 시추 지점에는 AWS를 설치했습니다."
+              "시추공 약 5 km 반경을 GPR로 조사하고, 2 m Snow Pit 시료와 약 5 m 펀코어 두 개를 채취했습니다. 시추 지점에는 AWS를 설치했습니다."
             ]
           ],
           "id": "hercules-2015-16-drilling",
@@ -579,7 +579,7 @@ window.atlasCatalog = {
         },
         {
           "id": "styx-snowpit",
-          "name": "Styx 눈구덩이",
+          "name": "Styx Snow Pit",
           "kind": "눈 시료",
           "source": {
             "label": "Nyamgerel et al. (2021)",
@@ -684,7 +684,7 @@ window.atlasCatalog = {
             ],
             [
               "보조 관측",
-              "2018.12.20에 2.45 m 눈구덩이 시료를 채취했습니다. 별도 펀코어와 기상·수증기 안정동위원소·에어로졸 자료를 확보하고 2019.01.26에 시추공 온도를 측정했습니다."
+              "2018.12.20에 2.45 m Snow Pit 시료를 채취했습니다. 별도 펀코어와 기상·수증기 안정동위원소·에어로졸 자료를 확보하고 2019.01.26에 시추공 온도를 측정했습니다."
             ]
           ],
           "id": "tourmaline-2018-19-drilling",
@@ -723,7 +723,7 @@ window.atlasCatalog = {
             ],
             [
               "시추공과 표층",
-              "2019년 1월 26일 온도 측정에서 약 7 m에서 −30.0 °C를 보고했습니다. 한 눈구덩이의 3 cm 간격 측정 밀도는 0.27–0.47 g cm⁻³였습니다."
+              "2019년 1월 26일 온도 측정에서 약 7 m에서 −30.0 °C를 보고했습니다. 한 Snow Pit의 3 cm 간격 측정 밀도는 0.27–0.47 g cm⁻³였습니다."
             ],
             [
               "밀도 모델",
@@ -840,7 +840,7 @@ window.atlasCatalog = {
             ],
             [
               "현장 관찰",
-              "약 39, 69, 70 m에서 테프라로 해석한 입자층을 보고했습니다. 인근에서 2.35 m 눈구덩이 시료를 채취하고 눈 밀도를 측정했습니다."
+              "약 39, 69, 70 m에서 테프라로 해석한 입자층을 보고했습니다. 인근에서 2.35 m Snow Pit 시료를 채취하고 눈 밀도를 측정했습니다."
             ]
           ],
           "id": "melbourne-saddle-2025-26-drilling",
@@ -865,7 +865,7 @@ window.atlasCatalog = {
         },
         {
           "id": "melbourne-saddle-snowpit",
-          "name": "Saddle 눈구덩이",
+          "name": "Saddle Snow Pit",
           "kind": "눈 시료",
           "season": "2025/26",
           "depth": "2.35 m",
@@ -1385,7 +1385,7 @@ window.atlasCatalog = {
             ],
             [
               "별도 표층 시료",
-              "1월 19일 한국 시추 지점 부근에서 약 1 m 눈구덩이 시료와 약 3 m 핸드오거 펀코어를 채취했습니다."
+              "1월 19일 한국 시추 지점 부근에서 약 1 m Snow Pit 시료와 약 3 m 핸드오거 펀코어를 채취했습니다."
             ]
           ],
           "id": "cpsw-2023-24-drilling",
@@ -1439,7 +1439,7 @@ window.atlasCatalog = {
         },
         {
           "id": "cpsw-snowpit",
-          "name": "CPSW 눈구덩이",
+          "name": "CPSW Snow Pit",
           "kind": "눈 시료",
           "season": "2023/24",
           "depth": "약 1 m",
@@ -1503,7 +1503,7 @@ window.atlasCatalog = {
           "url": "https://doi.org/10.1080/00288306.2025.2510383"
         }
       ],
-      "coordinateNote": "지도는 2016년 시추한 적설 코어의 KPDC 등록 좌표를 사용합니다. 2012년 눈구덩이는 별도 시료입니다.",
+      "coordinateNote": "지도는 2016년 시추한 적설 코어의 KPDC 등록 좌표를 사용합니다. 2012년 Snow Pit는 별도 시료입니다.",
       "fieldTeam": "Moore Dome·Lindsey Island 현장 방문팀 4명",
       "fieldRecords": [
         {
@@ -1585,7 +1585,7 @@ window.atlasCatalog = {
         },
         {
           "id": "moore-2012-snowpit",
-          "name": "Moore Dome 2012 눈구덩이",
+          "name": "Moore Dome 2012 Snow Pit",
           "kind": "눈 시료",
           "season": "2011/12",
           "depth": "2.5 m",
@@ -2753,9 +2753,9 @@ window.atlasCatalog = {
         "cpsw-snowpit"
       ],
       "state": "record",
-      "title": "CPSW 눈구덩이 물안정동위원소",
+      "title": "CPSW Snow Pit 물안정동위원소",
       "category": "물안정동위원소",
-      "scope": "2023/24 별도 눈구덩이",
+      "scope": "2023/24 별도 Snow Pit",
       "variables": "물안정동위원소",
       "url": "https://kpdc.kopri.re.kr/search/2e73e784-d8ab-4d8b-b8fd-42c673d75e0f",
       "repository": "KPDC",
