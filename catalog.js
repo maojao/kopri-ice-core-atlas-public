@@ -599,6 +599,22 @@ window.atlasCatalog = {
       "fieldReportNote": "2014/2015 남극활동 보고서는 도서관 인쇄본 소장을 확인했습니다. 최초 시추 기록은 Han et al. (2015)의 공개 논문에서 확인했습니다.",
       "fieldRecords": [
         {
+          "id": "styx-2025-26-sampling-table",
+          "title": "2025/26 상부 펀코어 채취표",
+          "source": "홍상범 · 2025/26 하계연구 현장활동 발표자료 · 2번 슬라이드",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv",
+          "linkText": "전체 채취표 8건 보기 (CSV)",
+          "rows": [
+            [
+              "Styx Glacier",
+              "2025.12.04 · 회수 길이 8.07 m (807 cm) · 73°51.078′ S · 163°41.143′ E · KPDC 표기 8.1 m"
+            ]
+          ],
+          "sampleIds": [
+            "styx-2025-firn"
+          ]
+        },
+        {
           "title": "2014/15 Styx-M 최초 시추",
           "source": "Han et al. (2015) · 지질학회지 51(3), pp. 343–355",
           "url": "https://repository.kopri.re.kr/handle/201206/7358",
@@ -894,7 +910,7 @@ window.atlasCatalog = {
           "name": "Styx 2025/26 추가 펀코어",
           "kind": "펀코어",
           "season": "2025/26",
-          "depth": "8.1 m",
+          "depth": "8.07 m",
           "coordinates": "73°51.078′ S · 163°41.143′ E",
           "source": {
             "label": "KPDC 등록 정보",
@@ -906,7 +922,9 @@ window.atlasCatalog = {
           "locationSource": {
             "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
-          }
+          },
+          "drillDate": "2025.12.04",
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다. KPDC에는 8.1 m로 표기됩니다."
         }
       ],
       "depthSource": {
@@ -956,6 +974,22 @@ window.atlasCatalog = {
       "coordinateNote": "지도는 KPDC 주요 이온 자료의 등록 좌표를 사용합니다.",
       "fieldTeam": "홍상범(현장조사책임), KOPRI·서울대·이화여대·한국산악회 공동 조사팀",
       "fieldRecords": [
+        {
+          "id": "tourmaline-2025-26-sampling-table",
+          "title": "2025/26 상부 펀코어 채취표",
+          "source": "홍상범 · 2025/26 하계연구 현장활동 발표자료 · 2번 슬라이드",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv",
+          "linkText": "전체 채취표 8건 보기 (CSV)",
+          "rows": [
+            [
+              "Tourmaline Plateau",
+              "2025.12.04 · 회수 길이 4.27 m (427 cm) · 74°09.750′ S · 163°23.502′ E"
+            ]
+          ],
+          "sampleIds": [
+            "tourmaline-2025"
+          ]
+        },
         {
           "title": "2018/19 Tourmaline Plateau · Lola AWS 지점 시추",
           "source": "극지연구소 2018/2019 남극활동 보고서 · 제2장 제5절 · pp. 620–630",
@@ -1084,7 +1118,10 @@ window.atlasCatalog = {
           },
           "lat": -74.1625,
           "lon": 163.3917,
-          "mapName": "Tourmaline · 2025/26"
+          "mapName": "Tourmaline · 2025/26",
+          "drillDate": "2025.12.04",
+          "depth": "4.27 m",
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
         },
         {
           "id": "tourmaline-2018-auger-a",
@@ -1219,6 +1256,27 @@ window.atlasCatalog = {
       "fieldTeam": "홍상범(현장조사책임), 정혜진, 장채원, 문장일, 박하동(안전 지원)",
       "depth": "80.7",
       "fieldRecords": [
+        {
+          "id": "melbourne-2025-26-sampling-table",
+          "title": "2025/26 상부 펀코어 채취표",
+          "source": "홍상범 · 2025/26 하계연구 현장활동 발표자료 · 2번 슬라이드",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv",
+          "linkText": "전체 채취표 8건 보기 (CSV)",
+          "rows": [
+            [
+              "Mt. Melbourne West Pole",
+              "2025.11.24 · 회수 길이 7.12 m (712 cm) · 74°13.890′ S · 164°31.103′ E"
+            ],
+            [
+              "Mt. Melbourne South Mid-point",
+              "2025.12.02 · 회수 길이 8.12 m (812 cm) · 74°25.165′ S · 164°46.710′ E"
+            ]
+          ],
+          "sampleIds": [
+            "melbourne-2025-west",
+            "melbourne-2025-south"
+          ]
+        },
         {
           "title": "2025/26 Mt. Melbourne Saddle 천부 시추",
           "source": "극지연구소 2025/2026 남극활동 보고서(남극장보고과학기지 등) · 제2장 제11절 · pp. 278–287",
@@ -1376,7 +1434,10 @@ window.atlasCatalog = {
             "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
           },
-          "locationNote": "보고서의 Mt. Melbourne camp (west pole) 채취 위치입니다."
+          "locationNote": "보고서의 Mt. Melbourne camp (west pole) 채취 위치입니다.",
+          "drillDate": "2025.11.24",
+          "depth": "7.12 m",
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
         },
         {
           "id": "melbourne-2025-south",
@@ -1391,7 +1452,10 @@ window.atlasCatalog = {
             "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
           },
-          "locationNote": "2025/26 시즌 남쪽 중간 지점에서 별도로 채취했습니다."
+          "locationNote": "2025/26 시즌 남쪽 중간 지점에서 별도로 채취했습니다.",
+          "drillDate": "2025.12.02",
+          "depth": "8.12 m",
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
         }
       ],
       "depthSource": {
@@ -1415,7 +1479,7 @@ window.atlasCatalog = {
       "fieldDetails": [],
       "depth": "11.925",
       "drillDates": "2016.01.03",
-      "summary": "Larsen 블루아이스 지역의 Tarn Flat 시추공 TF입니다. Lee et al. (2022)의 후속 코어 및 횡단 조사 자료는 같은 지역의 비교 자료로 볼 수 있습니다.",
+      "summary": "Larsen 블루아이스 지역의 Tarn Flat 시추공 TF입니다. Lee et al. (2022)의 후속 코어 및 횡단 조사 자료는 같은 지역의 비교 자료로 볼 수 있습니다. 2025/26의 4.46 m 상부 펀코어도 시료 목록에서 확인할 수 있습니다.",
       "tags": [
         "블루아이스",
         "물안정동위원소",
@@ -1438,6 +1502,22 @@ window.atlasCatalog = {
       "coordinateNote": "지도는 Jang et al. (2017)의 TF 시추 지점을 표시합니다.",
       "fieldTeam": "허순도(현장조사책임), 한영철, 전성준, 정지웅, 주현태 · 북빅토리아랜드 조사팀",
       "fieldRecords": [
+        {
+          "id": "larsen-2025-26-sampling-table",
+          "title": "2025/26 상부 펀코어 채취표",
+          "source": "홍상범 · 2025/26 하계연구 현장활동 발표자료 · 2번 슬라이드",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv",
+          "linkText": "전체 채취표 8건 보기 (CSV)",
+          "rows": [
+            [
+              "Larsen Glacier",
+              "2025.12.01 · 회수 길이 4.46 m (446 cm) · 74°55.868′ S · 161°32.131′ E"
+            ]
+          ],
+          "sampleIds": [
+            "larsen-2025-firn"
+          ]
+        },
         {
           "title": "2015/16 Tarn Flat 블루아이스 TF 시추",
           "source": "극지연구소 2015/2016 남극활동 보고서 · 제2장 제7절 · pp. 534–538",
@@ -1565,6 +1645,23 @@ window.atlasCatalog = {
             "label": "PANGAEA 946202",
             "url": "https://doi.pangaea.de/10.1594/PANGAEA.946202"
           }
+        },
+        {
+          "id": "larsen-2025-firn",
+          "name": "Larsen Glacier 2025/26 상부 펀코어",
+          "mapName": "Larsen · 2025/26",
+          "kind": "펀코어",
+          "season": "2025/26",
+          "lat": -74.9311333,
+          "lon": 161.5355167,
+          "coordinates": "74°55.868′ S · 161°32.131′ E",
+          "source": {
+            "label": "홍상범 발표자료 채취표 전사",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "drillDate": "2025.12.01",
+          "depth": "4.46 m",
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
         }
       ],
       "depthSource": {
@@ -2248,9 +2345,9 @@ window.atlasCatalog = {
       "lon": 164.686561,
       "coordinates": "74.352494° S · 164.686561° E",
       "fieldDetails": [],
-      "depth": "6.4",
-      "drillDates": "2025/26 남극 하계",
-      "summary": "Mt. Melbourne Peak의 6.4 m 적설 코어입니다. KPDC에 약 4 cm 간격의 물안정동위원소 자료가 등록되어 있습니다.",
+      "depth": "6.44",
+      "drillDates": "2025.11.27",
+      "summary": "Mt. Melbourne Peak에서 회수한 6.44 m 펀코어입니다. KPDC에는 6.4 m로 표기되며, 약 4 cm 간격의 물안정동위원소 자료가 등록돼 있습니다.",
       "tags": [
         "물안정동위원소",
         "적설 코어"
@@ -2267,6 +2364,22 @@ window.atlasCatalog = {
       ],
       "fieldTeam": "홍상범(현장조사책임), 정혜진, 장채원, 문장일, 박하동(안전 지원) · 상부 펀코어 조사팀",
       "fieldRecords": [
+        {
+          "id": "melbourne-peak-2025-26-sampling-table",
+          "title": "2025/26 상부 펀코어 채취표",
+          "source": "홍상범 · 2025/26 하계연구 현장활동 발표자료 · 2번 슬라이드",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv",
+          "linkText": "전체 채취표 8건 보기 (CSV)",
+          "rows": [
+            [
+              "Mt. Melbourne Peak",
+              "2025.11.27 · 회수 길이 6.44 m (644 cm) · 74°21.148′ S · 164°41.193′ E · KPDC 표기 6.4 m"
+            ]
+          ],
+          "sampleIds": [
+            "melbourne-peak-2025"
+          ]
+        },
         {
           "title": "2025/26 Mt. Melbourne Peak 상부 펀코어 채취",
           "source": "극지연구소 2025/2026 남극활동 보고서(남극장보고과학기지 등) · 제2장 제11절 · pp. 279, 281, 284",
@@ -2294,17 +2407,19 @@ window.atlasCatalog = {
           "name": "Peak 2025/26",
           "primary": true,
           "season": "2025/26",
-          "depth": "6.4 m",
+          "depth": "6.44 m",
           "kind": "적설·빙하코어",
           "source": {
             "label": "KPDC-00003244 · Mt. Melbourne Peak 적설 코어",
             "url": "https://kpdc.kopri.re.kr/search/821ef164-ca18-4c95-8d74-64840bae5d50"
-          }
+          },
+          "drillDate": "2025.11.27",
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다. KPDC에는 6.4 m로 표기됩니다."
         }
       ],
       "depthSource": {
-        "label": "현장기록",
-        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
+        "label": "홍상범 발표자료 채취표 전사",
+        "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
       }
     },
     {
@@ -2344,7 +2459,10 @@ window.atlasCatalog = {
           "source": {
             "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
-          }
+          },
+          "drillDate": "2025.11.23",
+          "depth": "8.07 m",
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
         },
         {
           "id": "browning-2019-auger",
@@ -2361,6 +2479,22 @@ window.atlasCatalog = {
         }
       ],
       "fieldRecords": [
+        {
+          "id": "browning-pass-2025-26-sampling-table",
+          "title": "2025/26 상부 펀코어 채취표",
+          "source": "홍상범 · 2025/26 하계연구 현장활동 발표자료 · 2번 슬라이드",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv",
+          "linkText": "전체 채취표 8건 보기 (CSV)",
+          "rows": [
+            [
+              "Browning Pass",
+              "2025.11.23 · 회수 길이 8.07 m (807 cm) · 74°40.860′ S · 163°41.922′ E"
+            ]
+          ],
+          "sampleIds": [
+            "browning-pass-core"
+          ]
+        },
         {
           "id": "browning-pass-field",
           "title": "2025/26 Browning Pass 상부 펀코어",
@@ -2406,7 +2540,13 @@ window.atlasCatalog = {
           ],
           "archive": "https://repository.kopri.re.kr/handle/201206/12163"
         }
-      ]
+      ],
+      "drillDates": "2025.11.23",
+      "depth": "8.07",
+      "depthSource": {
+        "label": "홍상범 발표자료 채취표 전사",
+        "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+      }
     },
     {
       "id": "willows-nunatak",
@@ -2445,10 +2585,29 @@ window.atlasCatalog = {
           "source": {
             "label": "2025/26 남극활동보고서 · p. 281 · 상부 펀코어 채취 좌표",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
-          }
+          },
+          "drillDate": "2025.12.02",
+          "depth": "8.25 m",
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
         }
       ],
       "fieldRecords": [
+        {
+          "id": "willows-nunatak-2025-26-sampling-table",
+          "title": "2025/26 상부 펀코어 채취표",
+          "source": "홍상범 · 2025/26 하계연구 현장활동 발표자료 · 2번 슬라이드",
+          "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv",
+          "linkText": "전체 채취표 8건 보기 (CSV)",
+          "rows": [
+            [
+              "Willows Nunatak",
+              "2025.12.02 · 회수 길이 8.25 m (825 cm) · 74°29.517′ S · 165°13.387′ E"
+            ]
+          ],
+          "sampleIds": [
+            "willows-nunatak-core"
+          ]
+        },
         {
           "id": "willows-nunatak-field",
           "title": "2025/26 Willows Nunatak 상부 펀코어",
@@ -2473,7 +2632,13 @@ window.atlasCatalog = {
             "willows-nunatak-core"
           ]
         }
-      ]
+      ],
+      "drillDates": "2025.12.02",
+      "depth": "8.25",
+      "depthSource": {
+        "label": "홍상범 발표자료 채취표 전사",
+        "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+      }
     },
     {
       "id": "k-route-d2",
