@@ -920,6 +920,7 @@ dialog::backdrop { background: #071e36aa; }
 .preview-pdf { width: 100%; height: min(58vh, 660px); border: 1px solid var(--line); border-radius: 7px; }
 
 </style>
+  <link rel="stylesheet" href="./explore.css?v=20261214-v1">
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 이동</a>
@@ -938,6 +939,7 @@ dialog::backdrop { background: #071e36aa; }
       </h1>
       <nav class="top-nav" aria-label="아틀라스 메뉴">
         <a href="#map" data-nav="map" aria-current="page"><span data-icon="map"></span>지점 지도</a>
+        <a href="#samples" data-nav="samples"><span data-icon="core"></span>시료 목록</a>
         <a href="#data" data-nav="data"><span data-icon="database"></span>분석자료</a>
         <a href="#papers" data-nav="papers"><span data-icon="book"></span>연구성과</a>
       </nav>
@@ -946,7 +948,7 @@ dialog::backdrop { background: #071e36aa; }
 
   <main id="main" class="shell">
     <noscript><p class="empty-state">지도와 자료 목록을 사용하려면 JavaScript를 활성화해 주세요.</p></noscript>
-    <section id="map-view" aria-label="시추 지점 탐색">
+    <section id="map-view" aria-label="채취 지점 탐색">
       <div class="explorer">
         <section class="map-panel" aria-label="남극 빙하코어 지도">
           <div id="map-viewport" class="map-viewport" tabindex="0" aria-label="지도. 방향키로 이동하고 더하기 또는 빼기로 확대하거나 축소합니다.">
@@ -992,6 +994,26 @@ dialog::backdrop { background: #071e36aa; }
           </div>
         </section>
 
+        <section id="directory" class="directory" aria-labelledby="directory-heading">
+          <div class="directory-head">
+            <div class="shelf-top"><h2 id="directory-heading" tabindex="-1">채취 지점</h2><a id="directory-samples" href="#samples"></a></div>
+            <div class="directory-controls">
+            <label class="sr-only" for="site-type">대표 시료 유형</label>
+            <select id="site-type">
+              <option value="all">대표 유형 전체</option>
+              <option value="firn">적설 코어</option>
+              <option value="blue">블루아이스</option>
+            </select>
+            <label class="sr-only" for="site-sort">지점 정렬</label>
+            <select id="site-sort">
+              <option value="north">북쪽부터</option>
+              <option value="latest">최근 시즌순</option>
+            </select>
+            </div>
+          </div>
+          <div id="site-directory" class="site-directory" tabindex="0" aria-label="지점 선택"></div>
+          <div class="shelf-footer"><a href="#samples?set=nvl-2025"><span data-icon="table"></span>2025/26 펀코어 채취표 <span aria-hidden="true">↗</span></a></div>
+        </section>
         <aside id="core-detail" class="detail" aria-label="선택 지점 정보" tabindex="-1" hidden>
           <div id="core-head" class="core-head"></div>
           <label id="sample-filter" class="sample-filter" hidden>
@@ -1001,7 +1023,7 @@ dialog::backdrop { background: #071e36aa; }
           <div id="core-tabs" class="core-tabs" role="tablist" aria-label="시추 지점 세부 메뉴">
             <button id="tab-overview" data-section="overview" role="tab" aria-controls="core-content">개요</button>
             <button id="tab-data" data-section="data" role="tab" aria-controls="core-content">분석자료</button>
-            <button id="tab-papers" data-section="papers" role="tab" aria-controls="core-content">논문</button>
+            <button id="tab-papers" data-section="papers" role="tab" aria-controls="core-content">성과</button>
             <button id="tab-field" data-section="field" role="tab" aria-controls="core-content">현장기록</button>
           </div>
           <div id="core-content" class="core-content" role="tabpanel" tabindex="0"></div>
@@ -1009,27 +1031,31 @@ dialog::backdrop { background: #071e36aa; }
         </aside>
       </div>
 
-      <section id="directory" class="directory" aria-labelledby="directory-heading">
-        <div class="section-row">
-          <div>
-            <h2 id="directory-heading">시추 지점 목록</h2>
-          </div>
-          <div class="directory-controls">
-            <label class="sr-only" for="site-type">코어 유형</label>
-            <select id="site-type">
-              <option value="all">전체 유형</option>
-              <option value="firn">적설 코어</option>
-              <option value="blue">블루아이스</option>
-            </select>
-            <label class="sr-only" for="site-sort">지점 정렬</label>
-            <select id="site-sort">
-              <option value="north">북쪽부터</option>
-              <option value="latest">최근 시추순</option>
-            </select>
-          </div>
+    </section>
+
+    <section id="samples-view" aria-labelledby="samples-heading" hidden>
+      <div class="inventory-title">
+        <h2 id="samples-heading" class="catalog-heading">시료 목록</h2>
+        <div class="inventory-actions">
+          <button class="button" type="button" data-export="csv"><span data-icon="download"></span>CSV</button>
+          <button class="button" type="button" data-export="geojson" title="좌표가 있는 기록만 내보내기"><span data-icon="pin"></span>GeoJSON</button>
+          <a class="button" id="sample-share" href="#samples" data-copy-link><span data-icon="link"></span>목록 공유</a>
         </div>
-        <div id="site-directory" class="site-directory"></div>
-      </section>
+      </div>
+      <div class="filter-panel inventory-filters" aria-label="시료 검색 조건">
+        <label class="filter-query"><span data-icon="search"></span><span class="sr-only">시료 찾기</span>
+          <input type="search" id="samples-query" placeholder="시료명, 변수, 지점 또는 연도"></label>
+        <label><span class="sr-only">채취 시즌</span><select id="samples-season"></select></label>
+        <label><span class="sr-only">시료 유형</span><select id="samples-kind"></select></label>
+        <label><span class="sr-only">소속 지점</span><select id="samples-site"></select></label>
+        <label><span class="sr-only">목록 범위</span><select id="samples-set">
+          <option value="all">전체 기록</option><option value="nvl-2025">2025/26 채취표 8건</option><option value="comparison">비교 시료</option>
+          <option value="primary">대표 시료</option><option value="position">좌표 있는 기록</option><option value="linked">분석자료 연결</option>
+        </select></label>
+      </div>
+      <div class="inventory-tools"><p id="inventory-status" role="status"></p><button id="samples-reset" type="button" class="button quiet">필터 초기화</button></div>
+      <div id="inventory-results"></div>
+      <p id="inventory-note" class="inventory-note"></p>
     </section>
 
     <section id="data-view" aria-labelledby="data-heading" hidden>
@@ -1041,6 +1067,11 @@ dialog::backdrop { background: #071e36aa; }
         <label><span class="sr-only">지점</span><select id="data-site"></select></label>
         <label><span class="sr-only">분석 항목</span><select id="data-type"></select></label>
         <label><span class="sr-only">접근 방식</span><select id="data-access"></select></label>
+      </div>
+      <div class="quick-filters" id="data-mode" role="group" aria-label="미리보기 유형">
+        <button type="button" data-mode="all" aria-pressed="true">전체</button>
+        <button type="button" data-mode="numeric" aria-pressed="false">수치·그래프</button>
+        <button type="button" data-mode="figure" aria-pressed="false">논문·보고서 그림</button>
       </div>
       <div id="data-results" class="catalog-results"></div>
     </section>
@@ -1062,7 +1093,7 @@ dialog::backdrop { background: #071e36aa; }
       <a href="./edit.html">공개 자료 편집</a>
       <details id="source-info">
         <summary>자료 출처 및 표기</summary>
-        <p>논문과 KPDC·PANGAEA·USAP-DC 등 아카이브에서 공개된 범위로 구성했습니다. 코어별 좌표 출처는 현장기록에서 확인할 수 있습니다.</p>
+        <p>공개 논문·학회 초록·활동보고서·데이터 저장소와 공개가 허용된 2025/26 펀코어 채취표를 수록했습니다. 비교 연구용 코어와 묶음 시료를 포함하므로 시료 기록 수는 소장 코어 개수와 다릅니다. 지도 핀에는 대표 위치도 포함됩니다.</p>
         <p>공개 등록 정보 항목은 아카이브의 메타데이터로 연결합니다. 파일 열람 조건은 원출처에 표시됩니다.</p>
         <p>배경 지도는 British Antarctic Survey의 REMA v2 100 m 지형 음영과 IBCSO v2 해저 지형을 사용합니다 (OGL 3.0). 지도와 지점 위치는 남극 극사영 EPSG:3031로 표시합니다. Victoria Land 예비 지도는 Natural Earth 해안선과 지형 음영을 사용합니다.</p>
       </details>
@@ -1074,7 +1105,7 @@ dialog::backdrop { background: #071e36aa; }
   <dialog id="data-preview" aria-labelledby="preview-title">
     <div id="preview-content"></div>
   </dialog>
-  <script src="./catalog.js?v=20261208-sampling"></script>
+  <script src="./catalog.js?v=20261214-v1"></script>
 <script>
 function placeAtlasMapLabels(points, bounds, blocked) {
   const space = 5;
@@ -1237,7 +1268,7 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, samplePoint
         items.push({id:'region-'+group,group,title:presets[group]+' · '+local.length+'곳',label:presets[group]+' 확대',
           type:'cluster',point,active:local.some(s=>s.id===currentSite())});
       }else{
-        for(const s of local)items.push({id:s.id,site:s,title:s.mapName||s.name,label:s.name+' 시추 지점',type:s.class,point:sitePoint(s),active:s.id===currentSite()});
+        for(const s of local)items.push({id:s.id,site:s,title:s.mapName||s.name,label:s.name+' 채취 지점',type:s.class,point:sitePoint(s),active:s.id===currentSite()});
       }
     }
     if(!clusters){
@@ -1270,7 +1301,7 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, samplePoint
         markers.set(item.id,entry);
         button.addEventListener('click',() => {
           if (entry.item.group) {
-            region(entry.item.group);
+            browseRegion(entry.item.group);
             viewport.focus({preventScroll:true});
           } else if (entry.item.sample) selectSample(entry.item.sample.id);
           else selectSite(entry.item.id,'map');
@@ -1367,10 +1398,10 @@ window.createAtlasTerrain = function ({el, escape, sites, landmarks, samplePoint
     Object.assign(state,sitePoint(sample),{zoom:Math.max(state.zoom,g.meters*state.zoom/8)});
     render();
   }
-  el('map-region').addEventListener('change',e=>region(e.target.value));
+  el('map-region').addEventListener('change',e=>browseRegion(e.target.value));
   el('zoom-in').addEventListener('click',()=>zoomBy(1.35));
   el('zoom-out').addEventListener('click',()=>zoomBy(1/1.35));
-  el('map-reset').addEventListener('click',reset);
+  el('map-reset').addEventListener('click',()=>browseRegion('all'));
   new ResizeObserver(schedule).observe(viewport);
   viewport.addEventListener('pointerdown',(event)=>{
     if(event.button!==0||event.target.closest('input,button,a,form,select,label'))return;
@@ -1556,7 +1587,7 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
     const maxRows=rows.length;
     host.innerHTML=(shouldPlot?'<div class="plot-controls"><label>X축 <select data-axis="x">'+optionList
       +'</select></label><label>Y축 <select data-axis="y">'+optionList+'</select></label></div>'
-      +'<div class="plot-area"><canvas role="img" aria-label="선택한 두 변수의 관측값 산점도"></canvas>'
+      +'<div class="plot-stats" aria-live="polite"></div><div class="plot-area"><canvas role="img" aria-label="선택한 두 변수의 관측값 산점도"></canvas>'
       +'<p class="plot-reading" aria-live="polite"></p></div>':'')
       +'<details class="preview-table-detail"'+(shouldPlot?'':' open')+'><summary>데이터 표 · '+format.format(maxRows)+'행</summary>'
       +'<div class="preview-scroll" tabindex="0" aria-label="자료 표"></div></details>';
@@ -1603,6 +1634,14 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
       const points=rows.flatMap(row=>{const x=number(row[xIndex]);const y=number(row[yIndex]);
         return Number.isFinite(x)&&Number.isFinite(y)?[{x,y}]:[];});
       pixelPoints=[];
+      const stats=host.querySelector('.plot-stats');
+      let low=Infinity,high=-Infinity,sum=0;
+      for(const p of points){low=Math.min(low,p.y);high=Math.max(high,p.y);sum+=p.y;}
+      stats.innerHTML=points.length?'<strong>'+escape(columns[yIndex])+'</strong><span>최소 <b>'+format.format(low)+'</b></span>'
+        +'<span>평균 <b>'+format.format(sum/points.length)+'</b></span><span>최대 <b>'+format.format(high)+'</b></span>'
+        +'<span>유효 쌍 '+points.length+' / '+rows.length+'</span>':'';
+      stats.title='선택한 두 열에 숫자가 모두 있는 행의 단순 산술평균과 범위입니다.';
+      plot.setAttribute('aria-label',columns[xIndex]+' 대비 '+columns[yIndex]+' 산점도, 유효한 관측 '+points.length+'개');
       const plain=points.length?format.format(points.length)+'개 관측값':'두 열에서 함께 표시할 수치가 없습니다.';
       reading.textContent=plain;
       if (!points.length) return;
@@ -1648,9 +1687,11 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
     return ()=>observer.disconnect();
   }
 
-  function show(item,opener) {
+  function show(item,opener,initial=0) {
     const options=get(item);
     if (!options.length) return;
+    if(dialog.open)return;
+    if(!Number.isInteger(initial)||initial<0||initial>=options.length)initial=0;
     let sequence=0;
     const choice=options.length>1?'<label class="viewer-choice">자료 선택 <select>'
       +options.map((o,i)=>'<option value="'+i+'">'+escape(o.label)+'</option>').join('')+'</select></label>':'';
@@ -1658,7 +1699,14 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
       +'<form method="dialog"><button class="button quiet" aria-label="미리보기 닫기">'+icon('close')+'</button></form></div>'
       +choice+'<div class="viewer-resource"></div>';
     const resource=content.querySelector('.viewer-resource');
-    dialog.addEventListener('close',()=>{sequence++;cleanup();cleanup=()=>{};opener.focus();},{once:true});
+    dialog.addEventListener('close',()=>{sequence++;cleanup();cleanup=()=>{};if(opener?.isConnected)opener.focus({preventScroll:true});
+      const [path,args='']=location.hash.split('?');
+      const optionsAtClose=new URLSearchParams(args);
+      if(optionsAtClose.has('preview')){
+        optionsAtClose.delete('preview');
+        history.replaceState(null,'',path+(optionsAtClose.size?'?'+optionsAtClose:''));
+      }
+    },{once:true});
 
     function render(index) {
       cleanup();
@@ -1673,6 +1721,17 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
       resource.innerHTML=title+(view.caption?'<p class="preview-caption">'+escape(view.caption)+'</p>':'')
         +'<div class="preview-actions">'+sourceLinks+'</div><div class="viewer-content"></div>';
       const body=resource.querySelector('.viewer-content');
+      const bar=resource.querySelector('.preview-actions');
+      if(view.kind==='rows' && view.license==='CC BY 4.0') {
+        const save=document.createElement('button');
+        save.type='button';save.className='button primary';save.innerHTML=icon('download')+' CSV 저장';
+        save.addEventListener('click',()=>csvDownload(view.filename || item.id+'.csv',view.columns,view.rows));
+        bar.prepend(save);
+      }
+      const share=document.createElement('a');
+      share.href=siteRoute(item.site,'data',item.id)+'?preview='+(index+1);
+      share.className='button quiet';share.dataset.copyLink='';share.innerHTML=icon('link')+' 미리보기 링크';
+      bar.append(share);
       function mountTable(table) {if(valid()){cleanup();cleanup=chartAndTable(body,table,view);}}
       if (view.kind==='rows') {mountTable(view);return;}
       if (view.kind==='figure') {
@@ -1746,22 +1805,24 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
           .catch(()=>{if(valid() && request===uploadSequence) status.textContent='저장소에서 원자료를 받은 뒤 이 화면에서 열 수 있습니다.';});
       }
     }
-    content.querySelector('.viewer-choice select')?.addEventListener('change',event=>render(Number(event.target.value)));
-    dialog.showModal();
-    render(0);
+    const choose=content.querySelector('.viewer-choice select');
+    if(choose){choose.value=String(initial);choose.addEventListener('change',event=>render(Number(event.target.value)));}
+    dialog.showModal();dialog.scrollTop=0;
+    render(initial);
   }
 
   const buttonLabel=item=>{
     const view=get(item)[0];
     if (!view) return '';
     if (view.kind==='figure'||view.kind==='pdf') return item.state==='report'?'보고서 그림 보기':'논문 Figure 보기';
-    if (view.kind==='archive') return '공개 파일 보기';
+    if (view.kind==='archive') return '';
     if (view.tableOnly) return '보고서 표 보기';
     return '그래프·표 보기';
   };
   return {get,show,buttonLabel};
 }
 </script>
+<script src="./explore.js?v=20261214-v1"></script>
 <script>
 'use strict';
 
@@ -1775,6 +1836,7 @@ const hasPosition = (sample) => Number.isFinite(sample?.lat) && Number.isFinite(
 const samplePoints = [...sampleById.values()].filter((sample) => !sample.primary && hasPosition(sample));
 const coreTypes = { firn: '적설 코어', blue: '블루아이스' };
 const tabs = ['overview', 'data', 'papers', 'field'];
+const allSamples = [...sampleById.values()];
 const iconPaths = {
   map: '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/>',
   pin: '<path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
@@ -1797,8 +1859,8 @@ const iconPaths = {
 
 const icon = (name) => '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">' + iconPaths[name] + '</svg>';
 const escape = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
-const normalize = (value) => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-const matches = (query, fields) => normalize(query).split(/\s+/).every((word) => normalize(fields.join(' ')).includes(word));
+const normalize = (value) => String(value ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/δ/g,'d').replace(/[\-‐–—_/().·]/g,'').trim();
+const matches = (q, fields) => { const hay = normalize(fields.join(' ')).replace(/\s+/g,''); return normalize(q).split(/\s+/).every(word => hay.includes(word)); };
 const inSample = (item, sample) => !sample || (item.sampleIds || []).includes(sample);
 const listSiteData = (id, sample) => datasets.filter((item) => item.site === id && inSample(item, sample));
 const publicationStamp = (paper) => Date.parse(paper.publishedAt || String(paper.year)) || 0;
@@ -1830,7 +1892,7 @@ function siteRoute(siteId, section = 'overview', recordId = '', sample = '') {
 function sampleTags(item, siteId) {
   return (item.sampleIds || []).map((id) => sampleById.get(id))
     .filter((sample) => sample && (!siteId || sample.site === siteId))
-    .map((sample) => '<span class="tag sample-tag">' + escape(sample.name) + '</span>').join('');
+    .map((sample) => '<a class="tag sample-tag" href="' + siteRoute(sample.site,'overview','',sample.id) + '">' + escape(sample.name) + '</a>').join('');
 }
 
 function siteLink(siteId, section, recordId) {
@@ -1846,17 +1908,30 @@ function shareLink(siteId, section, recordId) {
 
 document.querySelectorAll('[data-icon]').forEach((node) => { node.innerHTML = icon(node.dataset.icon); });
 function renderDirectory() {
-  const category = el('site-type').value;
-  const ordered = cores.filter((site) => category === 'all' || site.class === category);
-  if (el('site-sort').value === 'latest') ordered.sort((a, b) => String(b.season ?? '').localeCompare(String(a.season ?? '')));
-  else ordered.sort((a, b) => (b.lat ?? -Infinity) - (a.lat ?? -Infinity));
-  el('site-directory').innerHTML = ordered.map((site) =>
-    '<button type="button" class="site-card" data-select-site="' + site.id + '" aria-current="' + (site.id === selected) + '">'
-    + '<span class="site-card-icon ' + site.class + '">' + icon('core') + '</span>'
-    + '<span><strong class="site-card-title">' + escape(site.name) + '</strong><span class="site-card-meta">'
-    + escape(site.season + ' · ' + (site.depth ? site.depth + ' m' : '깊이 확인 필요')) + '</span></span>'
-    + '<span class="tags">' + site.tags.slice(0, 2).map((tag) => '<span class="tag">' + escape(tag) + '</span>').join('') + '</span></button>'
-  ).join('');
+  const region=el('map-region').value;
+  el('directory').hidden=!!selected;
+  if(selected) return;
+  const category=el('site-type').value;
+  const ordered=cores.filter(s=>(region==='all'||s.group===region)&&(category==='all'||s.class===category));
+  if(el('site-sort').value==='latest') ordered.sort((a,b)=>String(b.season||'').localeCompare(String(a.season||'')));
+  else ordered.sort((a,b)=>(b.lat??-Infinity)-(a.lat??-Infinity));
+  el('directory-heading').textContent='채취 지점 '+ordered.length+'곳';
+  const scope=region==='all'?cores:cores.filter(s=>s.group===region);
+  const browse=el('directory-samples');
+  browse.href=region==='all'?'#samples':'#samples?site=region-'+region;
+  browse.textContent=(region==='all'?'전체':'지역')+' 시료 '+scope.reduce((t,s)=>t+s.samples.length,0)+'건 ›';
+  el('site-directory').innerHTML=ordered.map(site=>{
+    const preview=site.samplingDepth?'표면빙 '+site.samplingDepth:site.depth?site.depth+' m':'깊이 미확인';
+    return '<button type="button" class="site-card" data-select-site="'+escape(site.id)+'">'
+      +'<i class="legend-dot '+site.class+'" aria-hidden="true"></i><span><strong class="site-card-title">'+escape(site.name)+'</strong>'
+      +'<span class="site-card-meta">'+escape([site.season,preview,site.tags?.[0]].filter(Boolean).join(' · '))+'</span></span>'
+      +'<span class="site-total">시료 '+site.samples.length+' <span aria-hidden="true">›</span></span></button>';
+  }).join('')||empty('이 지역에 해당 유형의 대표 시료가 없습니다.');
+}
+function browseRegion(region) {
+  const hash=region==='all'?'#map':'#map?region='+encodeURIComponent(region);
+  if(location.hash!==hash) history.pushState(null,'',hash);
+  el('site-type').value='all'; closeSearch(true); applyRoute();
 }
 
 function previewButton(item) {
@@ -1872,6 +1947,7 @@ function dataCard(item, showSite = false) {
   const links = (item.links || []).map(({url,label}) => external(url, escape(label), 'button')).join('');
   return '<article class="record" tabindex="-1" data-record-id="' + escape(item.id) + '"><div class="record-detail-row">' + statusTag(item.state)
     + (showSite ? siteLink(item.site, 'data', item.id) : '') + sampleTags(item, item.site)
+    + (!item.sampleIds?.length?'<span class="tag">지점 자료</span>':'')
     + '</div><h3>' + escape(item.title) + '</h3>'
     + '<p>' + escape(item.scope) + ' · ' + escape(item.variables) + '</p>'
     + (item.repository ? '<p class="record-id">' + escape([item.repository, item.identifier].filter(Boolean).join(' · ')) + '</p>' : '')
@@ -1889,7 +1965,7 @@ function paperCard(paper, showSite = false) {
     + '"><div class="record-detail-row">' + statusTag(paper.state)
     + (date ? '<span class="tag">' + escape(date) + '</span>' : '')
     + (paper.relation === 'related' ? '<span class="tag">별도 코어·시료</span>' : '')
-    + sampleTags(paper, showSite ? '' : selected) + '</div>'
+    + sampleTags(paper, showSite ? '' : selected) + (!paper.sampleIds?.length?'<span class="tag">지점 관련</span>':'') + '</div>'
     + '<h3>' + escape(paper.title) + '</h3>'
     + (paper.authors ? '<p>' + escape([paper.authors, paper.journal].filter(Boolean).join(' · ')) + '</p>' : '')
     + (paper.doi ? '<p class="record-id">DOI ' + escape(paper.doi) + '</p>' : '')
@@ -1913,15 +1989,18 @@ function overview(site) {
   const sample = sampleById.get(selectedSample);
   const actions = '<div class="panel-actions"><button type="button" class="button primary" data-section="data">'
     + icon('database') + '분석자료 ' + assetCount + '건</button>'
-    + '<button type="button" class="button" data-section="field">현장기록 보기</button>'
+    + '<a class="button" href="#samples?site='+encodeURIComponent(site.id)+'">'+icon('table')+'시료 목록</a>'
     + '<a class="button quiet" href="./edit.html?site=' + encodeURIComponent(site.id) + '">' + icon('edit') + '편집</a></div>';
   if (sample && !sample.primary) return sampleDetails(sample) + actions;
-  return '<dl class="metrics">' + metric('코어 길이', site.depth, site.depth ? 'm' : '', site.depthSource)
-    + metric('고도', site.elevation, site.elevation ? 'm' : '', site.elevationSource)
-    + metric(site.ageLabel || '기록 연대', site.chronology, site.chronologyUnit, site.chronologySource) + '</dl>'
+  const metrics = site.samplingDepth ? [metric('채취 깊이', site.samplingDepth),metric('측선',site.transectLength,'m'),metric('시료 수',site.surfaceCount,'점')]
+    : [metric(site.lengthLabel||'코어 길이', site.depth, site.depth ? 'm' : '', site.depthSource),
+       site.elevation&&metric('고도', site.elevation,'m',site.elevationSource),
+       site.chronology&&metric(site.ageLabel||'기록 연대',site.chronology,site.chronologyUnit,site.chronologySource)].filter(Boolean);
+  return '<dl class="metrics metric-count-'+metrics.length+'">' + metrics.join('') + '</dl>'
     + '<p class="core-summary">' + escape(site.summary) + '</p>'
-    + '<section class="info-block"><h3>시추 기록</h3>'
-    + fieldList([['시추 기간', site.drillDates], ['위치', site.coordinates], ['현장 참여', site.fieldTeam]]) + '</section>'
+    + (site.samplingDepth?infoNote(site.coordinateNote):'')
+    + '<section class="info-block"><h3>채취 기록</h3>'
+    + fieldList([['채취 기간', site.drillDates], ['위치', site.coordinates], ['현장 참여', site.fieldTeam]]) + '</section>'
     + (site.coordinateSource?.url ? '<p class="record-id">' + external(site.coordinateSource.url, '좌표 출처 · ' + escape(site.coordinateSource.label)) + '</p>' : '')
     + (site.ageNote ? infoNote(site.ageNote) : '')
     + actions;
@@ -1935,7 +2014,8 @@ function sampleDetails(sample) {
     ? external(sample.locationSource.url, escape(sample.locationSource.label), 'button') : '';
   return '<section class="info-block"><h3>' + escape(sample.name) + '</h3>'
     + fieldList([['시료 유형', sample.kind], ['채취 시즌', sample.season], ['채취일', sample.drillDate],
-      ['길이 또는 채취 깊이', sample.depth], ['시료 좌표', sample.coordinates], ['위치 설명', sample.locationNote]])
+      ['길이·깊이', sample.depth], [sample.positionScope || '시료 좌표', sample.coordinates], ['위치 설명', sample.locationNote]])
+    + (!hasPosition(sample)?infoNote('시료별 좌표가 없어 지도에는 소속 지점의 대표 위치를 표시합니다.'):'')
     + (sample.description ? '<p class="core-summary">' + escape(sample.description) + '</p>' : '')
     + (locate || evidence || coordinateEvidence ? '<div class="record-actions">' + locate + evidence + coordinateEvidence + '</div>' : '')
     + '</section>';
@@ -1971,7 +2051,7 @@ function renderDetail(recordId = '') {
   const samples = site.samples || [];
   const sample = sampleById.get(selectedSample);
   const displayedSeason = sample ? sample.season : site.season;
-  const displayedType = sample && !sample.primary ? sample.kind
+  const displayedType = sample ? sample.kind+(sample.comparison?' · 비교 시료':'')
     : isCore ? coreTypes[site.class] + (site.code ? ' · ' + site.code : '') : '참고 지점';
   el('sample-filter').hidden = samples.length < 2;
   if (samples.length > 1) {
@@ -1983,10 +2063,20 @@ function renderDetail(recordId = '') {
     filter.value = selectedSample;
   }
   el('core-tabs').hidden = !isCore;
-  status.innerHTML = '<div class="core-eyebrow"><span>' + escape(displayedType) + '</span>'
+  const back='#map?region='+encodeURIComponent(site.group);
+  const counts=recordCounts(site.id,selectedSample);
+  const captions={overview:'개요',data:'분석',papers:'성과',field:'현장기록'};
+  for(const btn of el('core-tabs').children) {
+    const key=btn.dataset.section;
+    btn.innerHTML=captions[key]+(key==='overview'?'':' <span>'+counts[key]+'</span>');
+    btn.setAttribute('aria-label',({data:'분석자료',papers:'연구성과'})[key]||captions[key]);
+  }
+  status.innerHTML = '<div class="detail-nav"><a href="'+back+'" data-return>‹ 지점 목록</a>'
+    +'<a data-copy-link href="'+siteRoute(site.id,selectedTab,'',selectedSample)+'">'+icon('link')+' 링크 복사</a></div>'
+    + '<div class="core-eyebrow"><span>' + escape(displayedType) + '</span>'
     + (displayedSeason ? '<span class="core-season">' + escape(displayedSeason) + '</span>' : '') + '</div>'
     + '<h2>' + escape(site.name) + '</h2>'
-    + '<p class="core-region">' + icon('pin') + escape(site.region || site.coordinates) + '</p>';
+    + '<p class="core-region">' + icon('pin') + escape(sample&&!sample.primary ? sample.name : (site.region || site.coordinates)) + '</p>';
 
   if (!isCore) {
     panel.removeAttribute('aria-labelledby');
@@ -2005,29 +2095,33 @@ function renderDetail(recordId = '') {
       const items = listSiteData(site.id, selectedSample);
       panel.innerHTML = items.length
         ? '<div class="detail-list">' + items.map((item) => dataCard(item)).join('') + '</div>'
-        : empty('등록된 분석자료가 없습니다.');
+        : empty(selectedSample?'이 시료에 직접 연결된 분석자료가 없습니다.':'등록된 분석자료가 없습니다.');
     }
     if (selectedTab === 'papers') {
       const items = listSitePapers(site.id, selectedSample);
       panel.innerHTML = items.length
         ? '<div class="detail-list">' + items.map((item) => paperCard(item)).join('') + '</div>'
-        : empty('이 지점에 연결된 공개 연구성과가 없습니다.');
+        : empty(selectedSample?'이 시료에 직접 연결된 연구성과가 없습니다.':'이 지점에 연결된 공개 연구성과가 없습니다.');
     }
     if (selectedTab === 'field') {
       const fieldRecords = (site.fieldRecords || []).filter((item) => inSample(item, selectedSample));
       const projectReports = (site.projectReports || []).filter((item) => inSample(item, selectedSample));
       const mainField = fieldList([
-        ['현장 시즌', site.season], ['시추 기간', site.drillDates], ['시추 위치', site.coordinates],
+        ['현장 시즌', site.season], ['채취 기간', site.drillDates], ['채취 위치', site.coordinates],
         ['현장 참여', site.fieldTeam], ...site.fieldDetails
       ]) + (site.coordinateNote ? '<div class="coord-note">' + infoNote(site.coordinateNote) + '</div>' : '');
       const secondary = sample && !sample.primary;
       panel.innerHTML = (secondary ? sampleDetails(sample) : mainField)
       + renderFieldRecords(fieldRecords, '활동보고서 및 현장자료', site.fieldReportNote)
-      + renderFieldRecords(projectReports, '과제보고서 및 기술자료')
+      + renderFieldRecords(projectReports, '과제보고서 및 연구자료')
       + (sample && !fieldRecords.length && !projectReports.length ? empty('이 시료의 현장기록이 아직 등록되지 않았습니다.') : '')
       + (secondary ? '' : sourceList([site.coordinateSource,
         ...site.sources.filter(s => s.url !== site.coordinateSource?.url)].filter(s => s?.url)));
     }
+  }
+  if (isCore && sample && selectedTab!=='overview') {
+    const total=recordCounts(site.id)[selectedTab];
+    if(total>counts[selectedTab])panel.insertAdjacentHTML('afterbegin','<div class="show-site"><a href="'+siteRoute(site.id,selectedTab)+'">지점 전체 '+captions[selectedTab]+' '+total+'건 보기 ›</a></div>');
   }
   panel.scrollTop = 0;
   if (recordId) {
@@ -2070,13 +2164,16 @@ function renderCatalog(kind) {
   const type = isData ? el('data-type').value : 'all';
   const filtered = (isData ? datasets : papers).filter((item) => {
     const sites = isData ? [item.site] : item.sites;
-    const fields = [item.title, item.variables, item.scope, item.authors, item.year, item.publishedAt, item.journal,
+    if(isData && dataMode!=='all' && previewKind(item)!==dataMode) return false;
+    const fields = [item.title, item.variables, item.scope, item.authors, item.year, item.publishedAt, item.journal,item.category,item.note,
+      ...sites.map(id=>siteById.get(id).aliases),...(item.sampleIds||[]),
       item.doi, item.repository, item.identifier, ...sites.map((id) => siteById.get(id).name),
       ...(item.sampleIds || []).map((id) => sampleById.get(id)?.name)];
     return (site === 'all' || sites.includes(site)) && (state === 'all' || item.state === state)
       && (type === 'all' || item.category === type) && matches(query, fields);
   });
   if (!isData) filtered.sort(byPublicationDate);
+  else {const order={numeric:0,figure:1,other:2}; filtered.sort((a,b)=>order[previewKind(a)]-order[previewKind(b)]);}
   el(prefix + '-results').innerHTML = '<p class="catalog-meta" role="status">검색 결과 <strong>' + filtered.length + '</strong>건</p>'
     + (filtered.length
       ? '<div class="catalog-grid">' + filtered.map((item) => isData ? dataCard(item, true) : paperCard(item, true)).join('') + '</div>'
@@ -2084,8 +2181,8 @@ function renderCatalog(kind) {
 }
 
 ['site-type', 'site-sort'].forEach((id) => el(id).addEventListener('change', renderDirectory));
-['data-query', 'data-site', 'data-type', 'data-access'].forEach((id) => el(id).addEventListener('input', () => renderCatalog('data')));
-['paper-query', 'paper-site', 'paper-state'].forEach((id) => el(id).addEventListener('input', () => renderCatalog('papers')));
+['data-query', 'data-site', 'data-type', 'data-access'].forEach((id) => el(id).addEventListener('input', () => {writeFilterRoute('data');renderCatalog('data');}));
+['paper-query', 'paper-site', 'paper-state'].forEach((id) => el(id).addEventListener('input', () => {writeFilterRoute('papers');renderCatalog('papers');}));
 
 const terrain = window.createAtlasTerrain({
   el, escape, sites: () => cores, landmarks: () => landmarks, samplePoints,
@@ -2098,12 +2195,16 @@ const searchResults = el('site-results');
 
 function updateSearch() {
   const items = [...cores, ...landmarks].filter((site) => matches(query.value, [site.name, site.aliases, site.code, site.region]));
-  const samples = query.value.trim() ? samplePoints.filter((sample) => matches(query.value, [sample.name, sample.coordinates])) : [];
+  const samples = query.value.trim() ? allSamples.filter(sample=>matches(query.value,sampleFields(sample)))
+    .sort((a,b)=>Number(normalize(b.id)===normalize(query.value))-Number(normalize(a.id)===normalize(query.value))) : [];
+  const exact=samples.find(sample=>normalize(sample.id)===normalize(query.value)||normalize(sample.name)===normalize(query.value));
+  const prioritized=exact && !exact.primary ? [exact] : [];
+  const resultSample=sample=>'<button type="button" data-select-sample="'+escape(sample.id)+'"><strong>'+escape(sample.name)+'</strong><small>'
+    +escape([sample.season,sample.depth,sample.comparison?'비교 시료':sample.kind].filter(Boolean).join(' · '))+'</small></button>';
   searchResults.innerHTML = items.length || samples.length
-    ? items.map((site) => '<button type="button" data-select-site="' + site.id + '"><strong>' + escape(site.name)
+    ? prioritized.map(resultSample).join('')+items.map((site) => '<button type="button" data-select-site="' + site.id + '"><strong>' + escape(site.name)
       + '</strong><small>' + escape([site.season, site.region || '참고 지점'].filter(Boolean).join(' · ')) + '</small></button>').join('')
-      + samples.map((sample) => '<button type="button" data-select-sample="' + escape(sample.id) + '"><strong>' + escape(sample.name)
-        + '</strong><small>' + escape([sample.season, sample.depth].filter(Boolean).join(' · ')) + '</small></button>').join('')
+      + samples.filter(sample=>!prioritized.includes(sample)&&!(sample.primary&&items.some(site=>site.id===sample.site&&normalize(sample.name)===normalize(site.name)))).map(resultSample).join('')
     : '<p>검색 결과가 없습니다.</p>';
   searchResults.hidden = !query.value.trim();
   query.setAttribute('aria-expanded', String(!searchResults.hidden));
@@ -2137,7 +2238,7 @@ el('map-search').addEventListener('focusout', (event) => {
 
 function scrollToPanel() {
   el('core-detail').focus({ preventScroll: true });
-  el('core-detail').scrollIntoView({ block: 'nearest', behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+  el('core-detail').scrollIntoView({ block: 'start' });
 }
 
 function selectSite(id, origin) {
@@ -2148,7 +2249,8 @@ function selectSite(id, origin) {
   applyRoute();
   closeSearch(true);
   el('selection-status').textContent = siteById.get(id).name + ' 선택됨';
-  if (origin === 'directory' || !desktop.matches) scrollToPanel();
+  if (!desktop.matches) scrollToPanel();
+  else if(origin==='directory') el('core-detail').focus({preventScroll:true});
   else if (origin === 'search') terrain.focusSite(id);
 }
 
@@ -2196,11 +2298,13 @@ let firstRoute = true;
 function applyRoute() {
   const [path, options = ''] = location.hash.slice(1).split('?');
   const [route, site, tab, recordId] = path.split('/');
+  if(el('data-preview').open) el('data-preview').close();
   if (route === 'main' && !firstRoute) return;
   const priorView = view;
+  const params=new URLSearchParams(options);
   const priorSite = selected;
   const priorSample = selectedSample;
-  view = ['map', 'data', 'papers'].includes(route) ? route : 'map';
+  view = ['map', 'samples', 'data', 'papers'].includes(route) ? route : 'map';
   const linkedSite = view === 'map' ? siteById.get(site) : undefined;
   if (view === 'map') {
     selected = linkedSite?.id ?? null;
@@ -2208,24 +2312,34 @@ function applyRoute() {
     const sample = sampleById.get(new URLSearchParams(options).get('sample'));
     selectedSample = sample?.site === selected ? sample.id : '';
   }
-  for (const name of ['map', 'data', 'papers']) el(name + '-view').hidden = view !== name;
+  for (const name of ['map', 'samples', 'data', 'papers']) el(name + '-view').hidden = view !== name;
   document.querySelectorAll('[data-nav]').forEach((link) => {
     if (link.dataset.nav === view) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
   if (view === 'map') {
+    el('directory').hidden=!!selected;
     renderDetail(recordId);
+    if(selectedTab==='data'&&recordId&&params.has('preview')) {
+      const index=Number(params.get('preview'))-1;
+      const opener=[...el('core-content').querySelectorAll('[data-preview]')].find(node=>node.dataset.preview===recordId);
+      if(opener && Number.isInteger(index) && index>=0) dataViewer.show(datasetById.get(recordId),opener,index);
+    }
     const mapRegion = el('map-region').value;
-    const outsideRegion = linkedSite && priorSite !== selected && mapRegion !== 'all' && mapRegion !== linkedSite.group;
+    const outsideRegion = linkedSite && priorSite !== selected && mapRegion !== linkedSite.group;
     const position = sampleById.get(selectedSample);
     const leftSamplePosition = hasPosition(sampleById.get(priorSample)) && !hasPosition(position);
-    const resetRegion = !linkedSite || priorView !== 'map' || firstRoute || outsideRegion || leftSamplePosition;
-    if (resetRegion) terrain.region(linkedSite?.group || 'all');
+    const resetRegion = !linkedSite || priorView !== 'map' || firstRoute || outsideRegion || leftSamplePosition || (priorSite!==selected && !hasPosition(position));
+    if (resetRegion) terrain.region(linkedSite?.group || params.get('region') || 'all');
     if (hasPosition(position) && (resetRegion || priorSample !== selectedSample)) terrain.focusSample(position);
     else if (!resetRegion) terrain.render();
     renderDirectory();
+    if (!desktop.matches && linkedSite && !recordId && (firstRoute||priorView!=='map'||priorSite!==selected||priorSample!==selectedSample)) {
+      requestAnimationFrame(()=>el('core-detail').scrollIntoView({block:'start'}));
+    }
   } else {
-    renderCatalog(view);
+    readFilterRoute(view,options);
+    if(view==='samples')showSamples();else renderCatalog(view);
   }
   firstRoute = false;
   if (!recordId && (priorView !== view || (route === 'map' && !linkedSite))) window.scrollTo(0, 0);
@@ -2256,6 +2370,12 @@ async function copyRecordLink(anchor) {
 }
 
 document.addEventListener('click', (event) => {
+  const back=event.target.closest('[data-return]');
+  if(back && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey){
+    event.preventDefault();browseRegion(siteById.get(selected).group);el('directory-heading').focus({preventScroll:true});
+    if(!desktop.matches)el('directory').scrollIntoView({block:'start'});
+    return;
+  }
   const site = event.target.closest('[data-select-site]');
   if (site) {
     selectSite(site.dataset.selectSite, site.classList.contains('site-card') ? 'directory' : 'search');
@@ -2281,7 +2401,7 @@ document.addEventListener('click', (event) => {
   const preview = event.target.closest('[data-preview]');
   if (preview) showPreview(preview.dataset.preview, preview);
 });
-window.addEventListener('popstate', applyRoute);
+setupExplorer();
 window.addEventListener('hashchange', applyRoute);
 applyRoute();
 </script>

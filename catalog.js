@@ -21,7 +21,7 @@ window.atlasCatalog = {
       "chronologyUnit": "CE",
       "drillDates": "2013/14 남극 하계",
       "fieldTeam": "강정호(한국측 현장조사책임), 곽호제(현장조사·시료 채취), 이탈리아 공동 시추팀",
-      "summary": "Oates Coast에서 회수한 78 m GV7-C 코어입니다. 출간 연구는 물안정동위원소와 적설량으로 1782–2013 CE의 기후 신호를 분석했습니다.",
+      "summary": "GV7-C는 현장에서 80.40 m를 회수했고, Nyamgerel et al. (2026)은 연구에 사용한 코어 길이를 78 m로 보고했습니다. 1782–2013 CE는 이 연구의 물안정동위원소·적설량 기록 범위입니다.",
       "tags": [
         "물안정동위원소",
         "적설량",
@@ -35,6 +35,10 @@ window.atlasCatalog = {
         {
           "label": "Nyamgerel et al. (2026) · §2.1",
           "url": "https://doi.org/10.5194/esd-17-1799-2026"
+        },
+        {
+          "url": "https://kpdc.kopri.re.kr/search/5ec2cf60-ccc8-48b1-8f8e-4096b17e07f2",
+          "label": "KOPRI-KPDC-00000654 · 물안정동위원소 · 2026.12 갱신"
         }
       ],
       "coordinateNote": "GV7-C 연구의 70°41′ S · 158°52′ E를 사용합니다.",
@@ -87,7 +91,8 @@ window.atlasCatalog = {
             "gv7-traverse-gv7",
             "gv7-traverse-8",
             "gv7-traverse-7",
-            "gv7-traverse-6"
+            "gv7-traverse-6",
+            "gv7-snowpit-2013"
           ]
         }
       ],
@@ -147,11 +152,16 @@ window.atlasCatalog = {
           "name": "GV7-C",
           "primary": true,
           "season": "2013/14",
-          "depth": "78 m",
+          "depth": "78 m (논문) · 80.40 m (현장)",
           "kind": "적설·빙하코어",
           "source": {
             "label": "Nyamgerel et al. (2026) · §2.1",
             "url": "https://doi.org/10.5194/esd-17-1799-2026"
+          },
+          "description": "GV7-C는 현장에서 80.40 m를 회수했고, Nyamgerel et al. (2026)은 연구에 사용한 코어 길이를 78 m로 보고했습니다. 1782–2013 CE는 이 연구의 물안정동위원소·적설량 기록 범위입니다.",
+          "lengthSource": {
+            "label": "2013/14 남극활동보고서 · pp. 531–536",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=541"
           }
         },
         {
@@ -164,7 +174,8 @@ window.atlasCatalog = {
           "source": {
             "label": "Nardin et al. (2021)",
             "url": "https://doi.org/10.5194/cp-17-2073-2021"
-          }
+          },
+          "comparison": true
         },
         {
           "id": "gv7-caiazzo-samples",
@@ -173,7 +184,8 @@ window.atlasCatalog = {
           "source": {
             "label": "Caiazzo et al. (2017)",
             "url": "https://doi.org/10.1016/j.chemosphere.2017.02.115"
-          }
+          },
+          "comparison": true
         },
         {
           "id": "gv7-a",
@@ -261,7 +273,8 @@ window.atlasCatalog = {
             "label": "Maffezzoli et al. (2017) · Table 1",
             "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
           },
-          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다.",
+          "comparison": true
         },
         {
           "id": "gv7-traverse-10",
@@ -277,7 +290,8 @@ window.atlasCatalog = {
             "label": "Maffezzoli et al. (2017) · Table 1",
             "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
           },
-          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다.",
+          "comparison": true
         },
         {
           "id": "gv7-traverse-9",
@@ -293,7 +307,8 @@ window.atlasCatalog = {
             "label": "Maffezzoli et al. (2017) · Table 1",
             "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
           },
-          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다.",
+          "comparison": true
         },
         {
           "id": "gv7-traverse-gv7",
@@ -309,7 +324,8 @@ window.atlasCatalog = {
             "label": "Maffezzoli et al. (2017) · Table 1",
             "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
           },
-          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다.",
+          "comparison": true
         },
         {
           "id": "gv7-traverse-8",
@@ -325,7 +341,8 @@ window.atlasCatalog = {
             "label": "Maffezzoli et al. (2017) · Table 1",
             "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
           },
-          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다.",
+          "comparison": true
         },
         {
           "id": "gv7-traverse-7",
@@ -341,7 +358,8 @@ window.atlasCatalog = {
             "label": "Maffezzoli et al. (2017) · Table 1",
             "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
           },
-          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다.",
+          "comparison": true
         },
         {
           "id": "gv7-traverse-6",
@@ -357,17 +375,32 @@ window.atlasCatalog = {
             "label": "Maffezzoli et al. (2017) · Table 1",
             "url": "https://tc.copernicus.org/articles/11/693/2017/tc-11-693-2017.pdf#page=3"
           },
-          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다."
+          "locationNote": "출간 논문 표 1의 도·분 단위 좌표입니다.",
+          "comparison": true
+        },
+        {
+          "id": "gv7-snowpit-2013",
+          "name": "GV7 · 3 m Snow Pit",
+          "season": "2013/14",
+          "kind": "Snow Pit",
+          "depth": "3 m",
+          "description": "활동보고서의 채취 간격은 5 cm입니다. KPDC에 물안정동위원소와 3 m 표층 눈의 이온 분석이 등록되어 있습니다.",
+          "source": {
+            "url": "https://kpdc.kopri.re.kr/search/273ad71e-4163-4e42-b44c-06d84c093793",
+            "label": "KOPRI-KPDC-00000725 · GV7 Snow Pit"
+          },
+          "locationNote": "KPDC 두 등록본의 좌표 정밀도와 값이 달라 개별 핀을 두지 않았습니다."
         }
       ],
       "depthSource": {
-        "label": "현장기록",
-        "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000002043/SERVICE/000000002043_01.PDF#page=541"
+        "label": "Nyamgerel et al.",
+        "url": "https://doi.org/10.5194/esd-17-1799-2026"
       },
       "chronologySource": {
         "label": "Nyamgerel et al.",
         "url": "https://doi.org/10.5194/esd-17-1799-2026"
-      }
+      },
+      "lengthLabel": "논문 기재 길이"
     },
     {
       "id": "hercules",
@@ -498,7 +531,8 @@ window.atlasCatalog = {
           "source": {
             "label": "Stenni et al. (1999)",
             "url": "https://doi.org/10.3189/172756499781821175"
-          }
+          },
+          "comparison": true
         },
         {
           "id": "hn-2015-aux",
@@ -594,6 +628,14 @@ window.atlasCatalog = {
         {
           "label": "2014/2015 남극활동 보고서 · 도서관 소장정보",
           "url": "https://library.kopri.re.kr/search/detail/CATTOT000000029905"
+        },
+        {
+          "url": "https://kpdc.kopri.re.kr/search/f145c549-bde8-489b-bb60-00d03167ed64",
+          "label": "KOPRI-KPDC-00000527 · Styx 210.5 m 코어 메타데이터"
+        },
+        {
+          "label": "IPICS 2026 · S3-P17 · Styx-A·B·M",
+          "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=104"
         }
       ],
       "fieldReportNote": "2014/2015 남극활동 보고서는 도서관 인쇄본 소장을 확인했습니다. 최초 시추 기록은 Han et al. (2015)의 공개 논문에서 확인했습니다.",
@@ -695,6 +737,87 @@ window.atlasCatalog = {
           "id": "styx-2025-26-firn",
           "sampleIds": [
             "styx-2025-firn"
+          ]
+        },
+        {
+          "id": "styx-it-1995-field",
+          "sampleIds": [
+            "styx-italy-1995"
+          ],
+          "title": "1995/96 이탈리아 비교 시추",
+          "source": "Udisti et al. (1999) · Ice-core sampling",
+          "url": "https://doi.org/10.3189/172756499781821265",
+          "linkText": "원문 열기",
+          "rows": [
+            [
+              "코어",
+              "1995년 11월에 116 m 코어를 시추했습니다."
+            ],
+            [
+              "분석",
+              "93.41 m의 화산 기원 층 주변 30 cm 구간을 3 cm마다 분석했습니다."
+            ]
+          ]
+        },
+        {
+          "id": "styx-2012-field",
+          "sampleIds": [
+            "styx-snowpit-2012"
+          ],
+          "title": "2011/12 Styx Snow Pit 채취",
+          "source": "극지연구소 · 주상 눈시료 채취 기록",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/7099/1/7134.pdf#page=1",
+          "linkText": "원문 열기",
+          "rows": [
+            [
+              "조사 기간",
+              "2012.01.06–01.08"
+            ],
+            [
+              "채취",
+              "1.5 m 깊이에서 2.5 cm 간격으로 60점을 채취했습니다. 위치와 분석 결과는 Kwak et al. (2015)에 수록되어 있습니다."
+            ]
+          ]
+        },
+        {
+          "id": "styx-pit-2014",
+          "sampleIds": [
+            "styx-snowpit"
+          ],
+          "title": "2014/15 Styx Snow Pit",
+          "source": "Nyamgerel et al. (2021) · §2",
+          "url": "https://doi.org/10.1175/EI-D-20-0018.1",
+          "linkText": "원문 열기",
+          "rows": [
+            [
+              "채취",
+              "2014년 12월 · 5 cm 간격"
+            ],
+            [
+              "기록 범위",
+              "논문에서 해석한 2011년 1월–2015년 1월의 적설 기록입니다."
+            ]
+          ]
+        },
+        {
+          "id": "styx-2014-ab",
+          "sampleIds": [
+            "styx-a",
+            "styx-b"
+          ],
+          "title": "2014/15 Styx-A·B 핸드오거 시추",
+          "source": "Ro et al. (2022) · §2.1",
+          "url": "https://doi.org/10.3389/feart.2022.896470",
+          "linkText": "원문 열기",
+          "rows": [
+            [
+              "회수 길이",
+              "Styx-A 11.29 m · Styx-B 8.84 m"
+            ],
+            [
+              "거리",
+              "두 시추 지점 사이 거리는 174 m입니다."
+            ]
           ]
         }
       ],
@@ -850,7 +973,8 @@ window.atlasCatalog = {
             "label": "Ro et al. (2022) · §2.1",
             "url": "https://doi.org/10.3389/feart.2022.896470"
           },
-          "locationNote": "Styx Glacier Plateau의 별도 시추공입니다. Ro et al. (2022)은 Styx-A와 Styx-B 지점 사이 거리를 174 m로 기록했습니다."
+          "locationNote": "Styx Glacier Plateau의 별도 시추공입니다. Ro et al. (2022)은 Styx-A와 Styx-B 지점 사이 거리를 174 m로 기록했습니다.",
+          "season": "2014/15"
         },
         {
           "id": "styx-firn-air",
@@ -866,12 +990,17 @@ window.atlasCatalog = {
         },
         {
           "id": "styx-snowpit",
-          "name": "Styx Snow Pit",
-          "kind": "눈 시료",
+          "name": "Styx 2014 Snow Pit",
+          "kind": "Snow Pit",
           "source": {
             "label": "Nyamgerel et al. (2021)",
             "url": "https://doi.org/10.1175/EI-D-20-0018.1"
-          }
+          },
+          "season": "2014/15",
+          "drillDate": "2014.12",
+          "depth": "1.57 m (논문) · 1.6 m (KPDC)",
+          "description": "Nyamgerel et al. (2021)은 5 cm 간격으로 채취한 1.57 m 기록을 분석했습니다. 같은 시즌 KPDC 미량원소 자료에는 깊이 1.6 m로 기재되어 있습니다.",
+          "locationNote": "등록본마다 위치가 다릅니다. KPDC 이온 자료의 경도 부호도 문헌과 달라 정밀 좌표를 확정하지 않았습니다."
         },
         {
           "id": "styx-2016-long",
@@ -924,7 +1053,58 @@ window.atlasCatalog = {
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
           },
           "drillDate": "2025.12.04",
-          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다. KPDC에는 8.1 m로 표기됩니다."
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다. KPDC에는 8.1 m로 표기됩니다.",
+          "campaign": "nvl-2025",
+          "lengthSource": {
+            "label": "2025/26 펀코어 채취표",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "campaignPosition": {
+            "lat": -73.8513,
+            "lon": 163.6857167,
+            "coordinates": "73°51.078′ S · 163°41.143′ E"
+          }
+        },
+        {
+          "id": "styx-snowpit-2012",
+          "name": "Styx 2012 Snow Pit",
+          "mapName": "Styx Pit · 2012",
+          "kind": "Snow Pit",
+          "depth": "1.5 m",
+          "season": "2011/12",
+          "drillDate": "2012.01.06–01.08",
+          "lat": -73.9,
+          "lon": 163.7666667,
+          "coordinates": "73°54′ S · 163°46′ E",
+          "source": {
+            "label": "Kwak et al. (2015) · Ocean and Polar Research",
+            "url": "https://doi.org/10.4217/OPR.2015.37.2.127"
+          },
+          "locationSource": {
+            "label": "Kwak et al. (2015) · Ocean and Polar Research",
+            "url": "https://doi.org/10.4217/OPR.2015.37.2.127"
+          },
+          "locationNote": "논문에 분 단위로 보고된 조사 위치입니다.",
+          "description": "고도 1,750 m에서 2.5 cm 간격으로 눈 시료 60점을 채취했습니다. 2014년 채취한 1.57 m Snow Pit과 구분합니다."
+        },
+        {
+          "id": "styx-italy-1995",
+          "name": "Styx 1995 · 이탈리아 비교 코어",
+          "kind": "비교 빙하코어",
+          "mapName": "Styx · 1995",
+          "season": "1995/96",
+          "drillDate": "1995.11",
+          "depth": "116 m",
+          "lat": -73.8666667,
+          "lon": 163.9333333,
+          "coordinates": "73°52′ S · 163°56′ E",
+          "source": {
+            "label": "Udisti et al. (1999) · Ice-core sampling",
+            "url": "https://doi.org/10.3189/172756499781821265"
+          },
+          "locationNote": "1995/96 이탈리아 조사 지점입니다. 논문의 분 단위 좌표를 표시했습니다.",
+          "description": "고도 1,750 m에서 시추한 비교 연구용 코어입니다. 논문은 깊이 93.41 m의 어두운 층과 주변 이온 조성을 분석했습니다.",
+          "comparison": true
         }
       ],
       "depthSource": {
@@ -1121,7 +1301,17 @@ window.atlasCatalog = {
           "mapName": "Tourmaline · 2025/26",
           "drillDate": "2025.12.04",
           "depth": "4.27 m",
-          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다.",
+          "campaign": "nvl-2025",
+          "lengthSource": {
+            "label": "2025/26 펀코어 채취표",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "campaignPosition": {
+            "lat": -74.1625,
+            "lon": 163.3917,
+            "coordinates": "74°09.750′ S · 163°23.502′ E"
+          }
         },
         {
           "id": "tourmaline-2018-auger-a",
@@ -1370,7 +1560,7 @@ window.atlasCatalog = {
         {
           "id": "melbourne-saddle-snowpit",
           "name": "Saddle Snow Pit",
-          "kind": "눈 시료",
+          "kind": "Snow Pit",
           "season": "2025/26",
           "depth": "2.35 m",
           "source": {
@@ -1437,7 +1627,17 @@ window.atlasCatalog = {
           "locationNote": "보고서의 Mt. Melbourne camp (west pole) 채취 위치입니다.",
           "drillDate": "2025.11.24",
           "depth": "7.12 m",
-          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다.",
+          "campaign": "nvl-2025",
+          "lengthSource": {
+            "label": "2025/26 펀코어 채취표",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "campaignPosition": {
+            "lat": -74.2315,
+            "lon": 164.5183833,
+            "coordinates": "74°13.890′ S · 164°31.103′ E"
+          }
         },
         {
           "id": "melbourne-2025-south",
@@ -1455,7 +1655,17 @@ window.atlasCatalog = {
           "locationNote": "2025/26 시즌 남쪽 중간 지점에서 별도로 채취했습니다.",
           "drillDate": "2025.12.02",
           "depth": "8.12 m",
-          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다.",
+          "campaign": "nvl-2025",
+          "lengthSource": {
+            "label": "2025/26 펀코어 채취표",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "campaignPosition": {
+            "lat": -74.4194167,
+            "lon": 164.7785,
+            "coordinates": "74°25.165′ S · 164°46.710′ E"
+          }
         }
       ],
       "depthSource": {
@@ -1558,6 +1768,22 @@ window.atlasCatalog = {
             "larsen-23",
             "larsen-transect"
           ]
+        },
+        {
+          "id": "larsen-2019-surface",
+          "sampleIds": [
+            "larsen-surface-2019"
+          ],
+          "title": "2018/19 Larsen 표면빙 조사",
+          "source": "Lee et al. (2022) · §2, Fig. 2",
+          "url": "https://tc.copernicus.org/articles/16/2301/2022/#section2",
+          "linkText": "원문 열기",
+          "rows": [
+            [
+              "채취",
+              "별도 측선 1.3 km · 20 m 간격 · 깊이 5–10 cm"
+            ]
+          ]
         }
       ],
       "projectReports": [
@@ -1633,7 +1859,17 @@ window.atlasCatalog = {
           "source": {
             "label": "Lee et al. (2022)",
             "url": "https://doi.org/10.5194/tc-16-2301-2022"
-          }
+          },
+          "depth": "약 10.4 m",
+          "drillDate": "2019.01",
+          "lat": -74.9319,
+          "lon": 161.6018,
+          "coordinates": "74.9319° S · 161.6018° E",
+          "locationSource": {
+            "label": "Lee et al. (2022) · §2, Fig. 2",
+            "url": "https://tc.copernicus.org/articles/16/2301/2022/#section2"
+          },
+          "description": "PANGAEA 946199에 기록된 분석 깊이는 0.20–10.35 m입니다."
         },
         {
           "id": "larsen-transect",
@@ -1661,7 +1897,30 @@ window.atlasCatalog = {
           },
           "drillDate": "2025.12.01",
           "depth": "4.46 m",
-          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다.",
+          "campaign": "nvl-2025",
+          "lengthSource": {
+            "label": "2025/26 펀코어 채취표",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "campaignPosition": {
+            "lat": -74.9311333,
+            "lon": 161.5355167,
+            "coordinates": "74°55.868′ S · 161°32.131′ E"
+          }
+        },
+        {
+          "id": "larsen-surface-2019",
+          "name": "Larsen 2019 표면빙 측선",
+          "season": "2018/19",
+          "drillDate": "2019.01",
+          "kind": "블루아이스 표면 횡단 채취",
+          "depth": "5–10 cm 채취 깊이",
+          "source": {
+            "label": "Lee et al. (2022) · §2, Fig. 2",
+            "url": "https://tc.copernicus.org/articles/16/2301/2022/#section2"
+          },
+          "description": "1.3 km 측선을 따라 20 m 간격으로 채취한 표면빙입니다. 약 2 m 코어를 회수해 1.95 m 깊이에서 분석한 횡단 시료와 구분합니다."
         }
       ],
       "depthSource": {
@@ -1674,7 +1933,7 @@ window.atlasCatalog = {
       "name": "Elephant Moraine",
       "mapName": "Elephant Moraine",
       "code": "EM-D",
-      "region": "Elephant Moraine · Texas Bowl",
+      "region": "Victoria Land · Elephant Moraine",
       "aliases": "Elephant EM-D EM-K 엘리펀트 모레인",
       "season": "2016/17",
       "class": "blue",
@@ -1685,7 +1944,7 @@ window.atlasCatalog = {
       "fieldDetails": [],
       "depth": "10.14",
       "drillDates": "2016.12.13 · EM-D",
-      "summary": "Elephant Moraine Texas Bowl의 EM-D 코어입니다. Lee et al. (2022)에 CH₄와 CO₂ 비교 분석 결과가 수록되어 있습니다.",
+      "summary": "EM-D는 10.14 m 코어입니다. 이 지역의 EM-B·C·K는 각각 별도 코어로, 분석한 시료마다 ⁸¹Kr 연대가 다릅니다. 시료를 선택하면 코어별 측정값을 볼 수 있습니다.",
       "tags": [
         "블루아이스",
         "온실기체"
@@ -1702,6 +1961,10 @@ window.atlasCatalog = {
         {
           "label": "Jang et al. (2017) · Elephant Moraine 예비 조사",
           "url": "https://www.jgsk.or.kr/_common/do.php?a=full&aidx=11488&b=&bidx=866"
+        },
+        {
+          "label": "Lee et al. (2025) · §2.1, Fig. 1",
+          "url": "https://tc.copernicus.org/articles/19/3295/2025/#section2"
         }
       ],
       "coordinateNote": "EM-D의 보고 좌표입니다. Main Icefield 및 EM-K는 별도 시료입니다.",
@@ -1741,8 +2004,28 @@ window.atlasCatalog = {
           ],
           "id": "elephant-2016-17-drilling",
           "sampleIds": [
+            "em-b",
             "em-c",
-            "em-d"
+            "em-d",
+            "em-k"
+          ]
+        },
+        {
+          "id": "elephant-field-2022",
+          "sampleIds": [],
+          "title": "2021/22 Elephant Moraine 지상 레이더 조사",
+          "source": "KOPRI-KPDC-00003123 · Elephant Moraine GPR",
+          "url": "https://kpdc.kopri.re.kr/search/91488fae-b88c-4cff-a63d-abc1c7698611",
+          "linkText": "KPDC 관측 정보",
+          "rows": [
+            [
+              "조사일",
+              "2022.01.06"
+            ],
+            [
+              "목적",
+              "빙하 내부의 층 경계를 조사한 GPR 관측입니다."
+            ]
           ]
         }
       ],
@@ -1768,6 +2051,36 @@ window.atlasCatalog = {
           "sampleIds": [
             "em-b"
           ]
+        },
+        {
+          "id": "elephant-kr-dating",
+          "sampleIds": [
+            "em-b",
+            "em-c",
+            "em-k"
+          ],
+          "title": "EM-B·C·K 시료별 ⁸¹Kr 기체연대",
+          "source": "Lee et al. (2025) · Table 2, §3.2",
+          "url": "https://tc.copernicus.org/articles/19/3295/2025/#section3",
+          "linkText": "논문 결과 보기",
+          "rows": [
+            [
+              "EM-B",
+              "83–119 kyr BP"
+            ],
+            [
+              "EM-C",
+              "93–124 kyr BP"
+            ],
+            [
+              "EM-K",
+              "320–385 kyr BP · 현대 공기 혼입 보정"
+            ],
+            [
+              "해석",
+              "통계·계통 오차를 고려한 분석 시료의 범위입니다. EM-D에는 이 값을 적용하지 않습니다."
+            ]
+          ]
         }
       ],
       "samples": [
@@ -1789,8 +2102,16 @@ window.atlasCatalog = {
           "kind": "블루아이스 코어",
           "season": "2016/17",
           "source": {
-            "label": "Lee et al. (2025) · §2.1",
-            "url": "https://doi.org/10.5194/tc-19-3295-2025"
+            "label": "2016/17 남극활동보고서 · pp. 764–772",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=775"
+          },
+          "depth": "10.155 m",
+          "drillDate": "2016.11.26–11.28",
+          "description": "Lee et al. (2025)에서 분석한 구간의 ⁸¹Kr 기체연대 범위는 83–119 kyr BP입니다. 계통오차를 포함한 범위이며 코어 전체의 깊이–연대 관계로 확대할 수 없습니다.",
+          "locationNote": "EM-C·D의 기준이 되는 별도 시추공입니다.",
+          "lengthSource": {
+            "label": "2016/17 남극활동보고서 · pp. 764–772",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=775"
           }
         },
         {
@@ -1799,8 +2120,16 @@ window.atlasCatalog = {
           "kind": "블루아이스 코어",
           "season": "2016/17",
           "source": {
-            "label": "Lee et al. (2025) · §2.1",
-            "url": "https://doi.org/10.5194/tc-19-3295-2025"
+            "label": "2016/17 남극활동보고서 · pp. 764–772",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=775"
+          },
+          "depth": "6.705 m",
+          "drillDate": "2016.12.13–12.14 중",
+          "description": "Lee et al. (2025)에서 분석한 구간의 ⁸¹Kr 기체연대 범위는 93–124 kyr BP입니다. 계통오차를 포함한 범위이며 코어 전체의 깊이–연대 관계로 확대할 수 없습니다.",
+          "locationNote": "활동보고서에는 EM-B의 남쪽 약 3 m 지점으로 기록되어 있습니다.",
+          "lengthSource": {
+            "label": "2016/17 남극활동보고서 · pp. 764–772",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=775"
           }
         },
         {
@@ -1809,8 +2138,24 @@ window.atlasCatalog = {
           "kind": "블루아이스 코어",
           "season": "2016/17",
           "source": {
-            "label": "Lee et al. (2025) · §2.1",
-            "url": "https://doi.org/10.5194/tc-19-3295-2025"
+            "label": "2016/17 남극활동보고서 · pp. 764–772",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=775"
+          },
+          "depth": "5.45 m",
+          "drillDate": "2016.12.14",
+          "description": "Lee et al. (2025)에서 분석한 구간의 ⁸¹Kr 기체연대 범위는 320–385 kyr BP입니다. 계통오차를 포함한 범위이며 코어 전체의 깊이–연대 관계로 확대할 수 없습니다.",
+          "locationNote": "KPDC에 등록된 EM-K 시추 위치입니다.",
+          "mapName": "EM-K",
+          "lat": -76.328861,
+          "lon": 157.212556,
+          "coordinates": "76.328861° S · 157.212556° E",
+          "locationSource": {
+            "url": "https://kpdc.kopri.re.kr/search/d30cecea-6d37-41db-9f01-4487dfd5720a",
+            "label": "KOPRI-KPDC-00003288 · EM-K 등록 좌표"
+          },
+          "lengthSource": {
+            "label": "2016/17 남극활동보고서 · pp. 764–772",
+            "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=775"
           }
         }
       ],
@@ -2056,7 +2401,7 @@ window.atlasCatalog = {
         {
           "id": "cpsw-snowpit",
           "name": "CPSW Snow Pit",
-          "kind": "눈 시료",
+          "kind": "Snow Pit",
           "season": "2023/24",
           "depth": "약 1 m",
           "source": {
@@ -2147,6 +2492,30 @@ window.atlasCatalog = {
           "sampleIds": [
             "moore-2016"
           ]
+        },
+        {
+          "id": "moore-2012-ana02c",
+          "sampleIds": [
+            "moore-2012-snowpit"
+          ],
+          "title": "2011/12 Moore Dome 시추 후보지 조사",
+          "source": "극지연구소 · The Amundsen Sea Expedition 2012 (ANA02C) §6.3 · pp. 110–115",
+          "url": "https://repository.kopri.re.kr/bitstream/201206/4603/1/5-13.pdf#page=113",
+          "linkText": "원문 열기",
+          "rows": [
+            [
+              "참여",
+              "Hong, Sangbum · Choi, Taejin · Park, Ha Dong · Kim, Hyungjoon · Haam, Suk Hyun"
+            ],
+            [
+              "Snow Pit",
+              "2012.02.17–02.19 · 깊이 2.5 m에서 10 cm 간격으로 온도, 5 cm 간격으로 밀도를 조사했습니다."
+            ],
+            [
+              "GPR",
+              "캠프에서 남쪽으로 약 1.5 km 구간을 왕복 조사했습니다. 관측 범위 내에서는 기반암까지의 두께가 확정되지 않았습니다."
+            ]
+          ]
         }
       ],
       "projectReports": [
@@ -2195,7 +2564,7 @@ window.atlasCatalog = {
           "primary": true,
           "season": "2015/16",
           "depth": "10.11 m",
-          "kind": "적설·빙하코어",
+          "kind": "펀코어",
           "source": {
             "label": "KPDC-00002318 · Moore Dome 적설 코어",
             "url": "https://kpdc.kopri.re.kr/search/672eacb5-1402-46ad-b83c-a633e9e1c947"
@@ -2204,13 +2573,24 @@ window.atlasCatalog = {
         {
           "id": "moore-2012-snowpit",
           "name": "Moore Dome 2012 Snow Pit",
-          "kind": "눈 시료",
+          "kind": "Snow Pit",
           "season": "2011/12",
           "depth": "2.5 m",
           "source": {
             "label": "Hong et al. (2023)",
             "url": "https://doi.org/10.24425/ppr.2023.145440"
-          }
+          },
+          "drillDate": "2012.02.17–02.19",
+          "lat": -74.3626667,
+          "lon": -111.3483333,
+          "coordinates": "74°21′45.6″ S · 111°20′54.0″ W",
+          "mapName": "Moore · 2012 조사",
+          "locationSource": {
+            "label": "극지연구소 · The Amundsen Sea Expedition 2012 (ANA02C) §6.3 · pp. 110–115",
+            "url": "https://repository.kopri.re.kr/bitstream/201206/4603/1/5-13.pdf#page=113"
+          },
+          "locationNote": "ANA02C가 제시한 조사 지점입니다. Snow Pit은 캠프 동쪽 약 150 m에 있었으며 핀은 조사 대표점을 가리킵니다.",
+          "positionScope": "조사 대표점"
         }
       ],
       "depthSource": {
@@ -2350,7 +2730,7 @@ window.atlasCatalog = {
       "summary": "Mt. Melbourne Peak에서 회수한 6.44 m 펀코어입니다. KPDC에는 6.4 m로 표기되며, 약 4 cm 간격의 물안정동위원소 자료가 등록돼 있습니다.",
       "tags": [
         "물안정동위원소",
-        "적설 코어"
+        "펀코어"
       ],
       "coordinateSource": {
         "label": "KPDC-00003244 · Mt. Melbourne Peak 적설 코어",
@@ -2408,13 +2788,23 @@ window.atlasCatalog = {
           "primary": true,
           "season": "2025/26",
           "depth": "6.44 m",
-          "kind": "적설·빙하코어",
+          "kind": "펀코어",
           "source": {
             "label": "KPDC-00003244 · Mt. Melbourne Peak 적설 코어",
             "url": "https://kpdc.kopri.re.kr/search/821ef164-ca18-4c95-8d74-64840bae5d50"
           },
           "drillDate": "2025.11.27",
-          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다. KPDC에는 6.4 m로 표기됩니다."
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다. KPDC에는 6.4 m로 표기됩니다.",
+          "campaign": "nvl-2025",
+          "lengthSource": {
+            "label": "2025/26 펀코어 채취표",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "campaignPosition": {
+            "lat": -74.3524667,
+            "lon": 164.68655,
+            "coordinates": "74°21.148′ S · 164°41.193′ E"
+          }
         }
       ],
       "depthSource": {
@@ -2424,7 +2814,7 @@ window.atlasCatalog = {
     },
     {
       "id": "browning-pass",
-      "name": "Browning Pass · 2025/26",
+      "name": "Browning Pass",
       "mapName": "Browning Pass",
       "code": "Browning Pass",
       "region": "Northern Victoria Land",
@@ -2462,7 +2852,17 @@ window.atlasCatalog = {
           },
           "drillDate": "2025.11.23",
           "depth": "8.07 m",
-          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다.",
+          "campaign": "nvl-2025",
+          "lengthSource": {
+            "label": "2025/26 펀코어 채취표",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "campaignPosition": {
+            "lat": -74.681,
+            "lon": 163.6987,
+            "coordinates": "74°40.860′ S · 163°41.922′ E"
+          }
         },
         {
           "id": "browning-2019-auger",
@@ -2588,7 +2988,17 @@ window.atlasCatalog = {
           },
           "drillDate": "2025.12.02",
           "depth": "8.25 m",
-          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다."
+          "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다.",
+          "campaign": "nvl-2025",
+          "lengthSource": {
+            "label": "2025/26 펀코어 채취표",
+            "url": "https://maojao.github.io/kopri-ice-core-atlas-public/data/nvl-firn-sampling-2025-26.csv"
+          },
+          "campaignPosition": {
+            "lat": -74.49195,
+            "lon": 165.2231167,
+            "coordinates": "74°29.517′ S · 165°13.387′ E"
+          }
         }
       ],
       "fieldRecords": [
@@ -2679,7 +3089,8 @@ window.atlasCatalog = {
             "label": "2018/19 남극활동보고서 · pp. 562, 566–567 · K-루트 표 1",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=583"
           },
-          "depth": "약 8 m"
+          "depth": "약 8 m",
+          "positionScope": "조사 대표점"
         }
       ],
       "fieldRecords": [
@@ -2754,7 +3165,8 @@ window.atlasCatalog = {
             "label": "2025/26 남극활동보고서 · pp. 206, 208 · K-루트 110 km 베이스캠프",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=216"
           },
-          "depth": "최대 6.6 m"
+          "depth": "최대 6.6 m",
+          "positionScope": "조사 대표점"
         }
       ],
       "fieldRecords": [
@@ -2825,7 +3237,8 @@ window.atlasCatalog = {
             "label": "2016/17 남극활동보고서 · p. 777 · Mt. Rittmann 빙설 시료",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
           },
-          "depth": "6.24 m"
+          "depth": "6.24 m",
+          "positionScope": "조사 대표점"
         },
         {
           "id": "rittmann-542",
@@ -2902,6 +3315,107 @@ window.atlasCatalog = {
         "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001877/SERVICE/000000001877_01.PDF#page=788"
       },
       "coordinateNote": "보고서에 개별 코어 좌표는 기재되지 않았습니다."
+    },
+    {
+      "id": "reckling",
+      "name": "Reckling Moraine",
+      "mapName": "Reckling Moraine",
+      "code": "RMS",
+      "region": "Victoria Land · Reckling Moraine",
+      "aliases": "Reckling RM RMS 레클링 레클린 모레인 청빙 표면빙",
+      "season": "2018/19",
+      "class": "blue",
+      "group": "victoria",
+      "lat": -76.238667,
+      "lon": 158.395133,
+      "coordinates": "76.238667° S · 158.395133° E",
+      "fieldDetails": [
+        [
+          "측선 길이",
+          "700 m"
+        ],
+        [
+          "채취 간격",
+          "10 m"
+        ],
+        [
+          "표면빙 시료",
+          "70점"
+        ]
+      ],
+      "depth": null,
+      "samplingDepth": "5–10 cm",
+      "drillDates": "2018/19 남극 하계",
+      "summary": "700 m 측선을 따라 10 m 간격으로 표면에서 5–10 cm 깊이의 블루아이스 70점을 채취했습니다. 분석자료에서 시료 번호별 물안정동위원소와 d-excess를 볼 수 있습니다.",
+      "tags": [
+        "표면빙",
+        "물안정동위원소"
+      ],
+      "coordinateSource": {
+        "url": "https://kpdc.kopri.re.kr/search/3635d5db-25f6-45f0-9286-77c0a803f5a1",
+        "label": "KOPRI-KPDC-00003289 · Reckling Moraine 표면빙"
+      },
+      "coordinateNote": "KPDC의 측선 대표 좌표입니다. 70개 시료의 개별 위치는 공개 표에 없습니다.",
+      "sources": [
+        {
+          "url": "https://kpdc.kopri.re.kr/search/3635d5db-25f6-45f0-9286-77c0a803f5a1",
+          "label": "KOPRI-KPDC-00003289 · Reckling Moraine 표면빙"
+        },
+        {
+          "label": "Lee et al. (2025) · §2.1, Fig. 1",
+          "url": "https://tc.copernicus.org/articles/19/3295/2025/#section2"
+        },
+        {
+          "label": "Lee et al. (2025) · Table S3",
+          "url": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=7"
+        }
+      ],
+      "samples": [
+        {
+          "id": "reckling-rms",
+          "name": "Reckling 표면빙 · RMS 1–70",
+          "mapName": "Reckling RMS",
+          "kind": "블루아이스 표면 횡단 채취",
+          "season": "2018/19",
+          "primary": true,
+          "depth": "5–10 cm 채취 깊이",
+          "source": {
+            "label": "Lee et al. (2025) · §2.1, Fig. 1",
+            "url": "https://tc.copernicus.org/articles/19/3295/2025/#section2"
+          },
+          "locationNote": "측선의 대표점입니다.",
+          "positionScope": "조사 대표점"
+        }
+      ],
+      "fieldRecords": [
+        {
+          "id": "reckling-2018-19-transect",
+          "sampleIds": [
+            "reckling-rms"
+          ],
+          "title": "2018/19 Reckling Moraine 표면빙 횡단 채취",
+          "source": "Lee et al. (2025) · §2.1, Fig. 1",
+          "url": "https://tc.copernicus.org/articles/19/3295/2025/#section2",
+          "linkText": "채취 방법과 위치도",
+          "rows": [
+            [
+              "시료",
+              "표면빙 70점 · 깊이 5–10 cm · 10 m 간격"
+            ],
+            [
+              "분석",
+              "KOPRI에서 CRDS로 δ¹⁸O와 δ²H를 측정했습니다. 보충표 S3에는 d-excess도 수록되어 있습니다."
+            ],
+            [
+              "인근 조사",
+              "같은 시즌 Elephant Moraine과 Reckling Moraine 일부에서 항공 빙하 레이더(IPR) 관측을 수행했습니다."
+            ]
+          ]
+        }
+      ],
+      "projectReports": [],
+      "transectLength": "700",
+      "surfaceCount": 70
     }
   ],
   "landmarks": [
@@ -2946,22 +3460,22 @@ window.atlasCatalog = {
     {
       "id": "gv7-isotopes",
       "site": "gv7",
-      "state": "results",
-      "title": "물안정동위원소",
+      "state": "open",
+      "title": "GV7-C 물안정동위원소와 적설량",
       "category": "물안정동위원소",
       "scope": "1782–2013 CE",
       "variables": "δ¹⁸O · d-excess · 적설량",
-      "url": "https://doi.org/10.5194/esd-17-1799-2026",
+      "url": "https://kpdc.kopri.re.kr/search/5ec2cf60-ccc8-48b1-8f8e-4096b17e07f2",
       "repository": "KPDC",
       "identifier": "KOPRI-KPDC-00000654",
-      "action": "논문 열기",
+      "action": "KPDC 다운로드 페이지",
       "links": [
         {
-          "url": "https://kpdc.kopri.re.kr/search/333a3549-0a84-4d0f-90c3-af872bdce6ab",
-          "label": "KPDC 등록 정보 · 파일 이용 신청"
+          "label": "논문 열기",
+          "url": "https://doi.org/10.5194/esd-17-1799-2026"
         }
       ],
-      "note": "논문은 1782–2013 CE의 연평균을 사용했습니다. KPDC 표시 기준으로 파일은 이용 신청 대상입니다.",
+      "note": "2026.12.11 갱신본의 ZIP 파일은 KPDC에서 Download로 표시됩니다. 그래프는 논문 Fig. 2입니다. 1782–2013 CE는 논문의 연평균 분석 기간입니다.",
       "sampleIds": [
         "gv7-c"
       ]
@@ -2970,7 +3484,7 @@ window.atlasCatalog = {
       "id": "gv7-ions",
       "site": "gv7",
       "state": "record",
-      "title": "주요 이온",
+      "title": "GV7-C 상부 주요 이온",
       "category": "주요 이온",
       "scope": "GV7-C 상부 0–약 15 m",
       "variables": "주요 이온",
@@ -3286,16 +3800,18 @@ window.atlasCatalog = {
       "id": "tourmaline-ions",
       "site": "tourmaline",
       "state": "record",
-      "title": "주요 이온",
+      "title": "Tourmaline 하부 주요 이온",
       "category": "주요 이온",
-      "scope": "Tourmaline Plateau",
-      "variables": "주요 이온",
+      "scope": "42–62 m",
+      "variables": "MSA · SO₄²⁻ · NO₃⁻ · Na⁺",
       "url": "https://kpdc.kopri.re.kr/search/62eb48e5-1e0c-4262-953c-15ceedaaa564",
       "repository": "KPDC",
       "identifier": "KOPRI-KPDC-00001846",
       "sampleIds": [
         "tourmaline-2018"
-      ]
+      ],
+      "note": "KPDC 설명과 파일 목록에 표시된 분석 깊이입니다.",
+      "action": "KPDC 정보 · 파일 신청"
     },
     {
       "id": "tourmaline-cfa",
@@ -3385,7 +3901,8 @@ window.atlasCatalog = {
       "identifier": "10.1594/PANGAEA.946096",
       "sampleIds": [
         "larsen-23",
-        "larsen-transect"
+        "larsen-transect",
+        "larsen-surface-2019"
       ]
     },
     {
@@ -3423,16 +3940,24 @@ window.atlasCatalog = {
     {
       "id": "elephant-isotopes",
       "site": "elephant",
-      "state": "record",
+      "state": "open",
       "title": "EM-K 물안정동위원소",
       "category": "물안정동위원소",
-      "scope": "별도 시료 EM-K",
-      "variables": "물안정동위원소",
-      "url": "https://kpdc.kopri.re.kr/search/d30cecea-6d37-41db-9f01-4487dfd5720a",
-      "repository": "KPDC",
+      "scope": "55–540 cm · 21개 깊이",
+      "variables": "δ¹⁸O · δ²H · d-excess",
+      "url": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=10",
+      "repository": "The Cryosphere · KPDC",
       "identifier": "KOPRI-KPDC-00003288",
       "sampleIds": [
         "em-k"
+      ],
+      "action": "보충표 S4",
+      "note": "논문 보충표의 측정값을 제공합니다. KPDC 원파일은 별도 신청 대상입니다.",
+      "links": [
+        {
+          "url": "https://kpdc.kopri.re.kr/search/d30cecea-6d37-41db-9f01-4487dfd5720a",
+          "label": "KOPRI-KPDC-00003288 · 등록 정보"
+        }
       ]
     },
     {
@@ -3946,6 +4471,361 @@ window.atlasCatalog = {
       "identifier": "KOPRI-KPDC-00002320",
       "url": "https://kpdc.kopri.re.kr/search/e0cbff7a-a296-4828-8c7c-3f875b5dbc7b",
       "note": "KPDC에서 원자료 이용 신청이 필요합니다."
+    },
+    {
+      "id": "elephant-em-b-profiles",
+      "site": "elephant",
+      "state": "open",
+      "title": "EM-B 깊이별 CO₂·CH₄ 농도",
+      "category": "온실기체",
+      "scope": "CO₂ 48개 · CH₄ 18개 깊이",
+      "variables": "CO₂ (ppm) · CH₄ (ppb)",
+      "url": "https://doi.org/10.5194/tc-19-3295-2025-supplement",
+      "action": "논문 보충표",
+      "repository": "The Cryosphere",
+      "identifier": "10.5194/tc-19-3295-2025-supplement · S1–S2",
+      "sampleIds": [
+        "em-b"
+      ],
+      "note": "두 기체의 측정 깊이가 다릅니다. 표층의 변질 가능성을 고려해 해석하세요."
+    },
+    {
+      "id": "elephant-em-c-profiles",
+      "site": "elephant",
+      "state": "open",
+      "title": "EM-C 깊이별 CO₂·CH₄ 농도",
+      "category": "온실기체",
+      "scope": "CO₂ 30개 · CH₄ 18개 깊이",
+      "variables": "CO₂ (ppm) · CH₄ (ppb)",
+      "url": "https://doi.org/10.5194/tc-19-3295-2025-supplement",
+      "action": "논문 보충표",
+      "repository": "The Cryosphere",
+      "identifier": "10.5194/tc-19-3295-2025-supplement · S1–S2",
+      "sampleIds": [
+        "em-c"
+      ],
+      "note": "두 기체의 측정 깊이가 다릅니다. 표층의 변질 가능성을 고려해 해석하세요."
+    },
+    {
+      "id": "elephant-em-k-profiles",
+      "site": "elephant",
+      "state": "open",
+      "title": "EM-K 깊이별 CO₂·CH₄ 농도",
+      "category": "온실기체",
+      "scope": "CO₂ 14개 · CH₄ 12개 깊이",
+      "variables": "CO₂ (ppm) · CH₄ (ppb)",
+      "url": "https://doi.org/10.5194/tc-19-3295-2025-supplement",
+      "action": "논문 보충표",
+      "repository": "The Cryosphere",
+      "identifier": "10.5194/tc-19-3295-2025-supplement · S1–S2",
+      "sampleIds": [
+        "em-k"
+      ],
+      "note": "두 기체의 측정 깊이가 다릅니다. 표층의 변질 가능성을 고려해 해석하세요."
+    },
+    {
+      "id": "reckling-isotopes",
+      "site": "reckling",
+      "state": "open",
+      "title": "Reckling 표면빙 70점의 물안정동위원소",
+      "category": "물안정동위원소",
+      "scope": "RMS 1–70 · 5–10 cm",
+      "variables": "δ¹⁸O · δ²H · d-excess",
+      "url": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=7",
+      "repository": "The Cryosphere · KPDC",
+      "identifier": "KOPRI-KPDC-00003289",
+      "sampleIds": [
+        "reckling-rms"
+      ],
+      "note": "논문 보충표 S3에서 가져온 수치입니다. KPDC 원파일은 별도 신청 대상입니다.",
+      "action": "보충표 S3",
+      "links": [
+        {
+          "url": "https://kpdc.kopri.re.kr/search/3635d5db-25f6-45f0-9286-77c0a803f5a1",
+          "label": "KOPRI-KPDC-00003289 · 등록 정보"
+        }
+      ]
+    },
+    {
+      "id": "elephant-gpr-2022",
+      "site": "elephant",
+      "state": "record",
+      "title": "Elephant Moraine 빙하 내부 반사층 GPR",
+      "category": "지구물리",
+      "scope": "2022.01.06 · 2021/22 시즌",
+      "variables": "GPR",
+      "url": "https://kpdc.kopri.re.kr/search/91488fae-b88c-4cff-a63d-abc1c7698611",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00003123",
+      "sampleIds": [],
+      "note": "지역 관측 자료로 2016/17 개별 코어와 구분합니다."
+    },
+    {
+      "id": "gv7-ions-lower",
+      "site": "gv7",
+      "state": "record",
+      "title": "GV7 하부 주요 이온",
+      "category": "주요 이온",
+      "scope": "약 15–78 m",
+      "variables": "이온 크로마토그래피",
+      "url": "https://kpdc.kopri.re.kr/search/de30d5d4-ebfb-4ada-9fad-5278d3e45f5b",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00000789",
+      "sampleIds": [
+        "gv7-c"
+      ],
+      "note": "같은 시즌 78 m 연구 코어의 깊이 범위에 따라 연결했습니다. KPDC 제목에는 코어 문자가 없습니다. 원파일은 이용 신청이 필요합니다.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "gv7-snow-isotopes",
+      "site": "gv7",
+      "state": "record",
+      "title": "GV7 Snow Pit 물안정동위원소",
+      "category": "물안정동위원소",
+      "scope": "2013/14 · 3 m",
+      "variables": "δD · δ¹⁸O · CRDS",
+      "url": "https://kpdc.kopri.re.kr/search/273ad71e-4163-4e42-b44c-06d84c093793",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00000725",
+      "sampleIds": [
+        "gv7-snowpit-2013"
+      ]
+    },
+    {
+      "id": "gv7-snow-ions",
+      "site": "gv7",
+      "state": "record",
+      "title": "GV7 표층 눈의 주요 이온",
+      "category": "주요 이온",
+      "scope": "3 m 표층 눈",
+      "variables": "주요 이온",
+      "url": "https://kpdc.kopri.re.kr/search/0ac374f3-226f-4dd0-98ac-defc4f031f5d",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00000728",
+      "sampleIds": [
+        "gv7-snowpit-2013"
+      ],
+      "note": "KPDC에 수록된 지점과 시료 깊이를 기준으로 연결했습니다. 동위원소 시료와의 일대일 대응은 확인되지 않았습니다."
+    },
+    {
+      "id": "hercules-surface-ions",
+      "site": "hercules",
+      "state": "open",
+      "title": "Hercules Névé 표층 눈의 이온",
+      "category": "주요 이온",
+      "scope": "2015년 12월 · 표층 눈",
+      "variables": "이온 성분",
+      "url": "https://kpdc.kopri.re.kr/search/a0d49bce-895b-4f20-9707-ec1f0c80f6f0",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00001228",
+      "sampleIds": [],
+      "note": "KPDC의 Rawdata는 다운로드할 수 있고 Analysis Data는 신청이 필요합니다. 시료 코드가 없어 지점에 연결했습니다.",
+      "action": "KPDC 다운로드 페이지"
+    },
+    {
+      "id": "tourmaline-ions-top",
+      "site": "tourmaline",
+      "state": "record",
+      "title": "Tourmaline 상부 주요 이온",
+      "category": "주요 이온",
+      "scope": "0–20 m",
+      "variables": "MSA · SO₄²⁻ · NO₃⁻ · Na⁺",
+      "url": "https://kpdc.kopri.re.kr/search/465275ca-3d15-4557-a5d3-ec5eae5c4980",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00002364",
+      "sampleIds": [
+        "tourmaline-2018"
+      ],
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "tourmaline-ions-mid",
+      "site": "tourmaline",
+      "state": "record",
+      "title": "Tourmaline 중부 주요 이온",
+      "category": "주요 이온",
+      "scope": "20–40 m (자료명) · 20–42 m (설명)",
+      "variables": "MSA · SO₄²⁻ · NO₃⁻ · Na⁺",
+      "url": "https://kpdc.kopri.re.kr/search/06bb993c-6f90-45b3-841b-51057b54f523",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00002082",
+      "sampleIds": [
+        "tourmaline-2018"
+      ],
+      "note": "KPDC 등록본의 끝 깊이 표기가 다릅니다. 40–42 m 구간을 사용할 때 원파일에서 확인하세요.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "tourmaline-pit-water",
+      "site": "tourmaline",
+      "state": "record",
+      "title": "Tourmaline Snow Pit 물안정동위원소",
+      "category": "물안정동위원소",
+      "scope": "2018.12.20 · 약 2.4 m · 5 cm 간격",
+      "variables": "δ¹⁸O · δD",
+      "url": "https://kpdc.kopri.re.kr/search/936e314f-f957-4eb6-85a0-752792bd9412",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00001601",
+      "sampleIds": [
+        "tourmaline-2018-snowpit"
+      ],
+      "note": "활동보고서의 채취 깊이는 2.45 m입니다. 지도에는 현장기록의 좌표를 사용합니다."
+    },
+    {
+      "id": "tourmaline-pit-ions",
+      "site": "tourmaline",
+      "state": "record",
+      "title": "Tourmaline Snow Pit 이온",
+      "category": "주요 이온",
+      "scope": "2020년 등록",
+      "variables": "주상 눈시료 이온 성분",
+      "url": "https://kpdc.kopri.re.kr/search/87ad5cbe-5a53-4ae8-b9d1-05eaabefe1bb",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00001591",
+      "sampleIds": [],
+      "note": "KPDC 정보에 채취일이 명시되지 않아 지점 단위로 연결했습니다.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "cpsw-trace-elements",
+      "site": "cpsw",
+      "state": "record",
+      "title": "CPSW 천부코어 미량원소",
+      "category": "미량원소",
+      "scope": "2024년 시추",
+      "variables": "ICP-SFMS · 미량원소 농도",
+      "url": "https://kpdc.kopri.re.kr/search/897a3a41-9b71-4a7d-9ae1-8d317f7217e3",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00003032",
+      "sampleIds": [
+        "cpsw-2024"
+      ],
+      "note": "KPDC에 공개된 등록 정보입니다. 분석 파일은 이용 신청이 필요합니다.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "styx-16s",
+      "site": "styx",
+      "state": "record",
+      "title": "Styx 빙하코어 16S rRNA 등록 자료",
+      "category": "미생물",
+      "scope": "2025년 KPDC 등록",
+      "variables": "미생물 군집",
+      "url": "https://kpdc.kopri.re.kr/search/4971006c-c00a-4206-90c2-1054da0414d0",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00003064",
+      "sampleIds": [],
+      "note": "개별 코어 코드가 확인되지 않아 지점 단위로 연결했습니다.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "styx-metagenome",
+      "site": "styx",
+      "state": "record",
+      "title": "Styx 빙하코어 메타유전체 등록 자료",
+      "category": "미생물",
+      "scope": "2025년 KPDC 등록",
+      "variables": "미생물 군집",
+      "url": "https://kpdc.kopri.re.kr/search/bddd21f7-f144-44b3-ad63-16b27a9c75e5",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00003065",
+      "sampleIds": [],
+      "note": "개별 코어 코드가 확인되지 않아 지점 단위로 연결했습니다.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "styx-pit-trace",
+      "site": "styx",
+      "state": "record",
+      "title": "Styx 2014 Snow Pit 미량원소",
+      "category": "미량원소",
+      "scope": "2014.12.22–12.24 · KPDC 1.6 m",
+      "variables": "미량원소",
+      "url": "https://kpdc.kopri.re.kr/search/bdf1e019-1ac2-41fa-b49c-3c025562c71d",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00000637",
+      "sampleIds": [
+        "styx-snowpit"
+      ],
+      "note": "같은 시즌의 Snow Pit 기록으로 연결했습니다. 각 분석 시료의 일치 여부는 원자료 대조가 필요합니다.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "styx-pit-ions",
+      "site": "styx",
+      "state": "record",
+      "title": "Styx 2014 Snow Pit 이온",
+      "category": "주요 이온",
+      "scope": "2014/15",
+      "variables": "이온 크로마토그래피",
+      "url": "https://kpdc.kopri.re.kr/search/0edf73f9-8529-4c90-8778-d00a5aa2920b",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00000664",
+      "sampleIds": [
+        "styx-snowpit"
+      ],
+      "note": "등록본의 경도 부호는 논문과 달라 좌표에 반영하지 않았습니다."
+    },
+    {
+      "id": "styx-firn-ion-790",
+      "site": "styx",
+      "state": "record",
+      "title": "Styx 상부 펀코어 이온 · 2017 등록",
+      "category": "주요 이온",
+      "scope": "2014/15 채취",
+      "variables": "이온 크로마토그래피",
+      "url": "https://kpdc.kopri.re.kr/search/29639e7e-4f6e-4627-8617-3c0270342fc7",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00000790",
+      "sampleIds": [],
+      "note": "KPDC에 A·B 구분이 없습니다. 등록본 간 분석 범위가 겹칠 수 있습니다.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "styx-firn-ion-1035",
+      "site": "styx",
+      "state": "record",
+      "title": "Styx 상부 펀코어 이온 · 2018 등록",
+      "category": "주요 이온",
+      "scope": "2014/15 채취",
+      "variables": "이온 크로마토그래피",
+      "url": "https://kpdc.kopri.re.kr/search/7727d08c-3c59-4125-8099-446235bd496f",
+      "repository": "KPDC",
+      "identifier": "KOPRI-KPDC-00001035",
+      "sampleIds": [],
+      "note": "KPDC에 A·B 구분이 없습니다. 등록본 간 분석 범위가 겹칠 수 있습니다.",
+      "action": "KPDC 정보 · 파일 신청"
+    },
+    {
+      "id": "styx-2012-chemistry",
+      "site": "styx",
+      "state": "results",
+      "title": "2012 Snow Pit 계절별 이온·물안정동위원소",
+      "category": "주요 이온",
+      "scope": "1.5 m · 2.5 cm 간격",
+      "variables": "δ¹⁸O · d-excess · MSA · Na⁺ · F⁻",
+      "repository": "Ocean and Polar Research",
+      "identifier": "10.4217/OPR.2015.37.2.127",
+      "url": "https://doi.org/10.4217/OPR.2015.37.2.127",
+      "sampleIds": [
+        "styx-snowpit-2012"
+      ]
+    },
+    {
+      "id": "larsen-surface-water",
+      "site": "larsen",
+      "state": "open",
+      "title": "Larsen 표면빙 동위원소 횡단 자료",
+      "category": "물안정동위원소",
+      "scope": "2019년 · 5–10 cm",
+      "variables": "δ¹⁸O · δD · d-excess",
+      "repository": "PANGAEA",
+      "identifier": "10.1594/PANGAEA.946196",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.946196",
+      "sampleIds": [
+        "larsen-surface-2019"
+      ]
     }
   ],
   "papers": [
@@ -4033,7 +4913,8 @@ window.atlasCatalog = {
       "sampleIds": [
         "larsen-23",
         "larsen-transect",
-        "em-d"
+        "em-d",
+        "larsen-surface-2019"
       ],
       "publishedAt": "2022-06-15"
     },
@@ -4064,7 +4945,7 @@ window.atlasCatalog = {
       "state": "published",
       "year": 2021,
       "authors": "Nardin et al.",
-      "title": "Dating of the GV7 East Antarctic ice core by high-resolution chemical records",
+      "title": "Dating of the GV7 East Antarctic ice core by high-resolution chemical records and focus on the accumulation rate variability in the last millennium",
       "url": "https://doi.org/10.5194/cp-17-2073-2021",
       "relation": "related",
       "journal": "Climate of the Past",
@@ -4143,22 +5024,24 @@ window.atlasCatalog = {
     {
       "id": "elephant-320",
       "sites": [
-        "elephant"
+        "elephant",
+        "reckling"
       ],
       "state": "published",
       "year": 2025,
       "authors": "Lee et al.",
-      "title": "Identification of 320 000-year-old blue ice at the surface of the Elephant Moraine region",
+      "title": "Identification of 320 000-year-old blue ice at the surface of the Elephant Moraine region, East Antarctica",
       "url": "https://doi.org/10.5194/tc-19-3295-2025",
-      "relation": "related",
       "journal": "The Cryosphere",
       "doi": "10.5194/tc-19-3295-2025",
       "sampleIds": [
         "em-b",
         "em-c",
-        "em-k"
+        "em-k",
+        "reckling-rms"
       ],
-      "publishedAt": "2025-08-26"
+      "publishedAt": "2025-08-26",
+      "note": "⁸¹Kr 연대는 Elephant Moraine의 코어별 분석 시료에 해당합니다. Reckling Moraine은 표면빙 동위원소 비교 측선입니다."
     },
     {
       "id": "vk22-ro",
@@ -4561,6 +5444,196 @@ window.atlasCatalog = {
       "relation": "related",
       "doi": "10.5194/tc-11-693-2017",
       "url": "https://doi.org/10.5194/tc-11-693-2017"
+    },
+    {
+      "id": "styx-italian-volcanic-1999",
+      "sites": [
+        "styx"
+      ],
+      "state": "published",
+      "year": 1999,
+      "authors": "Udisti et al.",
+      "title": "Chemical characterisation of a volcanic event (about AD 1500) at Styx Glacier plateau, northern Victoria Land, Antarctica",
+      "url": "https://doi.org/10.3189/172756499781821265",
+      "doi": "10.3189/172756499781821265",
+      "relation": "related",
+      "journal": "Annals of Glaciology",
+      "sampleIds": [
+        "styx-italy-1995"
+      ]
+    },
+    {
+      "id": "styx-snowpit-2015",
+      "sites": [
+        "styx"
+      ],
+      "state": "published",
+      "year": 2015,
+      "authors": "Kwak et al.",
+      "title": "A Study on High-Resolution Seasonal Variations of Major Ionic Species in Recent Snow near the Antarctic Jang Bogo Station",
+      "url": "https://doi.org/10.4217/OPR.2015.37.2.127",
+      "doi": "10.4217/OPR.2015.37.2.127",
+      "journal": "Ocean and Polar Research",
+      "sampleIds": [
+        "styx-snowpit-2012"
+      ]
+    },
+    {
+      "id": "ipics-2026-s3-p17",
+      "sites": [
+        "styx"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-13",
+      "authors": "S.-B. Hong et al.",
+      "title": "Styx 코어의 해염 나트륨과 메탄설폰산으로 본 로스해 환경 변화",
+      "journal": "IPICS 2026 · S3-P17 · p. 103 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=104",
+      "sampleIds": [
+        "styx-m",
+        "styx-a",
+        "styx-b"
+      ]
+    },
+    {
+      "id": "ipics-2026-s3-p19",
+      "sites": [
+        "vk22"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-13",
+      "authors": "S. D. Hur et al.",
+      "title": "Vostok VK22 펀코어의 다중 지시자로 본 지난 천년의 먼지 변동과 원인",
+      "journal": "IPICS 2026 · S3-P19 · p. 105 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=106",
+      "sampleIds": [
+        "vostok-vk22"
+      ]
+    },
+    {
+      "id": "ipics-2026-s3-p20",
+      "sites": [
+        "hercules"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-13",
+      "authors": "S. Kim et al.",
+      "title": "Hercules Névé 빙하코어를 이용한 북빅토리아랜드 대기 순환의 약 250년 복원",
+      "journal": "IPICS 2026 · S3-P20 · p. 106 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=107",
+      "sampleIds": [
+        "hn-2015"
+      ]
+    },
+    {
+      "id": "ipics-2026-s5-p01",
+      "sites": [
+        "larsen",
+        "elephant",
+        "reckling"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-14",
+      "authors": "J. Ahn et al.",
+      "title": "북빅토리아랜드 블루아이스 연구의 최근 성과",
+      "journal": "IPICS 2026 · S5-P01 · p. 168 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=169",
+      "sampleIds": []
+    },
+    {
+      "id": "ipics-2026-s6-p08",
+      "sites": [
+        "larsen"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-14",
+      "authors": "J. Han et al.",
+      "title": "남극 블루아이스에서 광화학 반응에 의한 N₂O 생성",
+      "journal": "IPICS 2026 · S6-P08 · p. 212 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=213",
+      "sampleIds": []
+    },
+    {
+      "id": "ipics-2026-s6-p14",
+      "sites": [
+        "cpsw"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-14",
+      "authors": "Y. Han et al.",
+      "title": "Canisteo 반도 CPSW 빙하코어의 화학 조성·연대와 표면질량수지의 종관 기상 요인",
+      "journal": "IPICS 2026 · S6-P14 · p. 217 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=218",
+      "sampleIds": [
+        "cpsw-2024"
+      ]
+    },
+    {
+      "id": "ipics-2026-s6-p21",
+      "sites": [
+        "larsen"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-14",
+      "authors": "N. Ko et al.",
+      "title": "Larsen 코어의 황산염 기원 분석을 이용한 남태평양 해양 생산성 복원",
+      "journal": "IPICS 2026 · S6-P21 · p. 224 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=225",
+      "sampleIds": []
+    },
+    {
+      "id": "ipics-2026-s7-p05",
+      "sites": [
+        "styx"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-16",
+      "authors": "O.-S. Kim et al.",
+      "title": "빙하 미생물군 연구 방법의 통합과 Styx 사례",
+      "journal": "IPICS 2026 · S7-P05 · p. 249 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=250",
+      "sampleIds": []
+    },
+    {
+      "id": "ipics-2026-s7-p22",
+      "sites": [
+        "melbourne"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-16",
+      "authors": "J. Shin et al.",
+      "title": "Mt. Melbourne 펀코어의 유기·무기 지시자로 본 로스해 해빙과 해양 생산성",
+      "journal": "IPICS 2026 · S7-P22 · p. 265 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=266",
+      "sampleIds": [
+        "melbourne-2019-south"
+      ],
+      "note": "초록의 8.7 m 펀코어를 KPDC 자료명과 대조해 연결했습니다."
+    },
+    {
+      "id": "ipics-2026-s8-o03",
+      "sites": [
+        "cpsw",
+        "cpne"
+      ],
+      "state": "abstract",
+      "year": 2026,
+      "publishedAt": "2026-10-16",
+      "authors": "H. Lee et al.",
+      "title": "Canisteo 반도 고해상도 코어와 물성 자료를 활용한 비정상상태 펀 기체 확산 모형",
+      "journal": "IPICS 2026 · S8-O03 · p. 273 · 국문 요약 제목",
+      "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=274",
+      "sampleIds": [],
+      "note": "Canisteo 반도 지역 연구입니다. 초록에 SW·NE 구분이 없어 특정 코어와 연결하지 않았습니다."
     }
   ],
   "styles": {
@@ -4569,7 +5642,7 @@ window.atlasCatalog = {
       "icon": "download"
     },
     "record": {
-      "label": "공개 등록 정보",
+      "label": "등록 정보",
       "icon": "database"
     },
     "results": {
@@ -8395,6 +9468,1380 @@ const atlasPublicData = {
       "source": "https://repository.kopri.re.kr/handle/201206/16886",
       "credit": "보고서 등록 정보",
       "caption": "펀 압축과 bubble close-off를 고려한 질소 동위원소비 추정 곡선입니다."
+    }
+  ],
+  "elephant-em-b-profiles": [
+    {
+      "kind": "rows",
+      "label": "EM-B · CO₂ (S1)",
+      "columns": [
+        "깊이 (cm)",
+        "CO₂ (ppm)"
+      ],
+      "rows": [
+        [
+          "7.5",
+          "378.5"
+        ],
+        [
+          "17.5",
+          "368.9"
+        ],
+        [
+          "30.0",
+          "343.8"
+        ],
+        [
+          "48.0",
+          "347.5"
+        ],
+        [
+          "58.0",
+          "294.3"
+        ],
+        [
+          "92.8",
+          "310.3"
+        ],
+        [
+          "150.0",
+          "294.3"
+        ],
+        [
+          "248.0",
+          "278.5"
+        ],
+        [
+          "517.5",
+          "294.4"
+        ],
+        [
+          "526.8",
+          "251.0"
+        ],
+        [
+          "532.5",
+          "271.5"
+        ],
+        [
+          "542.0",
+          "262.8"
+        ],
+        [
+          "546.5",
+          "264.0"
+        ],
+        [
+          "551.5",
+          "261.6"
+        ],
+        [
+          "562.5",
+          "263.7"
+        ],
+        [
+          "572.5",
+          "263.5"
+        ],
+        [
+          "583.5",
+          "256.0"
+        ],
+        [
+          "593.5",
+          "273.5"
+        ],
+        [
+          "603.5",
+          "264.8"
+        ],
+        [
+          "639.5",
+          "265.6"
+        ],
+        [
+          "649.0",
+          "248.7"
+        ],
+        [
+          "658.5",
+          "259.6"
+        ],
+        [
+          "668.5",
+          "247.4"
+        ],
+        [
+          "678.5",
+          "273.6"
+        ],
+        [
+          "693.5",
+          "269.6"
+        ],
+        [
+          "703.5",
+          "250.2"
+        ],
+        [
+          "713.5",
+          "255.2"
+        ],
+        [
+          "723.0",
+          "263.4"
+        ],
+        [
+          "727.5",
+          "247.0"
+        ],
+        [
+          "786.5",
+          "288.9"
+        ],
+        [
+          "796.5",
+          "267.6"
+        ],
+        [
+          "806.5",
+          "255.4"
+        ],
+        [
+          "817.5",
+          "266.2"
+        ],
+        [
+          "832.5",
+          "249.0"
+        ],
+        [
+          "855.0",
+          "256.8"
+        ],
+        [
+          "869.5",
+          "260.9"
+        ],
+        [
+          "879.5",
+          "342.9"
+        ],
+        [
+          "891.5",
+          "330.8"
+        ],
+        [
+          "906.5",
+          "295.3"
+        ],
+        [
+          "918.5",
+          "257.0"
+        ],
+        [
+          "928.5",
+          "267.2"
+        ],
+        [
+          "938.5",
+          "276.2"
+        ],
+        [
+          "948.5",
+          "277.1"
+        ],
+        [
+          "959.5",
+          "285.6"
+        ],
+        [
+          "969.5",
+          "274.8"
+        ],
+        [
+          "984.5",
+          "289.8"
+        ],
+        [
+          "997.5",
+          "289.1"
+        ],
+        [
+          "1007.5",
+          "255.4"
+        ]
+      ],
+      "x": 0,
+      "y": 1,
+      "source": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=4",
+      "credit": "Lee et al. (2025) · The Cryosphere · Table S1",
+      "license": "CC BY 4.0",
+      "caption": "서울대 측정값을 코어별로 분리했습니다. 원표의 깊이와 농도 단위를 유지했습니다.",
+      "filename": "em-b-co2-lee-2025.csv"
+    },
+    {
+      "kind": "rows",
+      "label": "EM-B · CH₄ (S2)",
+      "columns": [
+        "깊이 (cm)",
+        "CH₄ (ppb)"
+      ],
+      "rows": [
+        [
+          "5.0",
+          "1360.3"
+        ],
+        [
+          "15.0",
+          "1166.2"
+        ],
+        [
+          "32.5",
+          "642.4"
+        ],
+        [
+          "66.0",
+          "747.6"
+        ],
+        [
+          "76.0",
+          "545.3"
+        ],
+        [
+          "86.0",
+          "564.2"
+        ],
+        [
+          "99.5",
+          "1044.2"
+        ],
+        [
+          "129.5",
+          "633.6"
+        ],
+        [
+          "155.5",
+          "507.4"
+        ],
+        [
+          "189.5",
+          "534.8"
+        ],
+        [
+          "255.5",
+          "531.9"
+        ],
+        [
+          "300.5",
+          "557.9"
+        ],
+        [
+          "344.5",
+          "502.9"
+        ],
+        [
+          "374.5",
+          "540.4"
+        ],
+        [
+          "417.5",
+          "573.8"
+        ],
+        [
+          "455.5",
+          "527.2"
+        ],
+        [
+          "491.0",
+          "564.3"
+        ],
+        [
+          "508.0",
+          "557.6"
+        ]
+      ],
+      "x": 0,
+      "y": 1,
+      "source": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=6",
+      "credit": "Lee et al. (2025) · The Cryosphere · Table S2",
+      "license": "CC BY 4.0",
+      "caption": "서울대에서 측정한 CH₄ 농도입니다. CO₂와 다른 깊이에서 시료를 분석했습니다.",
+      "filename": "em-b-ch4-lee-2025.csv"
+    }
+  ],
+  "elephant-em-c-profiles": [
+    {
+      "kind": "rows",
+      "label": "EM-C · CO₂ (S1)",
+      "columns": [
+        "깊이 (cm)",
+        "CO₂ (ppm)"
+      ],
+      "rows": [
+        [
+          "2.5",
+          "410.7"
+        ],
+        [
+          "7.5",
+          "379.8"
+        ],
+        [
+          "12.5",
+          "378.2"
+        ],
+        [
+          "17.5",
+          "402.5"
+        ],
+        [
+          "22.3",
+          "471.6"
+        ],
+        [
+          "82.0",
+          "280.2"
+        ],
+        [
+          "87.0",
+          "270.7"
+        ],
+        [
+          "92.0",
+          "278.0"
+        ],
+        [
+          "97.0",
+          "281.5"
+        ],
+        [
+          "102.0",
+          "288.6"
+        ],
+        [
+          "107.0",
+          "287.4"
+        ],
+        [
+          "132.8",
+          "284.1"
+        ],
+        [
+          "279.0",
+          "312.1"
+        ],
+        [
+          "289.0",
+          "292.6"
+        ],
+        [
+          "299.0",
+          "290.6"
+        ],
+        [
+          "309.0",
+          "248.5"
+        ],
+        [
+          "319.0",
+          "263.1"
+        ],
+        [
+          "324.0",
+          "268.9"
+        ],
+        [
+          "334.0",
+          "258.8"
+        ],
+        [
+          "344.0",
+          "285.5"
+        ],
+        [
+          "354.0",
+          "262.6"
+        ],
+        [
+          "364.0",
+          "264.5"
+        ],
+        [
+          "373.5",
+          "269.7"
+        ],
+        [
+          "384.0",
+          "274.5"
+        ],
+        [
+          "397.0",
+          "271.2"
+        ],
+        [
+          "419.0",
+          "273.9"
+        ],
+        [
+          "439.0",
+          "266.3"
+        ],
+        [
+          "462.0",
+          "267.9"
+        ],
+        [
+          "480.0",
+          "285.5"
+        ],
+        [
+          "500.0",
+          "264.5"
+        ]
+      ],
+      "x": 0,
+      "y": 1,
+      "source": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=4",
+      "credit": "Lee et al. (2025) · The Cryosphere · Table S1",
+      "license": "CC BY 4.0",
+      "caption": "서울대 측정값을 코어별로 분리했습니다. 원표의 깊이와 농도 단위를 유지했습니다.",
+      "filename": "em-c-co2-lee-2025.csv"
+    },
+    {
+      "kind": "rows",
+      "label": "EM-C · CH₄ (S2)",
+      "columns": [
+        "깊이 (cm)",
+        "CH₄ (ppb)"
+      ],
+      "rows": [
+        [
+          "5.0",
+          "918.8"
+        ],
+        [
+          "15.0",
+          "1148.2"
+        ],
+        [
+          "85.0",
+          "681.8"
+        ],
+        [
+          "113.5",
+          "746.1"
+        ],
+        [
+          "159.5",
+          "577.6"
+        ],
+        [
+          "189.5",
+          "519.1"
+        ],
+        [
+          "221.5",
+          "725.7"
+        ],
+        [
+          "250.0",
+          "579.3"
+        ],
+        [
+          "281.5",
+          "537.1"
+        ],
+        [
+          "316.5",
+          "565.3"
+        ],
+        [
+          "351.5",
+          "533.7"
+        ],
+        [
+          "380.5",
+          "519.5"
+        ],
+        [
+          "405.0",
+          "551.3"
+        ],
+        [
+          "446.5",
+          "525.4"
+        ],
+        [
+          "487.5",
+          "576.3"
+        ],
+        [
+          "512.5",
+          "539.5"
+        ],
+        [
+          "535.0",
+          "570.5"
+        ],
+        [
+          "563.0",
+          "554.9"
+        ]
+      ],
+      "x": 0,
+      "y": 1,
+      "source": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=6",
+      "credit": "Lee et al. (2025) · The Cryosphere · Table S2",
+      "license": "CC BY 4.0",
+      "caption": "서울대에서 측정한 CH₄ 농도입니다. CO₂와 다른 깊이에서 시료를 분석했습니다.",
+      "filename": "em-c-ch4-lee-2025.csv"
+    }
+  ],
+  "elephant-em-k-profiles": [
+    {
+      "kind": "rows",
+      "label": "EM-K · CO₂ (S1)",
+      "columns": [
+        "깊이 (cm)",
+        "CO₂ (ppm)"
+      ],
+      "rows": [
+        [
+          "52.5",
+          "285.8"
+        ],
+        [
+          "62.5",
+          "628.2"
+        ],
+        [
+          "70.5",
+          "420.9"
+        ],
+        [
+          "90.5",
+          "292.4"
+        ],
+        [
+          "110.5",
+          "303.8"
+        ],
+        [
+          "153.5",
+          "307.5"
+        ],
+        [
+          "197.5",
+          "299.8"
+        ],
+        [
+          "255.5",
+          "294.0"
+        ],
+        [
+          "361.5",
+          "288.5"
+        ],
+        [
+          "402.5",
+          "294.5"
+        ],
+        [
+          "468.5",
+          "358.5"
+        ],
+        [
+          "473.5",
+          "364.2"
+        ],
+        [
+          "501.5",
+          "300.5"
+        ],
+        [
+          "542.5",
+          "333.6"
+        ]
+      ],
+      "x": 0,
+      "y": 1,
+      "source": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=4",
+      "credit": "Lee et al. (2025) · The Cryosphere · Table S1",
+      "license": "CC BY 4.0",
+      "caption": "서울대 측정값을 코어별로 분리했습니다. 원표의 깊이와 농도 단위를 유지했습니다.",
+      "filename": "em-k-co2-lee-2025.csv"
+    },
+    {
+      "kind": "rows",
+      "label": "EM-K · CH₄ (S2)",
+      "columns": [
+        "깊이 (cm)",
+        "CH₄ (ppb)"
+      ],
+      "rows": [
+        [
+          "55.0",
+          "457.6"
+        ],
+        [
+          "78.0",
+          "207.4"
+        ],
+        [
+          "98.0",
+          "348.1"
+        ],
+        [
+          "117.0",
+          "296.1"
+        ],
+        [
+          "156.0",
+          "381.3"
+        ],
+        [
+          "195.0",
+          "431.8"
+        ],
+        [
+          "258.0",
+          "612.9"
+        ],
+        [
+          "326.0",
+          "596.8"
+        ],
+        [
+          "369.0",
+          "590.9"
+        ],
+        [
+          "481.0",
+          "666.9"
+        ],
+        [
+          "509.0",
+          "956.9"
+        ],
+        [
+          "540.0",
+          "954.7"
+        ]
+      ],
+      "x": 0,
+      "y": 1,
+      "source": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=6",
+      "credit": "Lee et al. (2025) · The Cryosphere · Table S2",
+      "license": "CC BY 4.0",
+      "caption": "서울대에서 측정한 CH₄ 농도입니다. CO₂와 다른 깊이에서 시료를 분석했습니다.",
+      "filename": "em-k-ch4-lee-2025.csv"
+    }
+  ],
+  "elephant-isotopes": [
+    {
+      "kind": "rows",
+      "label": "EM-K · 깊이별 물안정동위원소",
+      "columns": [
+        "중간 깊이 (cm)",
+        "δ¹⁸O (‰)",
+        "δ²H (‰)",
+        "d-excess (‰)",
+        "n (원표 표기)",
+        "δ¹⁸O ± (‰)",
+        "δ²H ± (‰)",
+        "d-excess ± (‰)"
+      ],
+      "rows": [
+        [
+          "55",
+          "-45.57",
+          "-361.0",
+          "3.6",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "67",
+          "-45.50",
+          "-360.6",
+          "3.4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "78",
+          "-45.64",
+          "-361.6",
+          "3.5",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "98",
+          "-45.46",
+          "-359.9",
+          "3.8",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "116",
+          "-45.51",
+          "-360.6",
+          "3.5",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "117",
+          "-45.36",
+          "-360.0",
+          "2.9",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "156",
+          "-45.66",
+          "-364.2",
+          "1.0",
+          "2",
+          "0.11",
+          "0.3",
+          "0.5"
+        ],
+        [
+          "176",
+          "-45.21",
+          "-361.1",
+          "0.6",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "195",
+          "-45.64",
+          "-362.5",
+          "2.6",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "213.5",
+          "-45.34",
+          "-362.7",
+          "0.0",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "236",
+          "-45.47",
+          "-363.3",
+          "0.5",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "258",
+          "-45.68",
+          "-362.1",
+          "3.3",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "271",
+          "-45.64",
+          "-362.7",
+          "2.4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "326",
+          "-45.58",
+          "-362.4",
+          "2.2",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "339",
+          "-45.60",
+          "-362.1",
+          "2.7",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "369",
+          "-46.73",
+          "-372.6",
+          "1.3",
+          "2",
+          "0.05",
+          "0.1",
+          "0.3"
+        ],
+        [
+          "481",
+          "-45.72",
+          "-361.6",
+          "4.2",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "509",
+          "-45.76",
+          "-362.1",
+          "4.0",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "517.5",
+          "-45.56",
+          "-360.6",
+          "3.9",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "527.5",
+          "-45.53",
+          "-360.6",
+          "3.6",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "540",
+          "-45.73",
+          "-362.0",
+          "3.8",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "x": 0,
+      "y": 1,
+      "source": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=10",
+      "credit": "Lee et al. (2025) · The Cryosphere · Table S4",
+      "license": "CC BY 4.0",
+      "caption": "KOPRI 측정값입니다. 중간 깊이 156, 369 cm는 각각 n = 2이며, 원표의 ± 값을 별도 열로 옮겼습니다. 빈칸은 원표에 표기가 없는 경우입니다.",
+      "filename": "em-k-isotopes-lee-2025.csv"
+    }
+  ],
+  "reckling-isotopes": [
+    {
+      "kind": "rows",
+      "label": "RMS · 시료 번호별 물안정동위원소",
+      "columns": [
+        "RMS 번호",
+        "δ¹⁸O (‰)",
+        "δ²H (‰)",
+        "d-excess (‰)"
+      ],
+      "rows": [
+        [
+          "1",
+          "-37.73",
+          "-302.63",
+          "-0.81"
+        ],
+        [
+          "2",
+          "-39.55",
+          "-320.19",
+          "-3.79"
+        ],
+        [
+          "3",
+          "-36.16",
+          "-289.79",
+          "-0.52"
+        ],
+        [
+          "4",
+          "-37.72",
+          "-302.25",
+          "-0.52"
+        ],
+        [
+          "5",
+          "-38.90",
+          "-311.13",
+          "0.05"
+        ],
+        [
+          "6",
+          "-40.33",
+          "-321.88",
+          "0.76"
+        ],
+        [
+          "7",
+          "-38.21",
+          "-308.60",
+          "-2.94"
+        ],
+        [
+          "8",
+          "-41.42",
+          "-334.11",
+          "-2.73"
+        ],
+        [
+          "9",
+          "-38.87",
+          "-312.70",
+          "-1.76"
+        ],
+        [
+          "10",
+          "-36.90",
+          "-296.94",
+          "-1.71"
+        ],
+        [
+          "11",
+          "-36.46",
+          "-291.70",
+          "-0.04"
+        ],
+        [
+          "12",
+          "-38.92",
+          "-314.04",
+          "-2.64"
+        ],
+        [
+          "13",
+          "-36.29",
+          "-291.08",
+          "-0.76"
+        ],
+        [
+          "14",
+          "-38.02",
+          "-303.38",
+          "0.82"
+        ],
+        [
+          "15",
+          "-39.10",
+          "-316.31",
+          "-3.49"
+        ],
+        [
+          "16",
+          "-38.35",
+          "-311.00",
+          "-4.18"
+        ],
+        [
+          "17",
+          "-37.54",
+          "-301.15",
+          "-0.81"
+        ],
+        [
+          "18",
+          "-40.55",
+          "-326.14",
+          "-1.71"
+        ],
+        [
+          "19",
+          "-40.06",
+          "-322.26",
+          "-1.80"
+        ],
+        [
+          "20",
+          "-38.94",
+          "-314.71",
+          "-3.21"
+        ],
+        [
+          "21",
+          "-38.63",
+          "-310.57",
+          "-1.56"
+        ],
+        [
+          "22",
+          "-37.26",
+          "-298.85",
+          "-0.80"
+        ],
+        [
+          "23",
+          "-40.15",
+          "-323.14",
+          "-1.96"
+        ],
+        [
+          "24",
+          "-39.62",
+          "-319.30",
+          "-2.32"
+        ],
+        [
+          "25",
+          "-38.03",
+          "-307.54",
+          "-3.30"
+        ],
+        [
+          "26",
+          "-37.34",
+          "-299.89",
+          "-1.16"
+        ],
+        [
+          "27",
+          "-36.57",
+          "-296.68",
+          "-4.13"
+        ],
+        [
+          "28",
+          "-38.53",
+          "-311.41",
+          "-3.20"
+        ],
+        [
+          "29",
+          "-40.32",
+          "-323.51",
+          "-0.97"
+        ],
+        [
+          "30",
+          "-38.88",
+          "-312.44",
+          "-1.42"
+        ],
+        [
+          "31",
+          "-41.35",
+          "-333.63",
+          "-2.81"
+        ],
+        [
+          "32",
+          "-37.70",
+          "-305.78",
+          "-4.16"
+        ],
+        [
+          "33",
+          "-39.68",
+          "-318.83",
+          "-1.42"
+        ],
+        [
+          "34",
+          "-39.68",
+          "-321.05",
+          "-3.60"
+        ],
+        [
+          "35",
+          "-38.01",
+          "-306.34",
+          "-2.26"
+        ],
+        [
+          "36",
+          "-41.53",
+          "-335.21",
+          "-2.94"
+        ],
+        [
+          "37",
+          "-36.48",
+          "-295.03",
+          "-3.16"
+        ],
+        [
+          "38",
+          "-34.89",
+          "-280.10",
+          "-0.96"
+        ],
+        [
+          "39",
+          "-38.08",
+          "-307.42",
+          "-2.78"
+        ],
+        [
+          "40",
+          "-40.78",
+          "-329.45",
+          "-3.24"
+        ],
+        [
+          "41",
+          "-38.02",
+          "-304.84",
+          "-0.66"
+        ],
+        [
+          "42",
+          "-37.73",
+          "-303.46",
+          "-1.58"
+        ],
+        [
+          "43",
+          "-39.96",
+          "-323.81",
+          "-4.13"
+        ],
+        [
+          "44",
+          "-40.06",
+          "-321.25",
+          "-0.77"
+        ],
+        [
+          "45",
+          "-39.54",
+          "-319.70",
+          "-3.35"
+        ],
+        [
+          "46",
+          "-38.89",
+          "-312.35",
+          "-1.22"
+        ],
+        [
+          "47",
+          "-37.42",
+          "-301.93",
+          "-2.59"
+        ],
+        [
+          "48",
+          "-39.43",
+          "-319.24",
+          "-3.77"
+        ],
+        [
+          "49",
+          "-39.95",
+          "-323.43",
+          "-3.86"
+        ],
+        [
+          "50",
+          "-39.77",
+          "-322.24",
+          "-4.05"
+        ],
+        [
+          "51",
+          "-36.62",
+          "-296.12",
+          "-3.17"
+        ],
+        [
+          "52",
+          "-38.19",
+          "-307.65",
+          "-2.11"
+        ],
+        [
+          "53",
+          "-38.45",
+          "-308.98",
+          "-1.39"
+        ],
+        [
+          "54",
+          "-36.65",
+          "-294.12",
+          "-0.95"
+        ],
+        [
+          "55",
+          "-37.28",
+          "-296.00",
+          "2.27"
+        ],
+        [
+          "56",
+          "-39.20",
+          "-317.01",
+          "-3.44"
+        ],
+        [
+          "57",
+          "-38.30",
+          "-308.72",
+          "-2.29"
+        ],
+        [
+          "58",
+          "-39.39",
+          "-317.36",
+          "-2.21"
+        ],
+        [
+          "59",
+          "-39.34",
+          "-317.10",
+          "-2.42"
+        ],
+        [
+          "60",
+          "-39.51",
+          "-316.57",
+          "-0.50"
+        ],
+        [
+          "61",
+          "-37.69",
+          "-302.55",
+          "-1.05"
+        ],
+        [
+          "62",
+          "-38.01",
+          "-303.65",
+          "0.40"
+        ],
+        [
+          "63",
+          "-38.87",
+          "-308.10",
+          "2.88"
+        ],
+        [
+          "64",
+          "-37.69",
+          "-303.01",
+          "-1.49"
+        ],
+        [
+          "65",
+          "-37.85",
+          "-303.70",
+          "-0.88"
+        ],
+        [
+          "66",
+          "-37.91",
+          "-302.54",
+          "0.71"
+        ],
+        [
+          "67",
+          "-38.97",
+          "-314.11",
+          "-2.35"
+        ],
+        [
+          "68",
+          "-41.97",
+          "-337.55",
+          "-1.76"
+        ],
+        [
+          "69",
+          "-38.28",
+          "-306.98",
+          "-0.70"
+        ],
+        [
+          "70",
+          "-40.95",
+          "-329.65",
+          "-2.05"
+        ]
+      ],
+      "x": 0,
+      "y": 1,
+      "source": "https://tc.copernicus.org/articles/19/3295/2025/tc-19-3295-2025-supplement.pdf#page=7",
+      "credit": "Lee et al. (2025) · The Cryosphere · Table S3",
+      "license": "CC BY 4.0",
+      "caption": "가로축은 원표의 시료 번호입니다. 번호별 거리나 지리 좌표는 추정하지 않았습니다. d-excess는 원표의 반올림 값을 그대로 담았습니다.",
+      "filename": "reckling-isotopes-lee-2025.csv"
+    }
+  ],
+  "styx-2012-chemistry": [
+    {
+      "kind": "pdf",
+      "label": "Fig. 4 · 동위원소와 유기산",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/2732/1/A%20Study%20on%20high-resolution%20seasonal%20variations%20of%20major%20ionic%20species%20in%20recent%20snow%20near%20the%20antarctic%20Jang%20Bogo%20Station.pdf#page=10",
+      "source": "https://repository.kopri.re.kr/handle/201206/2732",
+      "credit": "Kwak et al. (2015) · Ocean and Polar Research",
+      "caption": "원문 PDF의 136쪽을 참고하세요."
+    },
+    {
+      "kind": "pdf",
+      "label": "Fig. 3 · 해빙·바람과 이온",
+      "url": "https://repository.kopri.re.kr/bitstream/201206/2732/1/A%20Study%20on%20high-resolution%20seasonal%20variations%20of%20major%20ionic%20species%20in%20recent%20snow%20near%20the%20antarctic%20Jang%20Bogo%20Station.pdf#page=8",
+      "source": "https://repository.kopri.re.kr/handle/201206/2732",
+      "credit": "Kwak et al. (2015) · Ocean and Polar Research",
+      "caption": "원문 PDF의 134쪽을 참고하세요."
+    }
+  ],
+  "larsen-surface-water": [
+    {
+      "kind": "file",
+      "label": "Larsen 표면빙 · 2019",
+      "credit": "Lee et al. (2022) · PANGAEA 946196",
+      "source": "https://doi.pangaea.de/10.1594/PANGAEA.946196",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.946196?format=textfile",
+      "name": "946196.tsv",
+      "match": "",
+      "download": "https://doi.pangaea.de/10.1594/PANGAEA.946196?format=textfile"
     }
   ]
 };
