@@ -1582,14 +1582,13 @@ window.atlasCatalog = {
           "drillDate": "2019.01.04",
           "depth": "5.7 m",
           "lat": -74.2156833,
-          "lon": 163.4984167,
-          "coordinates": "74°12.941′ S · 163°29.905′ E",
+          "lon": 164.4984167,
+          "coordinates": "74°12.941′ S · 164°29.905′ E",
           "source": {
             "label": "2018/19 남극활동보고서 · pp. 624, 629 · Mt. Melbourne",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
           },
-          "locationNote": "2018/19 남극활동보고서에 표시된 A 코어 위치입니다.",
-          "locationWarning": "보고서 좌표 74°12.941′ S · 163°29.905′ E는 Saddle에서 서쪽으로 31 km, Tourmaline Plateau에서 약 6 km 떨어진 곳입니다. 경도가 164°29.905′ E라면 Saddle에서 2.0 km, 2025/26 West Pole에서 1.9 km가 됩니다. 2018/19 남극활동보고서 원문을 확인하기 전까지 보고서 값을 그대로 표시합니다."
+          "locationNote": "2018/19 남극활동보고서에 표시된 A 코어 위치입니다(해발 944 m). 보고서에는 경도가 163°29.905′ E로 인쇄되어 있으나 164°의 오기로 확인되어 바로잡았습니다."
         },
         {
           "id": "melbourne-2019-south",
