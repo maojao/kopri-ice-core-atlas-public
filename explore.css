@@ -73,6 +73,7 @@
 .sample-coord{color:#1c4d65;font-size:.82rem}
 .minor{display:block;font-size:.775rem;color:var(--muted);margin-top:4px}
 .compare-tag{display:inline-block;padding:1px 5px;font-size:.7rem;font-weight:680;color:#775415;background:#fcf1d9;border-radius:4px;margin-left:5px}
+.check-tag{color:#8a3b12;background:#fde3d3}
 .item-links{gap:5px}
 .item-links a{font-size:.76rem;white-space:nowrap;display:inline-block;background:#eaf5f6;color:#095966;border-radius:5px;padding:5px 7px}
 .item-links a:hover,.item-links a:focus-visible{background:#c9e9eb}

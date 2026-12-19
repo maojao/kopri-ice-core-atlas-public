@@ -91,6 +91,7 @@ function exportSamples(format) {
       comparison:!!sample.comparison,season:sample.season||'',date_reported:dateFor(sample),
       length_or_sampling_depth:sample.depth||'',latitude:point?.lat??'',longitude:point?.lon??'',
       location_type:scope,location_note:sample.locationNote||(sample.primary?site.coordinateNote:'')||'',
+      location_warning:sample.locationWarning||'',
       source:sample.source?.url||'',location_source:source?.url||'',length_source:sample.lengthSource?.url||(sample.primary?site.depthSource?.url:'')||sample.source?.url||'',
       datasets:counts.data,research:counts.papers,field_records:counts.field,
       atlas:new URL(siteRoute(site.id,'overview','',sample.id),location.href).href};
@@ -112,7 +113,8 @@ function sampleRow(s) {
   const counts=recordCounts(site.id,s.id);
   const links=Object.entries({data:'분석',papers:'성과',field:'현장'}).map(([k,v])=>
     counts[k]?'<a href="'+route(k)+'">'+v+' <b>'+counts[k]+'</b></a>':'').join('');
-  const badge=s.comparison?'<small class="compare-tag">비교</small>':'';
+  const badge=(s.comparison?'<small class="compare-tag">비교</small>':'')
+    +(s.locationWarning?'<small class="compare-tag check-tag" title="'+escape(s.locationWarning)+'">좌표 확인 필요</small>':'');
   const date=dateFor(s);
   return '<tr><td><a class="sample-name" href="'+route('overview')+'">'+escape(s.name)+'</a>'+badge+
     '<span class="minor">'+escape(site.name+' · '+s.kind)+'</span></td>'+
