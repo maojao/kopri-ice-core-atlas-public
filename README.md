@@ -11,8 +11,8 @@
 
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` | 사이트 본체. 지도(EPSG:3031), 지점·시료·분석자료·연구성과 화면, 자료 미리보기 그래프 |
-| `explore.js`, `explore.css` | 시료 목록 화면과 CSV·GeoJSON 내보내기 |
+| `index.html` | 사이트 본체. 지도(EPSG:3031), 지점·시료·분석자료·연구성과·소개 화면, 자료 미리보기 그래프 |
+| `explore.js`, `explore.css` | 시료 목록 화면, 시료 CSV·GeoJSON과 분석자료·연구성과 CSV·DOI 목록 내보내기 |
 | `catalog.js` | 자료 목록 전체. `window.atlasCatalog`(지점·시료·분석자료·논문)와 `atlasPublicData`(미리보기용 표·그림 정보) |
 | `data/*.csv` | 사이트에서 그래프로 보여 주는 재배포 자료 (아래 라이선스 참고) |
 | `edit.html`, `editor.js` | 브라우저 편집 화면. 수정한 `catalog.js`를 내려받아 GitHub에 올리는 방식 |
@@ -27,6 +27,7 @@
 - `datasets[]` — 분석자료. `site`, `state`(open·record·results·report), `url`, `sampleIds[]`
 - `papers[]` — 논문·초록. `sites[]`, `state`(published·abstract), `year`, `publishedAt`, `doi`, `url`, `sampleIds[]`
 - `landmarks[]` — 지도 참고 지점(Talos Dome, 장보고기지)
+- `updated` — 자료 목록을 마지막으로 고친 날(YYYY-MM-DD). 편집 화면이 배포 파일을 만들 때 한국 시간 기준으로 적고, 소개 화면에 표시됩니다.
 
 `sampleIds`는 시료 `id`를 가리키며, 연결된 시료를 고르면 해당 분석자료·논문·현장기록만 보입니다.
 

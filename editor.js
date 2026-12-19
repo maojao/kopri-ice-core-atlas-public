@@ -383,6 +383,8 @@ $('download-catalog').addEventListener('click', async (event) => {
     showStatus('export-status', '편집을 시작한 뒤 저장소의 자료가 변경되었습니다. 변경 내역을 받은 뒤 최신 아틀라스에서 다시 편집하세요.', true);
     return;
   }
+  // The about view shows this date as the catalogue's last update (Korea time).
+  catalog.updated = new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Seoul'}).format(new Date());
   saveFile('catalog.js', serialize(catalog), 'text/javascript;charset=utf-8');
   draftDownloaded = true;
   showStatus('export-status', (matchesRemote

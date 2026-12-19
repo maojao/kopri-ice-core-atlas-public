@@ -34,7 +34,7 @@ function recordCounts(id,sample='') {
 const viewFilters={
   samples:{q:'samples-query',site:'samples-site',season:'samples-season',kind:'samples-kind',set:'samples-set'},
   data:{q:'data-query',site:'data-site',type:'data-type',access:'data-access'},
-  papers:{q:'paper-query',site:'paper-site',state:'paper-state'}
+  papers:{q:'paper-query',site:'paper-site',state:'paper-state',year:'paper-year',sort:'paper-sort'}
 };
 let dataMode='all';
 let resultSamples=[];
@@ -187,3 +187,36 @@ function highlightPeer(target,lit) {
 for(const type of ['mouseover','mouseout','focusin','focusout']){
   document.addEventListener(type,e=>highlightPeer(e.target,type==='mouseover'||type==='focusin'));
 }
+
+// CSV and DOI-list exports for the data and papers views; they use what the view shows now.
+let listNotice;
+function listNotify(text) {
+  const status=el('share-status');
+  status.textContent=text;
+  clearTimeout(listNotice);
+  listNotice=setTimeout(()=>{status.textContent='';},4000);
+}
+async function exportList(kind) {
+  const siteNames=ids=>ids.map(id=>siteById.get(id)?.name||id).join('; ');
+  if(kind==='papers-csv') {
+    csvDownload('kopri-ice-core-papers.csv',
+      ['id','year','published','state','authors','title','journal','doi','url','sites','sample_ids'],
+      shownLists.papers.map(p=>[p.id,p.year,p.publishedAt||'',styles[p.state]?.label||p.state,p.authors||'',p.title,p.journal||'',p.doi||'',p.url||'',siteNames(p.sites),(p.sampleIds||[]).join('; ')]));
+  } else if(kind==='data-csv') {
+    csvDownload('kopri-ice-core-datasets.csv',
+      ['id','site','access','category','title','scope','variables','repository','identifier','url','sample_ids'],
+      shownLists.data.map(d=>[d.id,siteNames([d.site]),styles[d.state]?.label||d.state,d.category||'',d.title,d.scope||'',d.variables||'',d.repository||'',d.identifier||'',d.url||'',(d.sampleIds||[]).join('; ')]));
+  } else if(kind==='papers-doi') {
+    const dois=[...new Set(shownLists.papers.map(p=>p.doi).filter(Boolean))];
+    const missing=shownLists.papers.length-shownLists.papers.filter(p=>p.doi).length;
+    if(!dois.length){listNotify('검색 결과에 DOI가 있는 항목이 없습니다.');return;}
+    try {
+      await navigator.clipboard.writeText(dois.join('\n'));
+      listNotify('DOI '+dois.length+'건을 복사했습니다.'+(missing?' DOI가 없는 '+missing+'건은 빠졌습니다.':''));
+    } catch { listNotify('클립보드에 복사하지 못했습니다. 브라우저의 클립보드 권한을 확인해 주세요.'); }
+  }
+}
+document.addEventListener('click',event=>{
+  const button=event.target.closest('[data-list-export]');
+  if(button) exportList(button.dataset.listExport);
+});
