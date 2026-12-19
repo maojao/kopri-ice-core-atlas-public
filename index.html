@@ -672,6 +672,46 @@ select {
 }
 .catalog-results { min-height: 230px; }
 .catalog-meta { margin: 18px 0 9px; color: var(--muted); font-size: .875rem; }
+.viz-figure { margin: 10px 0 4px; align-self: stretch; width: 100%; }
+.viz-figure figcaption { margin-top: 4px; color: var(--muted); font-size: .75rem; line-height: 1.45; }
+.viz-chart, .viz-host { position: relative; min-height: 60px; }
+.viz-chart { border: 1px solid var(--line); border-radius: 8px; background: #fbfdfe; padding: 4px 2px 2px; }
+.viz-loading { margin: 0; padding: 22px 10px; color: var(--muted); font-size: .8125rem; text-align: center; }
+.viz-svg { display: block; width: 100%; height: auto; overflow: visible; font-family: inherit; }
+.viz-tick { fill: #51677b; font-size: 11px; font-variant-numeric: tabular-nums; }
+.viz-tick-empty { fill: #9aabb8; }
+.viz-axis-name { fill: #3d5568; font-size: 11px; font-weight: 600; }
+.viz-row-name { fill: #142a3c; font-size: 12px; }
+.viz-group-name { fill: #51677b; font-size: 11px; font-weight: 700; letter-spacing: .02em; }
+.viz-hit.is-link { cursor: zoom-in; }
+.viz-dot-link:focus-visible .viz-dot, .viz-dot-link:hover .viz-dot { stroke: #142a3c; }
+.viz-column:hover path, .viz-column:focus path { filter: brightness(1.12); }
+.viz-column:focus { outline: none; }
+.viz-tip { position: absolute; z-index: 5; pointer-events: none; padding: 6px 9px; border-radius: 7px; background: #142a3c; color: #fff; font-size: .75rem; line-height: 1.45; box-shadow: 0 4px 14px rgba(20,42,60,.22); white-space: nowrap; }
+.viz-tip div { display: flex; gap: 7px; align-items: baseline; }
+.viz-tip strong { font-weight: 700; font-variant-numeric: tabular-nums; }
+.viz-tip span { color: #c9d6df; }
+.viz-image { display: block; width: 100%; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: white; cursor: zoom-in; overflow: hidden; }
+.viz-failed .viz-image { display: none; }
+.viz-failed figcaption::before { content: "그림을 불러오지 못했습니다 · "; }
+.viz-image img { display: block; width: 100%; max-height: 230px; object-fit: contain; background: white; }
+.viz-wide .viz-image img { max-height: 300px; }
+.viz-strip-grid { display: grid; gap: 14px; }
+.viz-title { margin: 0; font-size: .8125rem; font-weight: 700; color: var(--ink); }
+.viz-more { margin: 6px 0 0; }
+.viz-legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 2px 0 6px; color: var(--muted); font-size: .8125rem; }
+.viz-legend i { display: inline-block; width: 10px; height: 10px; margin-right: 5px; border-radius: 50%; vertical-align: -1px; }
+.viz-bars { display: grid; gap: 3px; }
+.viz-bar-row { display: grid; grid-template-columns: minmax(96px, 38%) minmax(0, 1fr); gap: 10px; align-items: center; padding: 3px 4px; border-radius: 6px; color: var(--ink); text-decoration: none; font-size: .8125rem; }
+.viz-bar-row:hover, .viz-bar-row:focus-visible { background: #eef6f8; }
+.viz-bar-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.viz-bar-track { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.viz-bar { display: block; height: 12px; border-radius: 0 4px 4px 0; flex: 0 1 auto; }
+.viz-bar-value { flex: none; color: var(--muted); font-size: .75rem; font-variant-numeric: tabular-nums; }
+.about-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
+.about-table { margin: 6px 0 4px; font-size: .8125rem; }
+.about-table summary { cursor: pointer; color: var(--accent); }
+@media (max-width: 860px) { .about-two { grid-template-columns: 1fr; } }
 .search-more-group { border-top: 1px solid var(--line); margin-top: 4px; padding-top: 4px; }
 .search-more { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 8px; color: var(--accent-strong); text-decoration: none; font-size: .875rem; }
 .search-more:hover, .search-more:focus-visible { background: #eaf4f6; }
@@ -959,7 +999,7 @@ dialog::backdrop { background: #071e36aa; }
 .preview-pdf { width: 100%; height: min(58vh, 660px); border: 1px solid var(--line); border-radius: 7px; }
 
 </style>
-  <link rel="stylesheet" href="./explore.css?v=20261219-v1">
+  <link rel="stylesheet" href="./explore.css?v=20261219-v2">
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 이동</a>
@@ -1147,6 +1187,23 @@ dialog::backdrop { background: #071e36aa; }
         <div class="about-main">
           <p class="about-lead">KOPRI 빙하코어 아틀라스는 극지연구소(KOPRI)가 남극에서 채취했거나 함께 연구한 빙하·펀 코어와 눈 시료를 지도에서 찾아보는 공개 목록입니다. 지점마다 시료 기록, 공개된 분석자료, 논문과 학회 초록을 모아 두었고, 모든 항목은 원출처로 연결됩니다.</p>
           <div id="about-stats" class="about-stats"></div>
+          <h3>시즌별 채취 지점</h3>
+          <p class="about-note">점 하나가 한 시즌에 한 지점에서 채취한 시료 기록이고, 점의 크기가 기록 수입니다. 비교 연구용 코어는 뺐습니다. 점을 누르면 해당 시료 목록으로 갑니다.</p>
+          <div class="viz-legend" aria-hidden="true"><span><i style="background:#2a9bc4"></i>적설 코어 지점</span><span><i style="background:#d07f32"></i>블루아이스 지점</span></div>
+          <div id="about-season-chart" class="viz-host"></div>
+          <details class="about-table"><summary>목록으로 보기</summary><div id="about-seasons" class="about-seasons"></div></details>
+          <div class="about-two">
+            <div>
+              <h3>지점별 코어 길이</h3>
+              <p class="about-note">지점의 대표 코어 길이입니다(블루아이스는 최대 시추 깊이). 막대를 누르면 지점으로 갑니다.</p>
+              <div id="about-depth-chart" class="viz-host"></div>
+            </div>
+            <div>
+              <h3>연도별 연구성과</h3>
+              <div class="viz-legend" aria-hidden="true"><span><i style="background:#148a6b"></i>출간</span><span><i style="background:#8a63d2"></i>공개 학회 초록</span></div>
+              <div id="about-paper-chart" class="viz-host"></div>
+            </div>
+          </div>
           <h3>이렇게 쓰세요</h3>
           <ul class="about-list">
             <li><a href="#map">지점 지도</a>에서 지점을 고른 뒤 시료를 선택하면, 그 시료와 연결된 분석자료·연구성과·현장기록만 남습니다.</li>
@@ -1154,9 +1211,6 @@ dialog::backdrop { background: #071e36aa; }
             <li><a href="#data">분석자료</a>와 <a href="#papers">연구성과</a>는 검색 결과를 CSV로 받을 수 있습니다. 연구성과의 DOI 목록은 문헌 관리 프로그램의 DOI 가져오기에 그대로 붙여 넣을 수 있습니다.</li>
             <li>화면마다 있는 링크 복사로 지금 보고 있는 지점·시료·자료를 그대로 공유할 수 있습니다.</li>
           </ul>
-          <h3>시즌별 채취 기록</h3>
-          <p class="about-note">비교 연구용 코어는 빼고, 채취 시즌이 기록된 시료를 지점별로 셉니다.</p>
-          <div id="about-seasons" class="about-seasons"></div>
         </div>
         <aside class="about-side" aria-label="수록 기준">
           <h3>수록 기준</h3>
@@ -1185,7 +1239,7 @@ dialog::backdrop { background: #071e36aa; }
   <dialog id="data-preview" aria-labelledby="preview-title">
     <div id="preview-content"></div>
   </dialog>
-  <script src="./catalog.js?v=20261219-v1"></script>
+  <script src="./catalog.js?v=20261219-v2"></script>
 <script>
 function placeAtlasMapLabels(points, bounds, blocked) {
   const space = 5;
@@ -1719,8 +1773,10 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
       return new Intl.NumberFormat('ko-KR',{minimumFractionDigits:digits,maximumFractionDigits:digits,useGrouping:!yearLike(k)});
     }
     // A series whose x only rises or only falls (year, depth) is drawn as a line; other pairs stay as points.
+    // Only an ordering variable (time, age, depth, distance, sample number) is joined by a line.
+    const ordering=k=>/연도|연대|year|\bCE\b|\bBP\b|\bka\b|깊이|depth|거리|distance|번호|시간|time/i.test(columns[k]);
     function monotonic(points) {
-      if(points.length<3)return false;
+      if(points.length<3||!ordering(axes[0].value))return false;
       let up=true,down=true;
       for(let i=1;i<points.length;i++){if(points[i].x<points[i-1].x)up=false;if(points[i].x>points[i-1].x)down=false;}
       return up||down;
@@ -1945,7 +2001,8 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
   return {get,show,buttonLabel};
 }
 </script>
-<script src="./explore.js?v=20261219-v1"></script>
+<script src="./explore.js?v=20261219-v2"></script>
+<script src="./viz.js?v=20261219-v1"></script>
 <script>
 'use strict';
 
@@ -2059,6 +2116,78 @@ function browseRegion(region) {
   el('site-type').value='all'; closeSearch(true); applyRoute();
 }
 
+// ---- In-page visuals -------------------------------------------------------
+// The first view of a dataset that can be drawn here: an embedded table, a CSV kept in this
+// site, or an openly licensed figure image.
+function vizView(item) {
+  const views = dataViewer.get(item);
+  const drawable = (v) => (v.kind === 'rows' && !v.tableOnly && Array.isArray(v.columns) && Number.isInteger(v.x) && Number.isInteger(v.y))
+    || (v.kind === 'file' && String(v.url || '').startsWith('./') && Number.isInteger(v.x) && Number.isInteger(v.y));
+  const index = views.findIndex(drawable);
+  if (index >= 0) return { view: views[index], index, kind: 'chart' };
+  const fig = views.findIndex((v) => v.kind === 'figure' && /^https:\/\//.test(v.url || ''));
+  return fig >= 0 ? { view: views[fig], index: fig, kind: 'figure' } : null;
+}
+function vizSlot(item, size = 'card') {
+  const found = vizView(item);
+  if (!found) return '';
+  const { view, kind } = found;
+  const caption = '<figcaption>' + escape(view.label || '') + (view.credit ? ' · ' + escape(view.credit) : '')
+    + (view.license ? ' · ' + escape(view.license) : '') + '</figcaption>';
+  if (kind === 'figure') {
+    return '<figure class="viz-figure viz-' + size + '"><button type="button" class="viz-image" data-preview="' + escape(item.id) + '" aria-label="'
+      + escape((view.label || item.title) + ' 크게 보기') + '"><img src="' + escape(view.url) + '" alt="' + escape(view.caption || view.label || item.title)
+      + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').classList.add(\'viz-failed\')"></button>' + caption + '</figure>';
+  }
+  return '<figure class="viz-figure viz-' + size + '"><div class="viz-chart" data-viz="' + escape(item.id) + '" data-viz-size="' + size
+    + '"><p class="viz-loading">그래프를 그리는 중입니다.</p></div>' + caption + '</figure>';
+}
+const vizTables = new Map();
+function vizTable(view) {
+  if (view.kind === 'rows') return Promise.resolve({ columns: view.columns, rows: view.rows });
+  if (!vizTables.has(view.url)) {
+    vizTables.set(view.url, fetch(view.url, { credentials: 'omit' })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(parseAtlasDelimited));
+  }
+  return vizTables.get(view.url);
+}
+async function drawViz(node) {
+  const item = datasetById.get(node.dataset.viz);
+  const found = item && vizView(item);
+  if (!found) { node.remove(); return; }
+  try {
+    const table = await vizTable(found.view);
+    const draw = () => window.AtlasViz.seriesChart(node, { ...table, x: found.view.x, y: found.view.y, label: found.view.label,
+      height: node.dataset.vizSize === 'wide' ? 240 : undefined, onOpen: () => showPreview(item.id, node) });
+    draw();
+    let lastWidth = node.clientWidth;
+    new ResizeObserver(() => { if (Math.abs(node.clientWidth - lastWidth) > 24) { lastWidth = node.clientWidth; draw(); } }).observe(node);
+  } catch {
+    node.innerHTML = '<p class="viz-loading">그래프를 불러오지 못했습니다. 아래 버튼으로 표를 열 수 있습니다.</p>';
+  }
+}
+const vizObserver = 'IntersectionObserver' in window
+  ? new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { vizObserver.unobserve(e.target); drawViz(e.target); } }), { rootMargin: '200px' })
+  : null;
+function mountViz(root) {
+  root.querySelectorAll('[data-viz]:not([data-viz-mounted])').forEach((node) => {
+    node.dataset.vizMounted = '1';
+    if (vizObserver) vizObserver.observe(node); else drawViz(node);
+  });
+}
+// Up to three drawable datasets of a site (or of the chosen sample), charts first.
+function siteVisuals(siteId, sampleId) {
+  const items = listSiteData(siteId, sampleId).map((item) => ({ item, found: vizView(item) })).filter((x) => x.found);
+  items.sort((a, b) => (a.found.kind === 'chart' ? 0 : 1) - (b.found.kind === 'chart' ? 0 : 1));
+  if (!items.length) return '';
+  const shown = items.slice(0, 3);
+  return '<section class="info-block viz-strip"><h3>자료 한눈에 보기</h3><div class="viz-strip-grid">'
+    + shown.map(({ item }) => '<div class="viz-strip-item"><p class="viz-title">' + escape(item.title) + '</p>' + vizSlot(item, 'wide') + '</div>').join('')
+    + '</div>' + (items.length > shown.length ? '<p class="viz-more"><button type="button" class="button quiet" data-section="data">그래프로 볼 수 있는 자료 '
+      + items.length + '건 모두 보기</button></p>' : '') + '</section>';
+}
+
 function previewButton(item) {
   const label = dataViewer.buttonLabel(item);
   return label ? '<button type="button" class="button primary" data-preview="' + escape(item.id) + '">'
@@ -2077,6 +2206,7 @@ function dataCard(item, showSite = false) {
     + '<p>' + escape(item.scope) + ' · ' + escape(item.variables) + '</p>'
     + (item.repository ? '<p class="record-id">' + escape([item.repository, item.identifier].filter(Boolean).join(' · ')) + '</p>' : '')
     + (item.note ? '<p>' + escape(item.note) + '</p>' : '')
+    + vizSlot(item)
     + '<div class="record-actions">' + preview
     + (item.url ? external(item.url, icon(linkGlyph) + escape(action || '자료 열기'), 'button') : '')
     + links + shareLink(item.site, 'data', item.id) + '</div>'
@@ -2116,13 +2246,14 @@ function overview(site) {
     + icon('database') + '분석자료 ' + assetCount + '건</button>'
     + '<a class="button" href="#samples?site='+encodeURIComponent(site.id)+'">'+icon('table')+'시료 목록</a>'
     + '<a class="button quiet" href="./edit.html?site=' + encodeURIComponent(site.id) + '">' + icon('edit') + '편집</a></div>';
-  if (sample && !sample.primary) return sampleDetails(sample) + actions;
+  if (sample && !sample.primary) return sampleDetails(sample) + siteVisuals(site.id, selectedSample) + actions;
   const metrics = site.samplingDepth ? [metric('채취 깊이', site.samplingDepth),metric('측선',site.transectLength,'m'),metric('시료 수',site.surfaceCount,'점')]
     : [metric(site.lengthLabel||'코어 길이', site.depth, site.depth ? 'm' : '', site.depthSource),
        site.elevation&&metric('고도', site.elevation,'m',site.elevationSource),
        site.chronology&&metric(site.ageLabel||'기록 연대',site.chronology,site.chronologyUnit,site.chronologySource)].filter(Boolean);
   return '<dl class="metrics metric-count-'+metrics.length+'">' + metrics.join('') + '</dl>'
     + '<p class="core-summary">' + escape(site.summary) + '</p>'
+    + siteVisuals(site.id, selectedSample)
     + (site.samplingDepth?infoNote(site.coordinateNote):'')
     + '<section class="info-block"><h3>채취 기록</h3>'
     + fieldList([['채취 기간', site.drillDates], ['위치', site.coordinates], ['현장 참여', site.fieldTeam]]) + '</section>'
@@ -2250,6 +2381,7 @@ function renderDetail(recordId = '') {
     if(total>counts[selectedTab])panel.insertAdjacentHTML('afterbegin','<div class="show-site"><a href="'+siteRoute(site.id,selectedTab)+'">지점 전체 '+captions[selectedTab]+' '+total+'건 보기 ›</a></div>');
   }
   panel.scrollTop = 0;
+  mountViz(panel);
   if (recordId) {
     const target = [...panel.querySelectorAll('[data-record-id]')].find((item) => item.dataset.recordId === recordId);
     if (target) {
@@ -2316,6 +2448,7 @@ function renderCatalog(kind) {
     + (filtered.length
       ? '<div class="catalog-grid">' + filtered.map((item) => isData ? dataCard(item, true) : paperCard(item, true)).join('') + '</div>'
       : empty('조건에 맞는 항목이 없습니다.'));
+  if (isData) mountViz(el('data-results'));
 }
 
 ['site-type', 'site-sort'].forEach((id) => el(id).addEventListener('change', renderDirectory));
@@ -2469,6 +2602,41 @@ function renderAbout() {
     '<div class="about-season"><b>' + escape(season) + '</b><div>' + [...bySite.entries()].map(([id, n]) =>
       '<a href="#samples?site=' + encodeURIComponent(id) + '&season=' + encodeURIComponent(season) + '">' + escape(siteById.get(id).name)
       + (n > 1 ? ' ' + n : '') + '</a>').join('') + '</div></div>').join('');
+  // Charts (the list above stays as their table view).
+  const V = window.AtlasViz;
+  // Every season from the first to the last, empty ones included, so gaps in fieldwork show.
+  const firstYear = Math.min(...[...seasons.keys()].map((x) => parseInt(x, 10)));
+  const lastYear = Math.max(...[...seasons.keys()].map((x) => parseInt(x, 10)));
+  const seasonList = Array.from({ length: lastYear - firstYear + 1 }, (_, k) => (firstYear + k) + '/' + String(firstYear + k + 1).slice(2));
+  const groupNames = { victoria: 'Victoria Land', west: 'Amundsen Sea', east: '동남극 내륙' };
+  const groups = Object.entries(groupNames).map(([key, label]) => ({ label, sites: cores.filter((c) => c.group === key && [...seasons.values()].some((m) => m.has(c.id))) }))
+    .filter((g) => g.sites.length);
+  const firstSeason = (id) => Math.min(...seasonList.filter((x) => seasons.get(x)?.has(id)).map((x) => seasonList.indexOf(x)));
+  for (const g of groups) g.sites.sort((a, b) => firstSeason(a.id) - firstSeason(b.id) || a.name.localeCompare(b.name));
+  const cells = seasonList.filter((x) => seasons.has(x)).flatMap((season) => [...seasons.get(season).entries()].map(([site, n]) => ({ site, season, n,
+    href: '#samples?site=' + encodeURIComponent(site) + '&season=' + encodeURIComponent(season) })));
+  const drawSeasons = () => V.seasonMatrix(el('about-season-chart'), { seasons: seasonList, groups, cells });
+  const depthItems = cores.map((c) => ({ c, v: parseFloat(String(c.depth || '').replace(/[^0-9.]/g, '')) }))
+    .filter(({ v }) => Number.isFinite(v) && v > 0).sort((a, b) => b.v - a.v)
+    .map(({ c, v }) => ({ label: c.name, value: v, display: String(c.depth).replace(/^약\s*/, '≈'), color: c.class === 'blue' ? V.COLORS.blue : V.COLORS.firn,
+      href: '#map/' + encodeURIComponent(c.id), title: c.name + ' · ' + c.depth + ' m · ' + (coreTypes[c.class] || '') }));
+  V.barList(el('about-depth-chart'), depthItems, { unit: ' m' });
+  // A continuous year axis from 2010; anything earlier goes into one first column.
+  const maxYear = Math.max(...years);
+  const early = years.some((y) => y < 2010);
+  const buckets = [...(early ? [{ label: '이전', test: (y) => y < 2010 }] : []),
+    ...Array.from({ length: maxYear - 2010 + 1 }, (_, k) => ({ label: 2010 + k, test: (y) => y === 2010 + k }))];
+  const perBucket = (state) => buckets.map((b) => papers.filter((p) => b.test(Number(p.year)) && p.state === state).length);
+  const drawPapers = () => V.yearColumns(el('about-paper-chart'), { years: buckets.map((b) => b.label), series: [
+    { label: '출간', color: V.COLORS.published, values: perBucket('published') },
+    { label: '공개 학회 초록', color: V.COLORS.abstract, values: perBucket('abstract') }] });
+  requestAnimationFrame(() => { drawSeasons(); drawPapers(); });
+  if (!renderAbout.observed) {
+    renderAbout.observed = true;
+    let width = 0;
+    new ResizeObserver(() => { const w = el('about-season-chart').clientWidth; if (w && Math.abs(w - width) > 24) { width = w; drawSeasons(); drawPapers(); } })
+      .observe(el('about-season-chart'));
+  }
   const updated = window.atlasCatalog.updated;
   el('about-updated').textContent = updated ? '자료 목록 갱신: ' + updated : '';
 }
