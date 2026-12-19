@@ -1,5 +1,6 @@
 // Public source catalogue. Keep a publication or archive URL with each record.
 window.atlasCatalog = {
+  "updated": "2026-12-19",
   "cores": [
     {
       "id": "gv7",
@@ -5637,6 +5638,124 @@ window.atlasCatalog = {
       "url": "https://static1.squarespace.com/static/67ef0ce8562fea27cc2d0f79/t/6ac7adbce15b6621b943e269/1791471037505/IPICS_Abstract_Booklet_FULL.pdf#page=274",
       "sampleIds": [],
       "note": "Canisteo 반도 지역 연구입니다. 초록에 SW·NE 구분이 없어 특정 코어와 연결하지 않았습니다."
+    },
+    {
+      "id": "styx-gold2023",
+      "sites": [
+        "styx"
+      ],
+      "state": "abstract",
+      "year": 2023,
+      "authors": "Nyamgerel et al.",
+      "title": "Contemporary (1979–2014) climate variability recorded in Styx-M ice core from northern Victoria Land, East Antarctica",
+      "url": "https://doi.org/10.7185/gold2023.18817",
+      "relation": "same",
+      "journal": "Goldschmidt 2023",
+      "doi": "10.7185/gold2023.18817",
+      "sampleIds": [
+        "styx-m"
+      ]
+    },
+    {
+      "id": "hercules-gold2023",
+      "sites": [
+        "hercules"
+      ],
+      "state": "abstract",
+      "year": 2023,
+      "authors": "S. Kim et al.",
+      "title": "Controls on water stable isotopes of an Antarctic coastal ice core: a case study on the Hercules Névé, East Antarctica",
+      "url": "https://doi.org/10.7185/gold2023.17532",
+      "relation": "same",
+      "journal": "Goldschmidt 2023",
+      "doi": "10.7185/gold2023.17532",
+      "sampleIds": [
+        "hn-2015"
+      ]
+    },
+    {
+      "id": "hercules-egu2020-snowpit",
+      "sites": [
+        "hercules"
+      ],
+      "state": "abstract",
+      "year": 2020,
+      "authors": "S. Kim et al.",
+      "title": "Water isotope and chemical records in a recent snow pit from Hercules Névé, northern Victoria Land, Antarctica",
+      "url": "https://doi.org/10.5194/egusphere-egu2020-3299",
+      "journal": "EGU General Assembly",
+      "doi": "10.5194/egusphere-egu2020-3299"
+    },
+    {
+      "id": "styx-egu2020-tambora",
+      "sites": [
+        "styx"
+      ],
+      "state": "abstract",
+      "year": 2020,
+      "authors": "C. Han et al.",
+      "title": "A multiproxy approach to identify the Tambora volcanic fallout in 1810s from the Styx glacier in Victoria Land, Antarctica",
+      "url": "https://doi.org/10.5194/egusphere-egu2020-3262",
+      "journal": "EGU General Assembly",
+      "doi": "10.5194/egusphere-egu2020-3262"
+    },
+    {
+      "id": "larsen-egu23",
+      "sites": [
+        "larsen"
+      ],
+      "state": "abstract",
+      "year": 2023,
+      "authors": "Lee et al.",
+      "title": "Greenhouse gas (CO₂, CH₄) alteration in shallow ice at Larsen blue-ice area, Northern Victoria Land, East Antarctica",
+      "url": "https://doi.org/10.5194/egusphere-egu23-11819",
+      "relation": "related",
+      "journal": "EGU General Assembly",
+      "doi": "10.5194/egusphere-egu23-11819"
+    },
+    {
+      "id": "larsen-egu21",
+      "sites": [
+        "larsen"
+      ],
+      "state": "abstract",
+      "year": 2021,
+      "authors": "Lee et al.",
+      "title": "Preliminary results for stratigraphy and chronology of blue ice in Larsen Glacier, East Antarctica",
+      "url": "https://doi.org/10.5194/egusphere-egu21-1020",
+      "journal": "EGU General Assembly",
+      "doi": "10.5194/egusphere-egu21-1020"
+    },
+    {
+      "id": "bia-review-2017",
+      "sites": [
+        "elephant"
+      ],
+      "state": "published",
+      "year": 2017,
+      "authors": "Hur & Ahn",
+      "title": "남극 블루아이스를 활용한 고기후 연구",
+      "url": "https://doi.org/10.14770/jgsk.2017.53.4.597",
+      "journal": "지질학회지",
+      "doi": "10.14770/jgsk.2017.53.4.597",
+      "publishedAt": "2017-08-31"
+    },
+    {
+      "id": "gv7-nardin-2020",
+      "sites": [
+        "gv7"
+      ],
+      "state": "published",
+      "year": 2020,
+      "authors": "Nardin et al.",
+      "title": "Volcanic fluxes over the last millennium as recorded in the GV7 ice core (Northern Victoria Land, Antarctica)",
+      "url": "https://doi.org/10.3390/geosciences10010038",
+      "relation": "related",
+      "journal": "Geosciences",
+      "doi": "10.3390/geosciences10010038",
+      "sampleIds": [
+        "gv7-b"
+      ]
     }
   ],
   "styles": {
