@@ -2128,6 +2128,8 @@ function vizView(item) {
   const fig = views.findIndex((v) => v.kind === 'figure' && /^https:\/\//.test(v.url || ''));
   return fig >= 0 ? { view: views[fig], index: fig, kind: 'figure' } : null;
 }
+// Copernicus journals serve a standard-size figure beside the high-resolution one; thumbnails use it.
+const thumbUrl = (url) => /copernicus\.org\/.*-high-res\.png$/.test(url) ? url.replace(/-high-res\.png$/, '.png') : url;
 function vizSlot(item, size = 'card') {
   const found = vizView(item);
   if (!found) return '';
@@ -2136,7 +2138,7 @@ function vizSlot(item, size = 'card') {
     + (view.license ? ' · ' + escape(view.license) : '') + '</figcaption>';
   if (kind === 'figure') {
     return '<figure class="viz-figure viz-' + size + '"><button type="button" class="viz-image" data-preview="' + escape(item.id) + '" aria-label="'
-      + escape((view.label || item.title) + ' 크게 보기') + '"><img src="' + escape(view.url) + '" alt="' + escape(view.caption || view.label || item.title)
+      + escape((view.label || item.title) + ' 크게 보기') + '"><img src="' + escape(thumbUrl(view.url)) + '" alt="' + escape(view.caption || view.label || item.title)
       + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').classList.add(\'viz-failed\')"></button>' + caption + '</figure>';
   }
   return '<figure class="viz-figure viz-' + size + '"><div class="viz-chart" data-viz="' + escape(item.id) + '" data-viz-size="' + size
