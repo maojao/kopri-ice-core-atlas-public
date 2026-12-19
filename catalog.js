@@ -1582,13 +1582,13 @@ window.atlasCatalog = {
           "drillDate": "2019.01.04",
           "depth": "5.7 m",
           "lat": -74.2156833,
-          "lon": 163.4984167,
-          "coordinates": "74°12.941′ S · 163°29.905′ E",
+          "lon": 164.4984167,
+          "coordinates": "74°12.941′ S · 164°29.905′ E",
           "source": {
             "label": "2018/19 남극활동보고서 · pp. 624, 629 · Mt. Melbourne",
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000001985/SERVICE/000000001985_01.PDF#page=640"
           },
-          "locationNote": "2018/19 남극활동보고서에 표시된 A 코어 위치입니다."
+          "locationNote": "2018/19 남극활동보고서에 표시된 A 코어 위치입니다(해발 944 m). 보고서에는 경도가 163°29.905′ E로 인쇄되어 있으나 164°의 오기로 확인되어 바로잡았습니다."
         },
         {
           "id": "melbourne-2019-south",
@@ -1609,7 +1609,8 @@ window.atlasCatalog = {
             "label": "KPDC-00002320 · Mt. Melbourne",
             "url": "https://kpdc.kopri.re.kr/search/e0cbff7a-a296-4828-8c7c-3f875b5dbc7b"
           },
-          "description": "활동보고서와 KPDC에 같은 위치가 기록되어 있으며 길이 표기는 출처별로 유지했습니다."
+          "description": "활동보고서와 KPDC에 같은 위치가 기록되어 있으며 길이 표기는 출처별로 유지했습니다.",
+          "distanceReviewed": "Saddle 남쪽 약 22 km의 별도 채취 지점입니다. 활동보고서와 KPDC-00002320의 좌표가 같습니다."
         },
         {
           "id": "melbourne-2025-west",
@@ -1653,6 +1654,7 @@ window.atlasCatalog = {
             "url": "https://library.kopri.re.kr/dl_image/IMG/01//000000003433/SERVICE/000000003433_01.PDF#page=291"
           },
           "locationNote": "2025/26 시즌 남쪽 중간 지점에서 별도로 채취했습니다.",
+          "distanceReviewed": "2018/19 남쪽 B 코어 좌표에서 약 35 m 떨어진 같은 남쪽 지점입니다.",
           "drillDate": "2025.12.02",
           "depth": "8.12 m",
           "description": "채취일과 회수 길이는 홍상범의 2025/26 하계연구 발표자료 2번 슬라이드에서 확인했습니다.",
@@ -2145,6 +2147,7 @@ window.atlasCatalog = {
           "drillDate": "2016.12.14",
           "description": "Lee et al. (2025)에서 분석한 구간의 ⁸¹Kr 기체연대 범위는 320–385 kyr BP입니다. 계통오차를 포함한 범위이며 코어 전체의 깊이–연대 관계로 확대할 수 없습니다.",
           "locationNote": "KPDC에 등록된 EM-K 시추 위치입니다.",
+          "distanceReviewed": "지점 대표 좌표는 EM-D이며, EM-K는 KPDC-00003288에 등록된 Main Icefield 시추 위치입니다.",
           "mapName": "EM-K",
           "lat": -76.328861,
           "lon": 157.212556,

@@ -27,6 +27,8 @@ const types = {
     ['drillDate','채취일'], ['depth','길이 또는 채취 깊이 및 단위'],
     ['lat','지도 위도 (남위는 음수)','number'], ['lon','지도 경도 (서경은 음수)','number'],
     ['coordinates','시료 좌표 표기'], ['locationNote','위치 설명'],
+    ['locationWarning','좌표 확인 필요 사항 (확인되면 비우기)','textarea'],
+    ['distanceReviewed','지점 대표 좌표에서 15 km 넘게 떨어진 이유','textarea'],
     ['locationSource.label','좌표 출처명'], ['locationSource.url','좌표 출처 URL','url'],
     ['source.label','근거 자료명','text',true],
     ['source.url','근거 URL','url',true], ['description','시료 설명','textarea']
@@ -347,8 +349,25 @@ $('download-changes').addEventListener('click', () => {
   draftDownloaded = true;
   showStatus('export-status', '검토용 변경 내역을 받았습니다.');
 });
+// Runs validate.js on the draft; errors block the download, warnings are listed for review.
+function checkDraft() {
+  if (typeof window.atlasValidate !== 'function') return {ok: true, note: ''};
+  const {errors, warnings} = window.atlasValidate(catalog, atlasPublicData);
+  const before = window.atlasValidate(baseline, atlasPublicData).warnings.map((w) => w.where + w.message);
+  const fresh = warnings.filter((w) => !before.includes(w.where + w.message));
+  const list = (items) => items.slice(0, 8).map((x) => x.where + ': ' + x.message).join(' / ')
+    + (items.length > 8 ? ' 외 ' + (items.length - 8) + '건' : '');
+  if (errors.length) {
+    showStatus('export-status', '자료 점검에서 오류 ' + errors.length + '건이 나와 배포 파일을 만들지 않았습니다. ' + list(errors), true);
+    return {ok: false, note: ''};
+  }
+  return {ok: true, note: fresh.length ? ' 새로 확인이 필요한 항목 ' + fresh.length + '건: ' + list(fresh) : ''};
+}
+
 $('download-catalog').addEventListener('click', async (event) => {
   const button = event.currentTarget;
+  const check = checkDraft();
+  if (!check.ok) return;
   button.disabled = true;
   showStatus('export-status', 'GitHub의 최신 자료 목록을 확인하고 있습니다.');
   let matchesRemote;
@@ -366,9 +385,9 @@ $('download-catalog').addEventListener('click', async (event) => {
   }
   saveFile('catalog.js', serialize(catalog), 'text/javascript;charset=utf-8');
   draftDownloaded = true;
-  showStatus('export-status', matchesRemote
+  showStatus('export-status', (matchesRemote
     ? '검토용 catalog.js를 받았습니다. GitHub에서 변경사항을 확인하고 커밋하세요.'
-    : '검토 파일을 받았습니다. GitHub 최신본을 확인하지 못했으므로 변경 내역을 검토한 후 반영하세요.');
+    : '검토 파일을 받았습니다. GitHub 최신본을 확인하지 못했으므로 변경 내역을 검토한 후 반영하세요.') + check.note);
 });
 
 selectors.site.addEventListener('change', () => fillRecords());

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>KOPRI 빙하코어 아틀라스 · 공개 자료 편집</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <style>
     :root { color-scheme: light; font-family: Inter, "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; color: #142a3c; background: #f3f7fa; }
     * { box-sizing: border-box; }
@@ -95,14 +96,15 @@
           <button id="download-changes" type="button" class="button" disabled>변경 내역 받기</button>
         </div>
         <p id="export-status" class="status" role="status"></p>
-        <p class="help">배포 파일은 현재 아틀라스의 자료 목록을 담은 <code>catalog.js</code>입니다. 저장소 편집 권한이 있는 팀원이 GitHub에 올리고 변경 내역을 검토하면 공개 사이트에 반영됩니다.</p>
+        <p class="help">배포 파일을 만들기 전에 참조·출처·좌표를 자동으로 점검합니다. 배포 파일은 현재 아틀라스의 자료 목록을 담은 <code>catalog.js</code>입니다. 저장소 편집 권한이 있는 팀원이 GitHub에 올리고 변경 내역을 검토하면 공개 사이트에 반영됩니다.</p>
         <div class="actions">
           <a class="button" href="https://github.com/maojao/kopri-ice-core-atlas-public/upload/main" target="_blank" rel="noopener noreferrer">GitHub에서 반영</a>
         </div>
       </aside>
     </div>
   </main>
-  <script src="./catalog.js?v=20261214-v1"></script>
-  <script src="./editor.js?v=20261208-firn"></script>
+  <script src="./catalog.js?v=20261219-v1"></script>
+  <script src="./validate.js?v=20261219-v1"></script>
+  <script src="./editor.js?v=20261219-v1"></script>
 </body>
 </html>
