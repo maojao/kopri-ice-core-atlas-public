@@ -1,0 +1,22 @@
+name: 자료 목록 점검
+
+on:
+  push:
+    paths: ['catalog.js', 'validate.js', 'tools/**', '.github/workflows/check-catalog.yml']
+  pull_request:
+    paths: ['catalog.js', 'validate.js', 'tools/**', '.github/workflows/check-catalog.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: catalog.js 점검
+        run: node tools/check-catalog.js
