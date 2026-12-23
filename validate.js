@@ -88,6 +88,11 @@
       const p = publications.get(item.paperId);
       if (!['open','results'].includes(item.state) || !p?.sites.includes(item.site) || !(item.url===p.url || item.links?.some(l=>l.url===p.url))) error('분석자료 '+item.id,'같은 지점의 근거 논문과 DOI 링크가 필요합니다.');
     }
+    for (const item of catalog.datasets || []) {
+      const p = publications.get(item.paperId);
+      if (item.state === 'results' && item.url !== p?.url) error(item.id,'분석자료의 출처를 근거 논문의 DOI로 연결하세요.');
+      if (item.sampleIds?.some(id => !p?.sampleIds?.includes(id))) error(item.id,'근거 논문에 연결된 시료인지 확인하세요.');
+    }
     for (const site of catalog.cores) {
       if (site.projectReports?.length) error(site.id,'논문에 수록된 채취 기록만 등록하세요.');
       for (const src of [...(site.sources||[]),site.coordinateSource,site.depthSource,site.chronologySource,site.elevationSource,...(site.samples||[]).flatMap(t=>[t.source,t.locationSource,t.lengthSource]),...(site.fieldRecords||[])]) {

@@ -252,6 +252,11 @@ function applyEntry(kind, site, old, formData) {
     if (!item.sites.length) throw new Error('연구 지점을 하나 이상 선택하세요.');
   } else if (kind === 'dataset') {
     item.site = site.id;
+    const paper = catalog.papers.find(p => p.id === item.paperId && p.sites.includes(site.id));
+    if (!paper) throw new Error('이 지점에서 출간된 근거 논문을 선택하세요.');
+    if (item.state === 'results' && item.url !== paper.url) throw new Error('논문 수록 자료의 원문 URL은 선택한 논문의 DOI 주소를 사용하세요.');
+    if (item.state === 'open' && item.url !== paper.url) item.links = [{label:'관련 논문', url:paper.url}];
+    else delete item.links;
   } else if (kind === 'fieldRecords') {
     const values = formData.getAll('row-text');
     item.rows = formData.getAll('row-heading').map((key, index) => [key.trim(), values[index].trim()])
