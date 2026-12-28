@@ -999,7 +999,7 @@ dialog::backdrop { background: #071e36aa; }
 .preview-pdf { width: 100%; height: min(58vh, 660px); border: 1px solid var(--line); border-radius: 7px; }
 
 </style>
-  <link rel="stylesheet" href="./explore.css?v=20261223-journal-v2">
+  <link rel="stylesheet" href="./explore.css?v=20261228-drill-v1">
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 이동</a>
@@ -1092,7 +1092,7 @@ dialog::backdrop { background: #071e36aa; }
             </div>
           </div>
           <div id="site-directory" class="site-directory" tabindex="0" aria-label="지점 선택"></div>
-          <div class="shelf-footer"><a href="#samples"><span data-icon="table"></span>전체 시료 목록 ↗</a></div>
+          <div class="shelf-footer"><a href="#samples?set=nvl-2025"><span data-icon="table"></span>2025/26 펀코어 채취표 <span aria-hidden="true">↗</span></a></div>
         </section>
         <aside id="core-detail" class="detail" aria-label="선택 지점 정보" tabindex="-1" hidden>
           <div id="core-head" class="core-head"></div>
@@ -1129,7 +1129,7 @@ dialog::backdrop { background: #071e36aa; }
         <label><span class="sr-only">시료 유형</span><select id="samples-kind"></select></label>
         <label><span class="sr-only">소속 지점</span><select id="samples-site"></select></label>
         <label><span class="sr-only">목록 범위</span><select id="samples-set">
-          <option value="all">전체 기록</option><option value="comparison">비교 시료</option>
+          <option value="all">전체 기록</option><option value="nvl-2025">2025/26 채취표 8건</option><option value="comparison">비교 시료</option>
           <option value="primary">대표 시료</option><option value="position">좌표 있는 기록</option><option value="linked">분석자료 연결</option>
         </select></label>
       </div>
@@ -1185,7 +1185,7 @@ dialog::backdrop { background: #071e36aa; }
       <h2 id="about-heading" class="catalog-heading">소개</h2>
       <div class="about-layout">
         <div class="about-main">
-          <p class="about-lead">KOPRI 빙하코어 아틀라스는 극지연구소(KOPRI)가 남극에서 채취했거나 함께 연구한 빙하·펀 코어와 눈 시료를 지도에서 찾아보는 공개 목록입니다. 지점별로 시료 기록과 출간 논문, 연구에 쓰인 분석자료를 모았습니다. 각 항목에서 출처를 확인할 수 있습니다.</p>
+          <p class="about-lead">KOPRI 빙하코어 아틀라스는 극지연구소(KOPRI)가 남극에서 채취했거나 함께 연구한 빙하·펀 코어와 눈 시료를 지도에서 찾아보는 공개 목록입니다. 지점별로 시추·채취 기록과 출간 논문, 연구에 쓰인 분석자료를 모았습니다. 각 항목에서 출처를 확인할 수 있습니다.</p>
           <div id="about-stats" class="about-stats"></div>
           <h3>시즌별 채취 지점</h3>
           <p class="about-note">점 하나가 한 시즌에 한 지점에서 채취한 시료 기록이고, 점의 크기가 기록 수입니다. 비교 연구용 코어는 뺐습니다. 점을 누르면 해당 시료 목록으로 갑니다.</p>
@@ -1214,7 +1214,8 @@ dialog::backdrop { background: #071e36aa; }
         </div>
         <aside class="about-side" aria-label="수록 기준">
           <h3>수록 기준</h3>
-          <p>학술지에 출간된 논문과 그 연구에 사용된 시료, 본문·보충자료 및 연계 데이터 저장소에서 확인할 수 있는 분석자료를 싣습니다.</p>
+          <p>연구성과와 분석자료는 학술지에 출간된 논문과 그 본문·보충자료, 연계 데이터 저장소에서 확인할 수 있는 것만 싣습니다.</p>
+          <p>시추 지점과 시료의 위치·시기·길이는 출간 논문 외에 극지연구소 남극활동보고서, KPDC·USAP-DC 등록 정보, 2025/26 펀코어 채취표에서도 가져오며, 각 항목에 출처를 밝힙니다. 출간 논문이 아직 없는 지점도 시추 기록으로 싣습니다.</p>
           <p>비교 연구용 코어와 묶음 시료를 포함하므로 시료 기록 수는 소장 코어 개수와 다릅니다. 지도 핀에는 시추 지점이 아닌 대표 위치도 있습니다.</p>
           <p id="about-updated" class="about-updated"></p>
           <p><a href="./edit.html">공개 자료 편집</a> · <a href="https://github.com/maojao/kopri-ice-core-atlas-public">GitHub 저장소</a></p>
@@ -1227,7 +1228,7 @@ dialog::backdrop { background: #071e36aa; }
       <a href="./edit.html">공개 자료 편집</a>
       <details id="source-info">
         <summary>자료 출처 및 표기</summary>
-        <p>출간 논문과 연계 자료를 수록했습니다. 비교 연구용 코어와 묶음 시료를 포함하므로 시료 기록 수는 소장 코어 개수와 다릅니다. 지도 핀에는 대표 위치도 포함됩니다.</p>
+        <p>연구성과와 분석자료는 출간 논문과 연계 자료만 수록했습니다. 시추 지점과 시료 기록은 남극활동보고서, KPDC·USAP-DC 등록 정보, 2025/26 펀코어 채취표도 출처로 씁니다. 비교 연구용 코어와 묶음 시료를 포함하므로 시료 기록 수는 소장 코어 개수와 다릅니다. 지도 핀에는 대표 위치도 포함됩니다.</p>
         <p>파일 열람 조건은 원출처에 표시됩니다.</p>
         <p>배경 지도는 British Antarctic Survey의 REMA v2 100 m 지형 음영과 IBCSO v2 해저 지형을 사용합니다 (OGL 3.0). 지도와 지점 위치는 남극 극사영 EPSG:3031로 표시합니다. Victoria Land 예비 지도는 Natural Earth 해안선과 지형 음영을 사용합니다.</p>
       </details>
@@ -1239,7 +1240,7 @@ dialog::backdrop { background: #071e36aa; }
   <dialog id="data-preview" aria-labelledby="preview-title">
     <div id="preview-content"></div>
   </dialog>
-  <script src="./catalog.js?v=20261223-journal-v2"></script>
+  <script src="./catalog.js?v=20261228-drill-v1"></script>
 <script>
 function placeAtlasMapLabels(points, bounds, blocked) {
   const space = 5;
@@ -2001,8 +2002,8 @@ function createAtlasPreview({el,escape,external,icon,currentCores,variants,alias
   return {get,show,buttonLabel};
 }
 </script>
-<script src="./explore.js?v=20261223-journal-v2"></script>
-<script src="./viz.js?v=20261223-journal-v1"></script>
+<script src="./explore.js?v=20261228-drill-v1"></script>
+<script src="./viz.js?v=20261228-drill-v1"></script>
 <script>
 'use strict';
 
@@ -2259,7 +2260,7 @@ function overview(site) {
     + (site.samplingDepth?infoNote(site.coordinateNote):'')
     + '<section class="info-block"><h3>채취 기록</h3>'
     + fieldList([['채취 기간', site.drillDates], ['위치', site.coordinates], ['현장 참여', site.fieldTeam]]) + '</section>'
-    + (site.coordinateSource?.url ? '<p class="record-id">' + external(site.coordinateSource.url, '지점 참고문헌 · ' + escape(site.coordinateSource.label)) + '</p>' : '')
+    + (site.coordinateSource?.url ? '<p class="record-id">' + external(site.coordinateSource.url, '좌표 출처 · ' + escape(site.coordinateSource.label)) + '</p>' : '')
     + (site.ageNote ? infoNote(site.ageNote) : '')
     + actions;
 }
@@ -2280,6 +2281,7 @@ function sampleDetails(sample) {
     + '</section>';
 }
 
+const fromPaper = (record) => papers.some((p) => p.url === record.url);
 function renderFieldRecords(records, title, note) {
   if (!records?.length) return '';
   return '<section class="field-records" aria-label="' + escape(title) + '">'
@@ -2369,7 +2371,8 @@ function renderDetail(recordId = '') {
       ]) + (site.coordinateNote ? '<div class="coord-note">' + infoNote(site.coordinateNote) + '</div>' : '');
       const secondary = sample && !sample.primary;
       panel.innerHTML = (secondary ? sampleDetails(sample) : mainField)
-      + renderFieldRecords(fieldRecords, '논문에 수록된 채취 기록')
+      + renderFieldRecords(fieldRecords.filter(fromPaper), '논문에 수록된 채취 기록')
+      + renderFieldRecords(fieldRecords.filter((r) => !fromPaper(r)), '남극활동보고서·등록 정보의 시추 기록')
       + (sample && !fieldRecords.length ? empty('이 시료의 현장기록이 아직 등록되지 않았습니다.') : '')
       + (secondary ? '' : sourceList([site.coordinateSource,
         ...site.sources.filter(s => s.url !== site.coordinateSource?.url)].filter(s => s?.url)));

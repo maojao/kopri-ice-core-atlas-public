@@ -76,11 +76,17 @@
       return seen;
     };
 
-    // Only journal papers and the measurements they support can enter the public catalogue.
+    // Research outputs (papers, analysed data and their previews) come only from journal papers.
+    // Drilling records (where, when and how deep a site or sample was cored) may also cite KOPRI
+    // Antarctic activity reports, KPDC records, USAP-DC or the 2025/26 sampling sheet.
     const publications = new Map((catalog.papers || []).map(p => [p.id, p]));
     const byUrl = new Map((catalog.papers || []).map(p => [p.url, p]));
-    const forbidden = /(?:library|repository|kpdc)[.]kopri[.]re[.]kr|[\/]bitstream[\/]|[\/]dl_image[\/]|-report-|in prep(?:aration)?\b|과제보고서|남극활동\s*보고서|미출간|미공개|준비 중/i;
-    if (forbidden.test(JSON.stringify([catalog, publicData]))) error('출처', '공개 범위를 벗어난 자료 또는 링크가 있습니다.');
+    const reportLink = /(?:library|repository|kpdc)[.]kopri[.]re[.]kr|[\/]bitstream[\/]|[\/]dl_image[\/]|-report-|과제보고서|남극활동\s*보고서/i;
+    const unpublished = /in prep(?:aration)?\b|미출간|미공개|준비 중/i;
+    const fieldSource = (url) => /^https:\/\/(?:library|repository|kpdc)\.kopri\.re\.kr\//.test(url)
+      || /^https:\/\/www\.usap-dc\.org\//.test(url) || /\/data\/nvl-firn-sampling-2025-26\.csv$/.test(url);
+    if (reportLink.test(JSON.stringify([catalog.papers, catalog.datasets, publicData]))) error('출처', '연구성과와 분석자료에는 출간 논문과 그 연계 자료만 연결할 수 있습니다.');
+    if (unpublished.test(JSON.stringify([catalog, publicData]))) error('출처', '미출간 자료를 가리키는 표현이 있습니다.');
     for (const p of publications.values()) {
       if (p.state !== 'published' || !p.year || !p.doi || p.url !== 'https://doi.org/' + p.doi) error('논문 '+p.id,'출간된 학술지 논문과 일치하는 DOI 링크가 필요합니다.');
     }
@@ -94,9 +100,13 @@
       if (item.sampleIds?.some(id => !p?.sampleIds?.includes(id))) error(item.id,'근거 논문에 연결된 시료인지 확인하세요.');
     }
     for (const site of catalog.cores) {
-      if (site.projectReports?.length) error(site.id,'논문에 수록된 채취 기록만 등록하세요.');
+      if (site.projectReports?.length) error(site.id,'과제보고서 자료는 싣지 않습니다. 시추·채취 기록은 현장기록(fieldRecords)에 등록하세요.');
       for (const src of [...(site.sources||[]),site.coordinateSource,site.depthSource,site.chronologySource,site.elevationSource,...(site.samples||[]).flatMap(t=>[t.source,t.locationSource,t.lengthSource]),...(site.fieldRecords||[])]) {
-        if (src && (!byUrl.get(src.url)?.sites.includes(site.id) || src.archive)) error(site.id,'이 지점의 출간 논문 DOI만 출처로 사용할 수 있습니다.');
+        if (!src) continue;
+        const paper = byUrl.get(src.url);
+        if (src.archive || (paper ? !paper.sites.includes(site.id) : !fieldSource(src.url))) {
+          error(site.id,'출처는 이 지점의 출간 논문 DOI이거나 남극활동보고서·KPDC·USAP-DC·2025/26 채취표여야 합니다: ' + src.url);
+        }
       }
     }
     const sites = catalog.cores;
