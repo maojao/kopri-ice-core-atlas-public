@@ -8,6 +8,7 @@ function samplePosition(sample) {
   return {point, scope, source};
 }
 function rowPosition(s) {
+  if(el('samples-set')?.value==='nvl-2025' && s.campaignPosition) return {point:s.campaignPosition,scope:'채취표 좌표',source:s.lengthSource};
   return samplePosition(s);
 }
 function sampleGroup(s) {
@@ -21,7 +22,7 @@ function sampleFields(sample) {
   const site = siteById.get(sample.site);
   return [sample.name,sample.id,sample.coordinates,sample.season,sample.drillDate,sample.kind,
     sampleGroup(sample),sample.depth,site.name,site.aliases,site.region,
-    sample.comparison?'비교':'',/펀코어/.test(sample.kind)?'firn core':'',
+    sample.comparison?'비교':'',sample.campaign?'채취표':'',/펀코어/.test(sample.kind)?'firn core':'',
     ...listSiteData(sample.site,sample.id).flatMap(x=>[x.title,x.category,x.variables,x.identifier])];
 }
 function dateFor(s) {return s.drillDate || (s.primary ? siteById.get(s.site).drillDates : '') || '';}
@@ -131,11 +132,11 @@ function filterSamples(values) {
     (season==='all'||(s.season||'unknown')===season) &&
     (site==='all'||s.site===site||'region-'+siteById.get(s.site).group===site) &&
     (kind==='all'||sampleGroup(s)===kind) &&
-    (set==='all'||set==='primary'&&s.primary||set==='comparison'&&s.comparison||
+    (set==='all'||s.campaign===set||set==='primary'&&s.primary||set==='comparison'&&s.comparison||
       set==='position'&&samplePosition(s).point||set==='linked'&&listSiteData(s.site,s.id).length) &&
     (exact?s===exact:!q||matches(q,sampleFields(s)))
   ).sort((a,b)=>String(b.season||'').localeCompare(String(a.season||'')) ||
-     (a.site.localeCompare(b.site)||Number(!!b.primary)-Number(!!a.primary)) ||
+     (set==='nvl-2025'?dateFor(a).localeCompare(dateFor(b)):a.site.localeCompare(b.site)||Number(!!b.primary)-Number(!!a.primary)) ||
      a.name.localeCompare(b.name,'ko',{numeric:true}));
 }
 function showSamples() {
@@ -151,7 +152,7 @@ function showSamples() {
     '<table class="sample-table" aria-label="조건에 맞는 채취 기록"><thead><tr><th scope="col">시료 · 지점</th><th scope="col">시즌 · 채취일</th>'+
     '<th scope="col">길이·채취 깊이</th><th scope="col">좌표 · 위치 구분</th><th scope="col">연결 자료</th></tr></thead><tbody>'+
     resultSamples.map(sampleRow).join('')+'</tbody></table>':empty('검색 결과가 없습니다. 필터를 초기화하거나 검색어를 바꿔 보세요.');
-  el('inventory-note').textContent=
+  el('inventory-note').innerHTML=(values.set==='nvl-2025'?'<a href="./data/nvl-firn-sampling-2025-26.csv">홍상범 · 원채취표 전사 CSV (8건)</a> · 이 목록은 채취표 좌표를 사용합니다. 지도에서는 KPDC의 소수점 좌표와 수 m 차이가 날 수 있습니다. ':'')+
     '묶음 채취와 비교 연구 시료를 포함한 기록 수입니다. 길이와 분석 깊이는 출처의 표현을 따릅니다. CSV에는 검색 결과 전체를, GeoJSON에는 좌표가 있는 행만 담습니다. 대표점은 개별 시료 위치와 다를 수 있습니다.';
 }
 function setupExplorer() {

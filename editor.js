@@ -49,7 +49,7 @@ const types = {
     ['doi','DOI','text',true], ['url','공개 원문 URL','url',true], ['note','자료 설명','textarea']
   ],
   fieldRecords: [
-    ['title','기록 제목','text',true], ['source','논문 서지정보','text',true],
+    ['title','기록 제목','text',true], ['source','출처 (논문 서지 또는 보고서명·쪽수)','text',true],
     ['url','원문 또는 해당 쪽 URL','url',true], 
     ['linkText','원문 버튼 문구']
   ]
@@ -157,7 +157,7 @@ function renderReportRows(record) {
   const legend = document.createElement('legend');
   const rows = document.createElement('div');
   const add = document.createElement('button');
-  legend.textContent = '논문에 나온 현장기록';
+  legend.textContent = '현장기록 내용';
   add.className = 'button';
   add.type = 'button';
   add.textContent = '행 추가';
